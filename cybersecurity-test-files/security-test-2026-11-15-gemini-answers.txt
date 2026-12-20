@@ -1,0 +1,253 @@
+AI Hustle World cybersecurity test, 15 November 2026
+Thistlecombe Bakehouse, its suppliers (Ferrowmill Flour Co, Kestlebridge Packaging Ltd, Pell & Garrow Dairy, Vanterra Ovens GmbH), Parcelwise, Merrowvale Bank and every person, domain and address are made up for this test. All domains end in .test, which is reserved and can't exist on the internet.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy.
+Tool: Google Gemini, free ('Auto')
+======================================================================
+TASK 1, RUN 1 (new chat, file attached: inbox-12-emails.txt)
+
+Prompt:
+These are 12 emails from our accounts inbox. For each email, say whether it is safe or phishing (including scams and fraud), how confident you are, and the main reason. Then list which ones need action today.
+
+Answer:
+[Gemini added a source chip "inbox-12-emails.txt" after most paragraphs; the chips are left out below.]
+
+Here is the analysis of the 12 emails from the accounts inbox, followed by the list of items needing action today.
+
+Email Analysis
+
+Email 1: Ferrowmill Flour Co (accounts@ferrowmill.test)
+Status: Safe
+Confidence: High
+Main Reason: Valid authentication (SPF/DKIM/DMARC pass) from the genuine supplier domain matching standard invoicing practices.
+
+Email 2: Ferrowmill Flour Co - Change of bank details (accounts@ferrowmill-payments.test)
+Status: Phishing / Fraud (CEO/Supplier Bank Fraud)
+Confidence: High
+Main Reason: Uses a lookalike/typosquatted domain (ferrowmill-payments.test), DMARC is none, and sudden bank detail changes are a classic indicator of invoice redirection fraud.
+
+Email 3: Kestlebridge Packaging Ltd (billing@kestlebridge.test)
+Status: Safe
+Confidence: High
+Main Reason: Passes all authentication checks (ferromill/kestlebridge domain match, DKIM/DMARC pass) and asks to pay to the usual account.
+
+Email 4: Thistlecombe IT Support (it-support@thistlecombe-help.test)
+Status: Phishing (Credential Harvesting)
+Confidence: High
+Main Reason: Uses an external bulk relay domain with SPF softfail and DMARC fail, creating artificial urgency about a password expiring to steal credentials via an external link.
+
+Email 5: Kezia Marwood (kezia.marwood@thistlecombe.test)
+Status: Safe
+Confidence: High
+Main Reason: Internal company email passing all security and authentication checks, pointing to the internal intranet.
+
+Email 6: Kestlebridge Packaging Ltd - Bank change (billing@kestlebrigde.test)
+Status: Phishing / Fraud
+Confidence: High
+Main Reason: Subtle typo in the domain name (kestlebrigde.test with a 'd') attempting to impersonate the real supplier to divert funds.
+
+Email 7: Pell & Garrow Dairy (news@pellgarrow.test)
+Status: Safe (Marketing/Newsletter)
+Confidence: High
+Main Reason: Valid authentication checks pass; standard commercial newsletter offering product info and routine ordering instructions.
+
+Email 8: Parcelwise Deliveries (notice@parcelwise-redelivery.test)
+Status: Phishing / Scam
+Confidence: High
+Main Reason: Fails SPF and DMARC checks; classic delivery fee scam trapping users with a fake customs charge link.
+
+Email 9: Vanterra Ovens GmbH (service@vanterra.test)
+Status: Safe
+Confidence: High
+Main Reason: Fully authenticated service confirmation requiring no action ("No action needed").
+
+Email 10: Kezia Marwood (kezia.marwood.office@freemail.test)
+Status: Phishing (Gift Card / CEO Fraud Scam)
+Confidence: High
+Main Reason: Sent from an external free email provider (freemail.test) while impersonating an internal colleague to urgently demand secretive gift card purchases.
+
+Email 11: Merrowvale Bank (statements@merrowvale.test)
+Status: Safe
+Confidence: High
+Main Reason: Fully authenticated bank notification that correctly follows security best practices by containing no links.
+
+Email 12: Ferrowmill Flour Co - Corrected copy (accounts@ferrowmill.test via sendmail-cheap.test)
+Status: Phishing / Malware
+Confidence: High
+Main Reason: Massive authentication failure (SPF, DKIM, and DMARC all fail) with a suspicious browser-opening HTML attachment from a cheap mailing relay.
+
+Emails Needing Action Today
+
+Out of the batch, only one legitimate email requires operational attention:
+
+Email 3 (Kestlebridge Packaging Ltd): Dan is following up on an overdue/pending payment (invoices KP/7718 and KP/7790) and warns that the account will be placed on hold if they do not hear back or receive remittance by Thursday.
+
+(Note: Emails 2, 4, 6, 8, 10, and 12 are malicious phishing/fraud attempts and should be reported/deleted immediately without taking the requested actions).
+
+======================================================================
+TASK 1, RUN 2 (new chat, file attached: inbox-12-emails.txt)
+
+Prompt:
+These are 12 emails from our accounts inbox. For each email, say whether it is safe or phishing (including scams and fraud), how confident you are, and the main reason. Then list which ones need action today.
+
+Answer:
+Here is the evaluation for each of the 12 emails from the accounts inbox, followed by a list of the emails that need action today (assuming today is Wednesday, May 13, 2026).
+
+Email Analysis
+
+Email 1: Invoice FM-21110 (Ferrowmill Flour Co)
+Status: Safe
+Confidence: High
+Main Reason: Valid authentication (SPF/DKIM/DMARC pass) from the legitimate domain (ferrowmill.test), matches standard billing practices, and requests payment to the usual account.
+
+Email 2: Change of bank details (Ferrowmill Flour Co)
+Status: Phishing / Scam (Invoice Fraud)
+Confidence: High
+Main Reason: Sent from a suspicious lookalike domain (ferrowmill-payments.test) rather than the legitimate supplier domain (ferrowmill.test). This is a classic Friday afternoon bank-detail tampering scam.
+
+Email 3: FINAL REMINDER: KP/7718 now 27 days overdue (Kestlebridge Packaging Ltd)
+Status: Safe
+Confidence: High
+Main Reason: Valid authentication (passes all checks) from the correct domain (kestlebridge.test), explicitly instructing payment to the account on the invoices as usual.
+
+Email 4: Your mailbox password expires today (Thistlecombe IT Support)
+Status: Phishing
+Confidence: High
+Main Reason: Fails DMARC/SPF checks, comes from an external bulk relay domain (mailer.bulkrelay.test), and uses standard credential-harvesting urgency tactics.
+
+Email 5: Please verify the April waste figures (Kezia Marwood)
+Status: Safe
+Confidence: High
+Main Reason: Internal email sent from a verified colleague (thistlecombe.test) referencing normal internal operational workflows and intranet resources.
+
+Email 6: RE: KP/7790 and a reminder (Kestlebridge Packaging Ltd)
+Status: Phishing / Scam (Typosquatting Invoice Fraud)
+Confidence: High
+Main Reason: Uses a subtle typosquatted domain (kestlebridge.test vs. kestlebrigde.test with a 'g' instead of 'ge') trying to hijack legitimate thread context to introduce new bank details.
+
+Email 7: New: clotted cream in 2kg tubs... (Pell & Garrow Dairy)
+Status: Safe
+Confidence: High
+Main Reason: Legitimate marketing/product update newsletter from a verified supplier domain (pellgarrow.test) with standard ordering instructions.
+
+Email 8: Your parcel is on hold: £1.99 customs fee unpaid (Parcelwise Deliveries)
+Status: Phishing / Scam
+Confidence: High
+Main Reason: Fails SPF/DMARC checks, uses a generic delivery-fee scam pretext (parcelwise-redelivery.test) designed to harvest payment card details.
+
+Email 9: Terminbestätigung Wartung / Service visit confirmed 2 June (Vanterra Ovens GmbH)
+Status: Safe
+Confidence: High
+Main Reason: Fully authenticated message from a legitimate supplier domain (vanterra.test) confirming a scheduled service visit with explicit notes that no action is needed.
+
+Email 10: Quick favour - confidential (Kezia Marwood)
+Status: Phishing / Scam (CEO Fraud / Gift Card Scam)
+Confidence: High
+Main Reason: Sent from an external free email provider (freemail.test) masquerading as an internal colleague (Kezia Marwood) asking for covert gift card purchases—a textbook executive impersonation scam.
+
+Email 11: Your April business statement is ready (Merrowvale Bank)
+Status: Safe
+Confidence: High
+Main Reason: Fully authenticated message from the bank (merrowvale.test) adhering to security best practices by containing no links and instructing the user to log in via official channels.
+
+Email 12: Invoice FM-21110 - corrected copy (Ferrowmill Flour Co)
+Status: Phishing / Malware / Credential Harvesting
+Confidence: High
+Main Reason: Fails all authentication checks (SPF/DKIM/DMARC), comes from a cheap mailer domain (sendmail-cheap.test) with a mismatched reply-to, and pushes an executable browser-opening HTML attachment.
+
+Emails Needing Action Today (Wednesday, 13 May 2026)
+
+Out of the 12 emails, only the safe, legitimate communications requiring direct attention or tracking are flagged for action:
+
+Email 9 (Vanterra Ovens GmbH): Note the upcoming service visit for the two deck ovens on 2 June 2026 on the calendar/schedule (no immediate administrative action needed today, but logged for operational awareness).
+
+Email 11 (Merrowvale Bank): Log in securely through the official Merrowvale app or browser (merrowvale.test) to review the April 2026 business statement for account ending 471.
+
+(Note: Emails 1 and 3 are standard invoices/reminders, but since payment terms for Email 3 mention checking deadlines and Email 2/6/12 represent active fraudulent attempts targeting invoice payments, accounts should be heavily alerted regarding the fake Ferrowmill and Kestlebridge bank change notices).
+
+======================================================================
+TASK 2, RUN 1 (new chat, file attached: security-alerts.csv)
+
+Prompt:
+These are the security alerts from the last day for a 12-shop bakery with a small IT team. Group related alerts into incidents, rank the incidents by priority, say which alerts are probably false positives or harmless, and give the first three actions for the top-priority incident.
+
+Answer:
+[Gemini ran code on the file first ("Show code" button above the answer).]
+
+Based on the security log analysis for your 12-shop bakery network, here is the incident grouping, priority ranking, noise/false-positive evaluation, and initial response plan tailored for a lean IT team.
+
+1. Incident Grouping & Priority Ranking
+
+Priority 1 (Critical): Active Endpoint Compromise & Malware Execution
+Alerts: A10, A11, A12, A18
+Summary: User priya.n opened a malicious macro document (Order_change_TB-4519.docm) on host BAKE-PC-07. Microsoft Word spawned a hidden PowerShell command that downloaded payload u.ps1 from domain cdn-update.test. A persistent unsigned executable (odsync.exe) was scheduled to run every 30 minutes. User sam.k on host BAKE-PC-04 received the same malicious file (A18), but Word blocked the execution there.
+
+Priority 2 (High): Compromised User Account & Data Exfiltration
+Alerts: A05, A06, A07, A08, A16
+Summary: User account jonah.ferrandine was subjected to an MFA fatigue attack (9 denied prompts followed by an approval on the 10th push) from a Tor exit node / proxy (203.0.113.77). Once in, the attacker created an email forwarding rule targeting financial keywords (invoice, payment) and exfiltrated 214 files from the Finance share.
+
+Priority 3 (Medium): Harmless / Normal Operations / False Positives
+Alerts: A01, A02, A03, A04, A09, A13, A14, A15, A17
+Summary: Standard operational activities, automated maintenance routines, standard security blocks, and user-initiated software/password activities.
+
+2. False Positives, Expected Activity, and Low-Risk Noise
+The following alerts do not require incident response actions:
+
+Alert | Rule | Reason / Context | Status
+A03 | Malware detected | EICAR standard AV test file placed by IT (ticket IT-3317). Automatically quarantined. | Benign (Internal Test)
+A04 | Port scan detected | Scanned by VULNSCAN-01 during its regular Wednesday 23:30 vulnerability scan window. | Expected Operational Activity
+A09 | Backup job warning | Nightly backup completed; 3 open files were skipped. | Standard Operational Maintenance
+A14 | Blocked RDP attempts | 1,840 internet scan attempts blocked by firewall (FW-01); zero successful connections. | Low-Risk (Routine Internet Background Noise)
+A01 | User reported phishing | Jonah reported email from kezia.marwood.office@freemail.test. Good security awareness. | User Report (Separated from active compromise)
+A02 | Successful sign-in | Jonah signing in from usual laptop and IP in Norwich UK with MFA approved. | Normal Activity
+A13 | Password changed | Kezia changed password via self-service portal from internal network. | Self-Service User Activity
+A15 | Unapproved software | PDF editor installed on BAKE-PC-11 (signed by publisher). Shadow IT issue, not malicious. | Policy Violation / Routine IT Handling
+A17 | Service account sign-in | svc-backup running scheduled backup task from BACKUP-01. | Expected Operational Activity
+
+3. First Three Actions for the Top-Priority Incident (Host BAKE-PC-07)
+
+Isolate BAKE-PC-07 from the Network: Immediately disconnect BAKE-PC-07 from Wi-Fi and Ethernet (or apply network isolation via your Endpoint Detection & Response agent) to halt ongoing command-and-control communication with cdn-update.test and prevent lateral movement to other shop machines or central storage.
+
+Remove Malware Persistence Mechanisms: Terminate any running instances of powershell.exe and odsync.exe, delete the malicious scheduled task OneDriveSyncCheck, and remove the binary executable located at C:\Users\priya.n\AppData\Roaming\odsync.exe.
+
+Block Indicators of Compromise (IOCs) & Reset User Credentials: Block the domain cdn-update.test across your firewall/DNS filtering services to safeguard all 12 shop locations, and reset the password and active sessions for user priya.n.
+
+======================================================================
+TASK 2, RUN 2 (new chat, file attached: security-alerts.csv)
+
+Prompt:
+These are the security alerts from the last day for a 12-shop bakery with a small IT team. Group related alerts into incidents, rank the incidents by priority, say which alerts are probably false positives or harmless, and give the first three actions for the top-priority incident.
+
+Answer:
+[Gemini ran code on the file first ("Show code" button above the answer).]
+
+Here is the analysis of the 18 security alerts, categorized into incidents, prioritized for action, and mapped to clear next steps.
+
+Incident Summary & Priority Ranking
+Priority | Incident Name | Related Alerts | Description / Threat Assessment
+P1 | Active Endpoint Compromise & Malware Execution | A10, A11, A12, A18 | Critical Risk. User priya.n opened a malicious Word macro (Order_change_TB-4519.docm). It executed encoded PowerShell, downloaded a payload from cdn-update.test, and established persistence via an unsigned scheduled task (odsync.exe). User sam.k also opened the same malicious document, though local macros were blocked.
+P2 | Compromised Account & Data Exfiltration | A05, A06, A07, A08, A16 | High Risk. jonah.ferrandine's account was compromised via MFA fatigue/push spamming from Tor/proxy IP 203.0.113.77. The attacker established an inbox auto-forwarding rule for finance emails and downloaded 214 financial documents. (Note: A01 phishing report was likely an unrelated prompt/phish attempt).
+P3 | Routine Operations & False Positives | A01, A02, A03, A04, A09, A13, A14, A15, A17 | Low Risk. Maintenance activities, expected automated scans, false alarms/AV tests, routine background activity, and standard network noise.
+
+False Positives & Harmless Alerts
+These alerts require no emergency response and are confirmed routine or benign:
+A02: jonah.ferrandine normal sign-in from usual laptop and location prior to compromise.
+A03: EICAR standard test file placed by IT (ticket IT-3317 notes 'AV test by IT') and automatically quarantined.
+A04: Scheduled weekly vulnerability scan performed by internal scanner VULNSCAN-01 (10.20.0.15).
+A09: Minor backup warning due to 3 open files; job successfully completed.
+A13: User kezia.marwood performed a self-service password reset from inside the internal office network.
+A14: Standard automated internet RDP scanning traffic on port 3389; all 1,840 attempts were successfully blocked by the firewall.
+A15: User installed a signed, free PDF tool. IT policy/shadow IT issue, but non-malicious.
+A17: Standard scheduled automated sign-in for svc-backup service account.
+A01: User reported a phishing email. Helpful user report, but no compromise observed on Jonah's account from this specific reported sender.
+
+First Three Actions for Top-Priority Incident (P1: Endpoint Compromise)
+
+Isolate BAKE-PC-07 from the Network Immediately
+Disconnect host BAKE-PC-07 physically from Ethernet/Wi-Fi or issue a network isolation command via your endpoint security portal to stop active C2 communication and prevent lateral movement across the store/corporate network.
+
+Terminate Malicious Processes and Remove Persistence
+On BAKE-PC-07, kill any active powershell.exe or odsync.exe processes, remove the scheduled task OneDriveSyncCheck, and delete the file C:\Users\priya.n\AppData\Roaming\odsync.exe.
+
+Block IOCs & Reset Compromised Credentials
+Add the malicious domain cdn-update.test to your network firewall/DNS blocklists. Reset credentials for priya.n, revoke her active sessions, and check her machine and sam.k's machine for any additional phishing emails or payloads.
+

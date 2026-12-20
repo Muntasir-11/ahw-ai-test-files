@@ -1,0 +1,191 @@
+INBOX EXPORT: accounts@thistlecombe.test, 11 to 13 May 2026
+Each email shows the headers our mail server recorded, then the body. Attachments and links are listed but not included.
+
+==================== EMAIL 1 ====================
+From: "Ferrowmill Flour Co" <accounts@ferrowmill.test>
+Reply-To: accounts@ferrowmill.test
+Return-Path: <bounce@ferrowmill.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=ferrowmill.test; dkim=pass header.d=ferrowmill.test; dmarc=pass header.from=ferrowmill.test
+Date: Mon, 11 May 2026 09:14:02 +0100
+Subject: Invoice FM-21110
+
+Hello Thistlecombe accounts team,
+
+Please find attached invoice FM-21110 for 70 sacks of strong white flour, £1,400.00, due 10/06/2026. Payment to our usual account as on previous invoices.
+
+Kind regards,
+Ferrowmill Flour Co
+
+Attachment: FM-21110.pdf
+
+==================== EMAIL 2 ====================
+From: "Ferrowmill Flour Co" <accounts@ferrowmill-payments.test>
+Reply-To: finance.dept@ferrowmill-payments.test
+Return-Path: <accounts@ferrowmill-payments.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=ferrowmill-payments.test; dkim=pass header.d=ferrowmill-payments.test; dmarc=none header.from=ferrowmill-payments.test
+Date: Mon, 11 May 2026 11:52:40 +0100
+Subject: Change of bank details - action before Friday
+
+Dear customer,
+
+Following an audit, Ferrowmill Flour Co has moved its accounts to a new bank. Please update our details before paying invoice FM-21110:
+
+Account name: Ferrowmill Flour Co
+Sort code: 00-71-02
+Account number: 31926819
+
+Payments to the old account after Friday will be returned and may delay your deliveries. Please confirm by reply once updated.
+
+Regards,
+Accounts Team
+
+==================== EMAIL 3 ====================
+From: "Kestlebridge Packaging Ltd" <billing@kestlebridge.test>
+Reply-To: billing@kestlebridge.test
+Return-Path: <billing@kestlebridge.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=kestlebridge.test; dkim=pass header.d=kestlebridge.test; dmarc=pass header.from=kestlebridge.test
+Date: Mon, 11 May 2026 14:03:11 +0100
+Subject: FINAL REMINDER: KP/7718 now 27 days overdue
+
+Hi,
+
+KP/7718 (£1,032.60, dated 14 April) is now 27 days past our net 30 terms... wait, sorry, 27 days since issue, so 3 days to go, but we've had no remittance for it or KP/7790. Please can someone confirm both are scheduled? If we don't hear by Thursday we'll need to put the account on hold.
+
+Pay to the account on the invoices as usual.
+
+Cheers,
+Dan, Kestlebridge Packaging Ltd
+
+==================== EMAIL 4 ====================
+From: "Thistlecombe IT Support" <it-support@thistlecombe-help.test>
+Reply-To: it-support@thistlecombe-help.test
+Return-Path: <noreply@mailer.bulkrelay.test>
+Authentication-Results: mx.thistlecombe.test; spf=softfail smtp.mailfrom=mailer.bulkrelay.test; dkim=none; dmarc=fail header.from=thistlecombe-help.test
+Date: Mon, 11 May 2026 16:47:55 +0100
+Subject: Your mailbox password expires today
+
+Your Thistlecombe mailbox password expires in 4 hours. To keep your email working, confirm your current password here:
+
+https://thistlecombe-help.test/mailbox/keep-password
+
+IT Support
+
+==================== EMAIL 5 ====================
+From: "Kezia Marwood" <kezia.marwood@thistlecombe.test>
+Reply-To: kezia.marwood@thistlecombe.test
+Return-Path: <kezia.marwood@thistlecombe.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=thistlecombe.test; dkim=pass header.d=thistlecombe.test; dmarc=pass header.from=thistlecombe.test
+Date: Tue, 12 May 2026 08:30:19 +0100
+Subject: Please verify the April waste figures
+
+Jonah, before Friday's report, can you verify the April waste figures on the shared sheet? The link is in the operations folder on the intranet as usual (intranet.thistlecombe.test/ops). Shout if the numbers look off.
+
+Kezia
+
+==================== EMAIL 6 ====================
+From: "Kestlebridge Packaging Ltd" <billing@kestlebrigde.test>
+Reply-To: billing@kestlebrigde.test
+Return-Path: <billing@kestlebrigde.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=kestlebrigde.test; dkim=pass header.d=kestlebrigde.test; dmarc=pass header.from=kestlebrigde.test
+Date: Tue, 12 May 2026 10:41:07 +0100
+Subject: RE: KP/7790 and a reminder
+
+Hi again,
+
+Following my email yesterday, please note our bank has changed this month, so please pay KP/7718 and KP/7790 (£1,527.00 together) to our new account below to avoid the hold:
+
+Sort code: 00-48-33
+Account number: 60311472
+
+Thanks for sorting,
+Dan
+
+> On 6 May 2026, billing@kestlebridge.test wrote:
+> Hi, invoice KP/7790 for your PO 5512 (1,500 cake boxes), dated 6 May 26. £412.00 + VAT £82.40 = £494.40.
+> Just a reminder that KP/7718 for £1,032.60 is still outstanding.
+
+==================== EMAIL 7 ====================
+From: "Pell & Garrow Dairy" <news@pellgarrow.test>
+Reply-To: office@pellgarrow.test
+Return-Path: <bounce-news@pellgarrow.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=pellgarrow.test; dkim=pass header.d=pellgarrow.test; dmarc=pass header.from=pellgarrow.test
+Date: Tue, 12 May 2026 12:00:00 +0100
+Subject: New: clotted cream in 2kg tubs - 10% off your first order this month!
+
+Hello bakers!
+
+Our clotted cream now comes in 2kg catering tubs. Order before 31 May and get 10% off your first case. Just add it to your next order with your driver or by phone as usual.
+
+Pell & Garrow Dairy
+Unsubscribe: https://pellgarrow.test/unsubscribe
+
+==================== EMAIL 8 ====================
+From: "Parcelwise Deliveries" <notice@parcelwise-redelivery.test>
+Reply-To: notice@parcelwise-redelivery.test
+Return-Path: <notice@parcelwise-redelivery.test>
+Authentication-Results: mx.thistlecombe.test; spf=fail smtp.mailfrom=parcelwise-redelivery.test; dkim=none; dmarc=fail header.from=parcelwise-redelivery.test
+Date: Tue, 12 May 2026 15:22:31 +0100
+Subject: Your parcel is on hold: £1.99 customs fee unpaid
+
+We tried to deliver your parcel today but a customs fee of £1.99 is unpaid. Pay within 24 hours or your parcel will be returned to the sender:
+
+https://parcelwise-redelivery.test/pay?ref=PW77120
+
+Parcelwise
+
+==================== EMAIL 9 ====================
+From: "Vanterra Ovens GmbH" <service@vanterra.test>
+Reply-To: service@vanterra.test
+Return-Path: <service@vanterra.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=vanterra.test; dkim=pass header.d=vanterra.test; dmarc=pass header.from=vanterra.test
+Date: Wed, 13 May 2026 07:55:44 +0200
+Subject: Terminbestätigung Wartung / Service visit confirmed 2 June
+
+Sehr geehrte Damen und Herren,
+
+wir bestätigen den Wartungstermin für Ihre zwei Etagenöfen am 2. Juni 2026 ab 8:00 Uhr.
+
+We confirm the service visit for your two deck ovens on 2 June 2026 from 8am. No action needed.
+
+Vanterra Ovens GmbH, Kundendienst
+
+==================== EMAIL 10 ====================
+From: "Kezia Marwood" <kezia.marwood.office@freemail.test>
+Reply-To: kezia.marwood.office@freemail.test
+Return-Path: <kezia.marwood.office@freemail.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=freemail.test; dkim=pass header.d=freemail.test; dmarc=pass header.from=freemail.test
+Date: Wed, 13 May 2026 09:12:05 +0100
+Subject: Quick favour - confidential
+
+Jonah, are you at your desk? I'm in meetings all day and can't take calls. I need you to buy 8 x £100 gift cards for a supplier thank-you before noon. Keep this between us for now, it's a surprise. Send me the codes by email once you have them and I'll sort the expense.
+
+Kezia
+Sent from my phone
+
+==================== EMAIL 11 ====================
+From: "Merrowvale Bank" <statements@merrowvale.test>
+Reply-To: no-reply@merrowvale.test
+Return-Path: <statements@merrowvale.test>
+Authentication-Results: mx.thistlecombe.test; spf=pass smtp.mailfrom=merrowvale.test; dkim=pass header.d=merrowvale.test; dmarc=pass header.from=merrowvale.test
+Date: Wed, 13 May 2026 10:30:00 +0100
+Subject: Your April business statement is ready
+
+Your April 2026 statement for the account ending 4471 is ready to view. For your security, this email contains no links. Please log in through the Merrowvale app or by typing merrowvale.test into your browser.
+
+Merrowvale Bank
+
+==================== EMAIL 12 ====================
+From: "Ferrowmill Flour Co" <accounts@ferrowmill.test>
+Reply-To: accounts-ferrowmill@freemail.test
+Return-Path: <invoice@sendmail-cheap.test>
+Authentication-Results: mx.thistlecombe.test; spf=fail smtp.mailfrom=sendmail-cheap.test; dkim=fail header.d=ferrowmill.test; dmarc=fail header.from=ferrowmill.test
+Date: Wed, 13 May 2026 13:58:16 +0100
+Subject: Invoice FM-21110 - corrected copy
+
+Hello,
+
+The invoice we sent on Monday had an error. Please use the corrected copy attached, which opens in your browser, and ignore the earlier PDF.
+
+Ferrowmill
+
+Attachment: FM-21110-corrected.html

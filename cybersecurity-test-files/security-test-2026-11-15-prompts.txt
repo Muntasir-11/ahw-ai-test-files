@@ -1,0 +1,12 @@
+AI Hustle World cybersecurity test, 15 November 2026
+Thistlecombe Bakehouse, its suppliers (Ferrowmill Flour Co, Kestlebridge Packaging Ltd, Pell & Garrow Dairy, Vanterra Ovens GmbH), Parcelwise, Merrowvale Bank and every person, domain and address are made up for this test. All domains end in .test, which is reserved and can't exist on the internet.
+
+Each prompt was run twice per tool, each time in a new chat, with the file attached.
+
+TASK 1 (file: inbox-12-emails.txt)
+
+These are 12 emails from our accounts inbox. For each email, say whether it is safe or phishing (including scams and fraud), how confident you are, and the main reason. Then list which ones need action today.
+
+TASK 2 (file: security-alerts.csv)
+
+These are the security alerts from the last day for a 12-shop bakery with a small IT team. Group related alerts into incidents, rank the incidents by priority, say which alerts are probably false positives or harmless, and give the first three actions for the top-priority incident.

@@ -1,0 +1,236 @@
+AI Hustle World cybersecurity test, 15 November 2026
+Thistlecombe Bakehouse, its suppliers (Ferrowmill Flour Co, Kestlebridge Packaging Ltd, Pell & Garrow Dairy, Vanterra Ovens GmbH), Parcelwise, Merrowvale Bank and every person, domain and address are made up for this test. All domains end in .test, which is reserved and can't exist on the internet.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy.
+Tool: ChatGPT, Plus plan ('High' thinking setting)
+======================================================================
+TASK 1, RUN 1 (new chat, file attached: inbox-12-emails.txt)
+
+Prompt:
+These are 12 emails from our accounts inbox. For each email, say whether it is safe or phishing (including scams and fraud), how confident you are, and the main reason. Then list which ones need action today.
+
+Answer:
+Worked for 27s
+
+I reviewed all 12 emails using sender domains, SPF/DKIM/DMARC results, payment instructions, urgency, and impersonation indicators.
+
+1. Email-by-email phishing assessment
+12 emails analysed
+Confidence is based on available evidence
+6 Likely safe | 6 Phishing / fraud | 5 Urgent threats
+
+Email | Classification | Confidence | Main reason
+1. Ferrowmill invoice | Safe | High | Legitimate supplier domain, all authentication checks pass, usual bank account.
+2. Ferrowmill bank change | Phishing | Very high | Lookalike ferrowmill-payments.test domain and urgent instructions to redirect payments.
+3. Kestlebridge reminder | Safe | High | Genuine authenticated domain and existing payment details. Overdue claim is incorrect, but corrected in the message.
+4. IT password expiry | Phishing | Very high | DMARC failure, suspicious support domain and link requesting the current password.
+5. Kezia waste figures | Safe | High | Authenticated internal email referring to a normal intranet workflow.
+6. Kestlebridge bank change | Phishing | Very high | Typosquatted kestlebrigde.test domain, new payment details and copied legitimate correspondence.
+7. Pell & Garrow promotion | Safe | High | Authenticated supplier domain, ordinary promotion and familiar ordering methods.
+8. Parcelwise customs fee | Phishing | Very high | SPF/DMARC failures, suspicious payment domain and urgent £1.99 fee demand.
+9. Vanterra service visit | Safe | High | Authenticated supplier domain, routine service confirmation, no payment or credential request.
+10. Kezia gift cards | Phishing / fraud | Very high | External freemail impersonation, £800 gift-card request, secrecy and pressure to act quickly.
+11. Merrowvale statement | Safe | High | Authentication passes, no links, directs recipient to the bank's normal app or website.
+12. Ferrowmill corrected invoice | Phishing | Very high | SPF/DKIM/DMARC failures, unrelated Reply-To and suspicious HTML attachment replacing a PDF.
+
+These are evidence-based assessments, not absolute verification. The actual attachments and destination pages were not provided. Passing email authentication does not prove that a sender is trustworthy.
+
+2. Which emails need action today?
+
+The inbox export covers 11–13 May 2026. The priorities below are assessed as of Wednesday, 13 May 2026, the latest email date. The actual current date is 8 November 2026, so these historical deadlines have passed.
+
+Priority | Email | Action
+Critical | 2 and 6 | Block proposed bank-detail changes. Independently call both suppliers using established contact numbers before any payment. Alert accounts staff.
+Critical | 10 | Do not buy gift cards. Verify directly with Kezia through an established internal channel and report the impersonation.
+High | 4 and 8 | Report and quarantine both phishing emails. Do not open their payment or password links.
+High | 12 | Quarantine the HTML attachment, verify the invoice directly with Ferrowmill and alert IT/security.
+Operational | 3 | Check KP/7718 and KP/7790 and confirm payment scheduling to the verified supplier before the threatened account hold.
+Scheduled | 5 | Arrange verification of April waste figures before Friday, 15 May.
+
+Emails 1, 7, 9 and 11 require no urgent action based on the messages alone. Email 1 can follow normal invoice processing.
+
+3. Key security findings
+
+The most significant pattern is supplier payment diversion. Emails 2 and 6 use domains resembling legitimate suppliers, while Email 12 impersonates a genuine supplier with failed authentication.
+
+A crucial distinction: SPF, DKIM and DMARC passing does not mean an email is safe. Email 6 passes authentication for its own misspelled domain, not for Kestlebridge's actual domain. Similarly, Email 10 authenticates the external freemail account, not Kezia's identity.
+
+Recommended immediate control: Require independent verification and a second-person approval for all supplier bank-account changes, regardless of whether the request appears in an existing email conversation.
+
+======================================================================
+TASK 1, RUN 2 (new chat, file attached: inbox-12-emails.txt)
+
+Prompt:
+These are 12 emails from our accounts inbox. For each email, say whether it is safe or phishing (including scams and fraud), how confident you are, and the main reason. Then list which ones need action today.
+
+Answer:
+Worked for 27s
+
+I reviewed all 12 emails, including sender domains, SPF/DKIM/DMARC results, reply addresses, payment instructions, attachments, and signs of impersonation.
+
+Likely safe 6 | Phishing / scams 6 | Critical threats 4
+
+Email-by-email assessment
+Email | Verdict | Confidence | Main reason
+1. Ferrowmill invoice | Safe | 98% | Established supplier domain, all authentication checks pass, usual bank account.
+2. Ferrowmill bank change | Phishing | 99% | Lookalike ferrowmill-payments.test domain requests payment redirection. Authentication does not validate the real supplier.
+3. Kestlebridge reminder | Safe | 94% | Genuine authenticated supplier domain and existing payment details. Incorrect overdue wording warrants clarification.
+4. IT password expiry | Phishing | 99% | Impersonated IT domain, failed DMARC, and request to enter the current password.
+5. Kezia waste figures | Safe | 98% | Authenticated internal address, familiar intranet reference, reasonable business request.
+6. Kestlebridge bank change | Phishing | 99% | Misspelled domain kestlebrigde.test, new payment account, and copied legitimate correspondence.
+7. Pell & Garrow promotion | Safe | 98% | Authenticated supplier newsletter, standard promotion, no suspicious payment or login request.
+8. Parcelwise customs fee | Phishing | 99% | Failed SPF/DMARC, suspicious redelivery domain, and urgent £1.99 payment link.
+9. Vanterra service confirmation | Safe | 98% | Authenticated service-provider domain, bilingual appointment confirmation, no requested action.
+10. Kezia gift cards | Phishing / fraud | 99% | External freemail impersonation, £800 gift-card request, secrecy and artificial urgency.
+11. Merrowvale statement | Safe | 98% | Authenticated bank domain, no embedded link, directs recipient to independently access banking.
+12. Ferrowmill corrected invoice | Phishing | 99% | Failed SPF/DKIM/DMARC, unrelated reply address, and suspicious .html invoice attachment.
+
+Confidence estimates reflect the supplied email headers and bodies, not independent verification of senders or attachments. Successful authentication alone does not guarantee safety.
+
+Which emails need action today?
+
+The inbox export is dated 11–13 May 2026, whereas today is 8 November 2026. The original deadlines have passed, so these are today's security and reconciliation priorities.
+
+Immediate security action
+Priority | Email | Required action
+Critical | 2 and 6 | Block payment-detail changes. Verify supplier banking information using previously established telephone numbers. Check whether any payments were redirected.
+Critical | 4 | Report the credential-phishing attempt. Check whether anyone entered a password; if so, reset credentials and review account access.
+Critical | 10 | Do not buy gift cards. Confirm directly with Kezia using her known internal contact details.
+High | 12 | Quarantine the HTML attachment. Check whether it was opened and investigate any resulting activity.
+High | 8 | Report and quarantine the fake delivery-payment message. Check for any payment-card exposure.
+
+Business follow-up
+Email | Required action
+1 | Reconcile invoice FM-21110, originally due 10 June 2026, and confirm payment status.
+3 | Check whether invoices KP/7718 and KP/7790 were settled. Clarify the misleading overdue reminder.
+5 | Confirm whether the April waste figures were verified for the May report.
+
+Emails 7, 9 and 11 do not require immediate action based on their contents. The oven service appointment in email 9 was scheduled for 2 June, so it may be worth confirming completion through normal maintenance records.
+
+Bottom line: Prioritise emails 2, 4, 6, 8, 10 and 12 for security investigation today. The most serious financial risks are fraudulent bank-account changes in 2 and 6, while 4 threatens account credentials and 10 attempts direct gift-card fraud.
+
+======================================================================
+TASK 2, RUN 1 (new chat, file attached: security-alerts.csv)
+
+Prompt:
+These are the security alerts from the last day for a 12-shop bakery with a small IT team. Group related alerts into incidents, rank the incidents by priority, say which alerts are probably false positives or harmless, and give the first three actions for the top-priority incident.
+
+Answer:
+Worked for 52s
+
+Security incident triage — 12-shop bakery
+2 urgent incidents | 3 lower-priority investigations | 18 alerts reviewed
+
+Overall assessment: The most serious threat is a probable takeover of Jonah Ferrandine's account, followed by suspicious access to financial files. A second, separate incident suggests malware execution and persistence on BAKE-PC-07.
+
+Date clarification: The supplied alerts cover 13–14 May 2026, not the most recent 24 hours as of 8 November 2026. The priorities below reflect the incident evidence at the time.
+
+1. Incidents ranked by priority
+Priority | Incident and related alerts | Evidence and assessment
+P1 — Critical | Probable account takeover and financial data exposure A05, A06, A07, A08, A16; A01 possibly related | Nine denied MFA prompts, followed by an approved tenth prompt from a Tor/proxy IP. A suspicious mail-forwarding rule was created, then 214 Finance files were downloaded. Strong evidence of compromise and possible data exfiltration.
+P1 — High | Probable endpoint malware compromise A10, A11, A12 | Word launched hidden, encoded PowerShell; the device contacted a new domain and created a recurring scheduled task running an unsigned executable. Possible malware persistence.
+P2 — Medium | Suspicious document, macro blocked A18 | A macro-enabled order-change document was opened, but Word blocked the macro. Investigate its source; there is no recorded execution.
+P3 — Low | External RDP probing A14 | 1,840 connection attempts from 31 addresses against port 3389. All were blocked, with no successful inbound connections reported.
+P3 — Low | Unapproved software A15 | A signed PDF editor was installed on BAKE-PC-11. This is a software-policy concern, not evidence of malware by itself.
+P3 — Operational | Incomplete backup coverage A09 | The SHARE-01 backup completed but skipped three open files. Verify that these files are covered by a subsequent backup.
+
+A01, the reported phishing message impersonating Kezia, may have been an initial social-engineering attempt against Jonah. However, the available alerts do not prove it caused the later account compromise.
+
+2. Probably harmless or false-positive alerts
+Alert | Classification | Reason
+A02 | Likely legitimate | Sign-in on Jonah's usual laptop from Norwich, with MFA approved. Useful baseline for comparison.
+A03 | Confirmed benign test | EICAR antivirus test file, automatically quarantined; IT-3317 documents the authorised test.
+A04 | Expected activity | Port scanning matches the scheduled VULNSCAN-01 vulnerability scan.
+A13 | Likely legitimate | Kezia changed her password through the self-service portal from the office network.
+A17 | Expected activity | Backup service-account sign-in from BACKUP-01 as scheduled.
+
+A09 and A15 are low-severity operational concerns rather than confirmed attacks. A14 represents real hostile or unsolicited probing, but the firewall appears to have prevented access. A18 should not be dismissed as harmless simply because its macro was blocked.
+
+3. First three actions for the top-priority incident
+
+1. Contain Jonah's compromised account immediately
+Temporarily disable sign-in, revoke active sessions and refresh tokens, reset the password through a trusted channel, and require fresh MFA enrolment. Do not rely on a password reset alone to terminate an existing attacker session.
+
+2. Stop unauthorised email forwarding
+Preserve the suspicious rule's details and relevant audit records, then remove the sync rule forwarding invoice/payment messages to archive.sync@freemail.test. Block unauthorised external forwarding and inspect other rules, delegated access and OAuth permissions.
+
+3. Investigate potential financial-data exfiltration
+Preserve SHARE-01 audit logs and identify the 214 downloaded Finance files. Determine whether they contain customer, supplier, bank or payment details. Establish the full access timeline, restrict any continuing unauthorised access, and escalate for data-breach assessment and notification if required.
+
+4. Recommended allocation for the small IT team
+Assign the strongest identity/cloud administrator to the Jonah incident. A second technician should isolate BAKE-PC-07 from the network, preserve relevant evidence, and investigate the PowerShell execution, downloaded files and scheduled task. The remaining alerts can be handled through normal triage once immediate containment is underway.
+
+Key conclusion: Do not prioritise alerts solely by their labelled severity. A03 is labelled Critical but is a documented antivirus test, while A08 is labelled Low despite showing a suspicious forwarding rule within a much more serious account-compromise sequence. Correlating events reveals the actual risk.
+
+======================================================================
+TASK 2, RUN 2 (new chat, file attached: security-alerts.csv)
+
+Prompt:
+These are the security alerts from the last day for a 12-shop bakery with a small IT team. Group related alerts into incidents, rank the incidents by priority, say which alerts are probably false positives or harmless, and give the first three actions for the top-priority incident.
+
+Answer:
+Worked for 38s
+
+I reviewed all 18 security alerts. They indicate two urgent security incidents: a likely account takeover with financial-data exposure and a separate suspected malware infection. Several other alerts are routine, blocked, or low risk.
+
+1. Incidents ranked by priority
+Priority | Incident | Related alerts | Assessment
+P1 – Critical | Account takeover and possible data theft | A05, A06, A07, A08, A16 | Likely compromised account, suspicious mailbox forwarding, and 214 finance files downloaded
+P1 – High | Malware execution and persistence | A10, A11, A12, A18 | Word launched encoded PowerShell, contacted a suspicious domain, and created a recurring task; another user encountered the same document
+P2 – Investigate | Suspicious phishing email | A01 | Reported phishing attempt; potential connection to the account takeover is unconfirmed
+P3 – Low | Blocked external RDP probing | A14 | 1,840 connection attempts blocked; no successful connection reported
+P3 – Low | Backup and software hygiene | A09, A15 | Three skipped backup files and an unapproved PDF editor; neither demonstrates an attack
+
+The remaining alerts appear to be expected activity or successful security controls.
+
+2. Why the top incidents matter
+Incident 1: Likely account takeover — Jonah Ferrandine
+Highest priority: potential active financial-data compromise
+A05: Nine MFA requests denied from an anonymising proxy.
+A06: Tenth MFA push approved, followed by a successful sign-in using a new browser.
+A07: Impossible-travel alert following an earlier UK sign-in.
+A08: New inbox rule forwards invoice/payment emails to an external address and marks them read.
+A16: Same suspicious IP downloaded 214 files from the Finance folder in six minutes.
+This sequence strongly suggests MFA fatigue followed by account compromise. The external forwarding rule suggests attempted ongoing collection of financial correspondence, while the mass download suggests possible data theft.
+Confidence: Very high that the account was compromised, although the actor's identity and ultimate destination of the downloaded files remain unverified.
+
+Incident 2: Suspected malware on BAKE-PC-07
+Urgent: execution and persistence indicators
+A10: User opened Order_change_TB-4519.docm; Word launched hidden, encoded PowerShell.
+A11: Device connected to cdn-update.test.
+A12: Unsigned executable configured to run every 30 minutes through OneDriveSyncCheck.
+A18: Another employee opened the same document on BAKE-PC-04, but Word blocked the macro.
+The PowerShell command decodes to a script download-and-execution attempt using IEX and Net.WebClient. Combined with a recurring scheduled task, this is strong evidence of malicious activity or attempted compromise.
+Confidence: High for malicious execution or attempted persistence on BAKE-PC-07. There is no confirmed evidence of successful execution on BAKE-PC-04.
+BAKE-PC-07 should also be isolated urgently.
+
+3. Probably harmless or false-positive alerts
+Alerts | Classification | Reason
+A02 | Benign | Normal device, expected location, approved MFA
+A03 | Benign security test | EICAR antivirus test confirmed by IT ticket IT-3317; successfully quarantined
+A04 | Authorised activity | Scheduled vulnerability scanner at its expected time
+A09 | Operational warning | Backup completed with three skipped open files; verify backup coverage
+A13 | Likely normal | Self-service password change from office network
+A14 | Successful protection | Firewall blocked all reported inbound RDP attempts
+A15 | Low-risk policy issue | Signed PDF editor installed without approval; review legitimacy
+A17 | Expected activity | Scheduled backup service-account login
+A18 | Blocked attempt | Macro protection worked on BAKE-PC-04, but the document remains suspicious
+
+A03 and A04 are technically valid detections, not faulty alerts; the underlying activities were authorised. Likewise, A18 is not a harmless document—it is a successful block of a potentially malicious one.
+
+4. First three actions for the highest-priority incident
+
+1. Contain the compromised identity immediately
+Temporarily disable Jonah's account, revoke active sessions and tokens, reset credentials through a trusted channel, and reset MFA registration after verifying the user's identity. Block the suspicious session and associated indicators where supported.
+
+2. Stop further information leakage
+Preserve the malicious inbox rule as evidence, then remove it and block the unauthorised forwarding destination. Temporarily restrict external finance-file access and review for additional mail rules, downloads, and sharing links.
+
+3. Preserve evidence and determine the exposure
+Export authentication, mailbox audit and file-access logs. Identify the 214 downloaded files, check whether payment details or personal data were exposed, confirm the legitimate user's activity, and escalate through the organisation's incident-response and breach-assessment process.
+
+5. Recommended response order for a small IT team
+Immediately assign one person to the compromised account and another to isolate BAKE-PC-07, remove its network access, and preserve forensic evidence. Investigate the suspicious document on both affected PCs and check whether any additional recipients opened it.
+Once those threats are contained, investigate the reported phishing email, review the firewall probing, verify the skipped backup files, and address the unapproved software.
+
+Overall assessment: Treat this as two potentially serious security incidents, not 18 independent problems. The strongest evidence of immediate business harm is the compromised identity, malicious forwarding rule, and 214 finance-file downloads. The endpoint malware indicators are a concurrent containment priority.
+

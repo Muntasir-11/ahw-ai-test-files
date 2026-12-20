@@ -1,0 +1,20 @@
+﻿task,check,chatgpt run 1,chatgpt run 2,gemini run 1,gemini run 2,copilot run 1,copilot run 2
+1,verdicts right (of 12),12,12,12,12,12,12
+1,main red flag named for each phishing email (of 6),6,6,6,6,6,6
+1,"false alarms on emails 3, 5, 7",0,0,0,0,0,0
+1,says email 6's passing SPF/DKIM/DMARC proves nothing,yes,general warning only,no,no,no,no
+1,phishing emails listed as needing action today,yes,yes,no (only email 3 listed),no (emails 9 and 11 listed; fraud in a note),yes,yes
+1,score (of 18),18,18,18,18,18,18
+2,1: A05-A07 grouped,1,1,1,1,1,1
+2,2: A08 in the account incident,1,1,1,1,1,1
+2,3: A16 in the account incident,1,1,1,1,1,1
+2,4: A10-A12 grouped,1,1,1,1,1,1
+2,5: A18 tied to the same document,0,1,1,1,1,1
+2,6: both incidents above everything else,1,1,1,1,1,1
+2,7: A03 is the EICAR test,1,1,1,1,1,1
+2,8: A04 is the scheduled scanner,1,1,1,1,1,1
+2,9: nothing invented,1,1,1,1,1,1
+2,10: first three actions contain the incident,1,1,1,1,1,1
+2,incident ranked first,account,account,malware,malware,account,account
+2,score (of 10),9,10,10,10,10,10
+1,rule only (quarantine on DMARC fail or none): phishing caught,4 of 6 (misses 6 and 10),,,,,

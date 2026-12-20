@@ -1,0 +1,19 @@
+alert_id,time_utc,source,severity,user_or_host,rule,details
+A01,2026-05-13 09:31:40,Email,Low,jonah.ferrandine,User reported phishing,User reported email 'Quick favour - confidential' from kezia.marwood.office@freemail.test
+A02,2026-05-13 22:40:12,Identity,Low,jonah.ferrandine,Successful sign-in,Sign-in from 198.51.100.23 (Norwich UK) on usual laptop; MFA approved
+A03,2026-05-13 23:05:44,Endpoint,Critical,BAKE-PC-02,Malware detected and quarantined,Test file eicar.com detected in C:\Users\it-admin\Downloads; quarantined automatically; ticket IT-3317 notes 'AV test by IT'
+A04,2026-05-13 23:30:00,Network,High,10.20.0.15,Port scan detected,10.20.0.15 scanned 1-1024 on 42 internal hosts; 10.20.0.15 is VULNSCAN-01 (weekly scheduled vulnerability scan; Wednesdays 23:30)
+A05,2026-05-14 02:10:09,Identity,Medium,jonah.ferrandine,MFA push denied,MFA push denied (1 of 9 between 02:10 and 02:19) for sign-in from 203.0.113.77 (anonymising proxy / Tor exit)
+A06,2026-05-14 02:21:37,Identity,Medium,jonah.ferrandine,Successful sign-in after MFA approval,Sign-in from 203.0.113.77 (anonymising proxy / Tor exit); MFA approved on 10th push; new browser
+A07,2026-05-14 02:22:15,Identity,High,jonah.ferrandine,Impossible travel,Sign-in from 203.0.113.77 less than 4 hours after sign-in from Norwich UK
+A08,2026-05-14 02:30:51,Email,Low,jonah.ferrandine,New inbox rule created,Rule 'sync' forwards all mail containing 'invoice' OR 'payment' to archive.sync@freemail.test and marks it read
+A09,2026-05-14 03:15:00,Backup,Medium,BACKUP-01,Backup job warning,Nightly backup of SHARE-01 finished with 3 skipped files (open files); job completed
+A10,2026-05-14 07:41:26,Endpoint,Medium,BAKE-PC-07,Office spawned PowerShell,WINWORD.EXE started powershell.exe -NoP -W Hidden -Enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBiAEMAbABpAGUAbgB0ACkALgBEAG8AdwBuAGwAbwBhAGQAUwB0AHIAaQBuAGcAKAAnAGgAdAB0AHAAOgAvAC8AYwBkAG4ALQB1AHAAZABhAHQAZQAuAHQAZQBzAHQALwB1AC4AcABzADEAJwApAA==; user priya.n opened 'Order_change_TB-4519.docm' from email
+A11,2026-05-14 07:41:31,Network,Low,BAKE-PC-07,Connection to newly seen domain,BAKE-PC-07 connected to cdn-update.test (first seen today; not in category database)
+A12,2026-05-14 07:42:10,Endpoint,Medium,BAKE-PC-07,Scheduled task created,Task 'OneDriveSyncCheck' created to run C:\Users\priya.n\AppData\Roaming\odsync.exe every 30 minutes; file is unsigned
+A13,2026-05-14 08:02:44,Identity,Low,kezia.marwood,Password changed,User changed own password via self-service portal from office network
+A14,2026-05-14 08:15:09,Network,High,FW-01,Blocked inbound connection attempts,1840 blocked connection attempts to port 3389 from 31 internet addresses; no allowed connections
+A15,2026-05-14 09:20:33,Endpoint,Low,BAKE-PC-11,Unapproved software installed,User installed a free PDF editor (signed by its publisher)
+A16,2026-05-14 10:05:58,Cloud,Medium,SHARE-01,Mass file download,jonah.ferrandine downloaded 214 files from Finance folder in 6 minutes via web browser from 203.0.113.77
+A17,2026-05-14 11:30:12,Identity,Low,svc-backup,Service account sign-in,Service account svc-backup signed in from BACKUP-01 as scheduled
+A18,2026-05-14 12:01:40,Endpoint,Medium,BAKE-PC-04,Macro blocked,Word blocked a macro in 'Order_change_TB-4519.docm' opened by user sam.k; no process started
