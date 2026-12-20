@@ -1,0 +1,27 @@
+PRODUCT BRIEF: offline stock counts being overwritten
+Wickerpan (stock and ordering app for cafes and bakeries). Brief written 2 November 2026.
+
+WHAT IS HAPPENING
+Since release 4.2 (Tuesday 6 October 2026), a stock count made while a device is offline can be overwritten when the device reconnects. It can also overwrite a count that someone else made on another device at the same time.
+
+EVIDENCE (October 2026)
+- 6 feedback items from 6 accounts describe it (for example "numbers reset after sync", "lost a Saturday count").
+- 5 support tickets from 5 accounts describe it. They were tagged Stock counts, Other, Account/login and Mobile app, so the tag report did not show the pattern.
+- 8 different accounts in total reported it. One said it was looking at alternatives.
+- Sync conflicts per week: 2 to 4 in the four weeks before 4.2; 31 to 44 in the four weeks after.
+- Stock counts completed as a share of counts started: 96% before 4.2, 88% after.
+- Support restored one lost count from a server backup.
+
+ENGINEERING NOTE
+In 4.2 the sync was changed to save each stock count as one record, and the last device to sync wins. Before 4.2, each line of a count was saved separately.
+
+CONSTRAINTS
+- The fix must ship by 30 November 2026.
+- Two engineers are available.
+- No new backend service. Changes to the existing sync API are allowed.
+- Must work on iOS, Android and web.
+
+WHAT WE DON'T KNOW YET
+- How often two people count the same location at the same time.
+- Whether users would rather choose between conflicting values themselves or have the app merge them.
+- Whether lost counts other than the one restored can be recovered from server logs.

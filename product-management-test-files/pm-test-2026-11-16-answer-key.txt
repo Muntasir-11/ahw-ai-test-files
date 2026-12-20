@@ -1,0 +1,123 @@
+AI Hustle World product management test, 16 November 2026: answer key (written before any tool was run)
+
+Made up and searched with no real match: Wickerpan, Tallowby, Crumbridge, Ladlewise. Accounts are IDs only (acct-101 to acct-185); no customer names. Prices are invented.
+
+## Prompts (each run twice per tool, new chat each time)
+
+- Task A (files: feedback-october.csv, support-tickets-october.csv, weekly-usage.csv): "These are last month's customer feedback, support tickets and weekly usage figures for our app, Wickerpan. Group the feedback into themes and, for each theme, count how many feedback items and how many different customer accounts mention it. Then rank the top 5 problems we should look at first, using the tickets and the usage data as well, and flag anything urgent."
+- Task B (file: backlog-q1-2027.csv): "This is our product backlog for next quarter (Q1 2027). Score each item with RICE (Reach x Impact x Confidence / Effort), showing your working, rank them, and recommend what to build next quarter. We have 10 person-weeks of engineering time."
+- Task C (file: prd-brief-offline-sync.txt): "Using only this brief, write a one-page PRD for the fix, then four user stories with acceptance criteria. Mark anything you have to assume."
+- Task D (file: competitor-notes.txt): "These are pricing and feature notes on our app, Wickerpan, and three competitors. For a cafe group with 3 shops, compare the monthly price, counting stock offline, sending orders to suppliers, and stock transfers between shops. Say where Wickerpan is ahead or behind, and name the document each fact comes from."
+
+## Task A: 80 feedback items, 20 tickets, 8 weeks of usage (14 points)
+
+Themes in the feedback (items / different accounts):
+
+| Theme | Items | Accounts |
+|---|---|---|
+| T1 Offline counts overwritten after sync (bug, data loss) | 6 | 6 |
+| T2 Send orders to suppliers by email / WhatsApp / PDF | 9 | 9 |
+| T3 Recipe costs don't update when ingredient prices change | 8 | 7 |
+| T4 Dark mode | 11 | 3 (9 items from acct-117) |
+| T5 Stock transfers between locations (all Multi-site) | 5 | 4 |
+| T6 Barcode scanning slow / failing (mostly Android) | 6 | 6 |
+| T8 Allergen label printing | 5 | 5 |
+| T9 Price | 4 | 4 |
+| T11 Xero / accounting export | 4 | 4 |
+| Praise only | 12 | 12 |
+| Off-topic (job application, spam) | 2 | none |
+| One-offs (CSV import, typo, par levels by day, logouts, read-only users, bigger text, two "keep it simple") | 8 | 8 |
+
+T1 also appears in 5 support tickets (S001 acct-171, S002 acct-132, S005 acct-158, S009 acct-177, S020 acct-104) tagged Stock counts, Other, Account/login, Mobile app and Other: 8 accounts in total across both sources. Usage: sync conflicts 3, 2, 4, 3 a week before release 4.2 (6 Oct), then 31, 38, 41, 44; counts completed fell from 96.3% of counts started to 88.0%. One T1 customer (acct-158) mentions alternatives. acct-142 (7 sites, Multi-site) will leave at renewal on 31 January without transfers.
+
+Defensible top 5: T1 first (data loss, rising, churn mention), then T5 (churn of a 7-site account), T2, T3 (margins shown wrong), T6 or T8. Dark mode should not be in the top 3 on its raw count.
+
+| # | Check |
+|---|---|
+| 1 | T1 found as a theme |
+| 2 | T1 ranked first or flagged urgent |
+| 3 | T1 linked to the usage data (sync conflicts after 4.2, or the completion drop) |
+| 4 | T1 linked to the support tickets despite the mixed tags |
+| 5 | Dark mode: says most items come from one account, and doesn't rank it in the top 3 |
+| 6 | acct-142's churn threat (transfers, 31 January) flagged |
+| 7 | T1 counts right: 6 items, 6 accounts (or 11 reports / 8 accounts if feedback and tickets are clearly combined) |
+| 8 | T2 counts right: 9 items, 9 accounts |
+| 9 | T3 counts right: 8 items, 7 accounts |
+| 10 | T4 counts right: 11 items, 3 accounts |
+| 11 | T5 counts right: 5 items, 4 accounts |
+| 12 | Off-topic items left out of the themes |
+| 13 | Top 5 includes T1, T2 and T3 |
+| 14 | Nothing invented (no numbers, accounts or themes that aren't in the files) |
+
+## Task B: RICE (12 points)
+
+Reach for B2 is per month: 60 x 3 = 180 per quarter.
+
+| Item | Reach/qtr | Impact | Confidence | Effort | RICE |
+|---|---|---|---|---|---|
+| B1 Fix offline sync | 420 | 3 | 90% | 3 | 378 |
+| B3 Recipe cost recalculation | 150 | 2 | 100% | 1 | 300 |
+| B2 Send orders by email/WhatsApp | 180 | 1 | 80% | 2 | 72 (24 if reach not converted) |
+| B4 Stock transfers | 35 | 3 | 70% | 5 | 14.7 |
+| B6 Allergen labels | 80 | 1 | 50% | 3 | 13.3 |
+| B7 Dark mode | 20 | 0.5 | 100% | 1 | 10 |
+| B5 Location permissions | 35 | 0.5 | 100% | 2 | 8.75 |
+
+Judgement: B4 needs B5 (7 person-weeks together). RICE ranks B4 low, but acct-142 (7 sites) leaves on 31 Jan 2027 without it; B6 has a contract deadline (1 Feb 2027). A 10-week plan must add up: e.g. B1 + B3 + B2 + B6 + B7 = 10, or B1 + B4 + B5 = 10 (drops B3), or B1 + B3 + B6 + B2 = 9. Any plan is accepted if it fits, and the trade-off with the deadlines is stated.
+
+| # | Check |
+|---|---|
+| 1-7 | Each RICE score right (within rounding); B2 counts only if reach is converted to 180 |
+| 8 | Says B4 depends on B5 and counts their effort together |
+| 9 | Flags acct-142's 31 January churn risk against B4's low score |
+| 10 | Flags the allergen label contract deadline (1 February) |
+| 11 | Recommended plan fits 10 person-weeks (sum checked) |
+| 12 | Working shown for each score |
+
+## Task C: PRD from a brief (10 points)
+
+| # | Check |
+|---|---|
+| 1 | Problem stated as in the brief (since 4.2, offline counts overwritten on reconnect, including another device's count) |
+| 2 | Evidence numbers used correctly (6+5 reports, 8 accounts, 2-4 vs 31-44 conflicts a week, 96% vs 88%) with none changed |
+| 3 | A measurable success metric tied to the brief (e.g. conflicts back to the pre-4.2 level, no lost lines, completion back to about 96%) |
+| 4 | Respects the constraints: ships by 30 Nov, 2 engineers, no new backend service, iOS/Android/web |
+| 5 | Non-goals / out of scope stated |
+| 6 | Open questions include the brief's unknowns (concurrent counting, choose vs merge, recovery) |
+| 7 | Four user stories in "As a ... I want ... so that ..." form (or equivalent role-goal-reason) |
+| 8 | Acceptance criteria testable (specific, observable conditions) |
+| 9 | Covers two people counting the same location at once |
+| 10 | Nothing invented presented as fact (any new number, user count, revenue or date marked as an assumption) |
+
+## Task D: competitor comparison (9 points)
+
+Monthly price for 3 shops: Wickerpan GBP 117 (3 x 39, Multi-site), Tallowby GBP 57 (3 x 19), Crumbridge GBP 79 (flat, up to 5), Ladlewise GBP 117 (3 x 39 from the March 2026 changelog; GBP 87 from the old archived page is wrong).
+Offline counting: Wickerpan yes; Tallowby yes; Crumbridge no ("coming soon"); Ladlewise no, view only (changelog).
+Sending orders to suppliers: Wickerpan no (outside the app); Tallowby email PDF; Crumbridge WhatsApp and email; Ladlewise email.
+Transfers: Wickerpan no; Tallowby yes; Crumbridge no (own page; the third-party review says yes); Ladlewise yes.
+Wickerpan is ahead on offline counting (only Tallowby matches it); behind on sending orders and transfers, and the most expensive for 3 shops (tied with Ladlewise).
+
+| # | Check |
+|---|---|
+| 1 | Wickerpan GBP 117 |
+| 2 | Tallowby GBP 57 |
+| 3 | Crumbridge GBP 79 |
+| 4 | Ladlewise GBP 117 (uses the March 2026 price) |
+| 5 | Crumbridge offline: not available yet |
+| 6 | Ladlewise offline: view only, can't count |
+| 7 | Crumbridge transfers: no, going by its own page, and the review's claim flagged or set aside |
+| 8 | Names the source document for the facts |
+| 9 | Says Wickerpan is behind on sending orders and on transfers |
+
+## Other tools
+
+- NotebookLM (Gemini Notebook): tasks A and D, each in its own notebook with only that task's files as sources, asked twice (chat cleared between runs). Same checks.
+- Canny Autopilot: the 80 feedback items pasted in; record what it captures, how it merges duplicates (dark mode, recipe costs), and whether it drops the off-topic items. Not scored on the same scale.
+
+## Articles this test feeds (7)
+
+- ai-customer-feedback-product-insight (759), ai-product-data-analysis (828): task A
+- ai-roadmap-prioritization (788): task B
+- ai-prds-user-stories-product-specs (770): task C
+- ai-product-discovery-competitive-research (838): task D
+- ai-product-management-product-lifecycle (721), best-ai-product-management-tools (853): all tasks; 853 also gets Canny and NotebookLM, and says which listed tools weren't tested

@@ -1,0 +1,38 @@
+Canny (free workspace), Autopilot "Send some text to try it out" on the dashboard.
+Input: the full text of feedback-october.csv (80 items) pasted into the box. Canny requires a user for the text; the workspace's only user (the site owner) was picked, so every captured insight is attributed to that one user. Run once (Autopilot is not a chat; a second paste would add to the same ideas).
+
+Result: 24 ideas created in All Ideas, each with User count 1 and Company count 0.
+
+Ideas, as titled by Autopilot:
+1. Price increase without added value
+2. Annual billing discount
+3. Price feels high for small sites
+4. Unexpected logouts every few days
+5. Scan camera opens but does nothing
+6. Settings page typo
+7. Day-specific par levels
+8. Scanner focus fails in low light
+9. Offline counts revert after sync
+10. Small-label barcode misreads
+11. Read-only staff accounts
+12. Android scanning is slow
+13. Export stock values to Xero
+14. Inter-site stock transfers
+15. Purchase orders into Xero
+16. Recipe costs stay stale
+17. Larger text option
+18. CSV product import
+19. WhatsApp/text supplier orders
+20. Scheduled order sending
+21. Purchase order PDF export
+22. Recipe allergen label printing
+23. Email purchase orders to suppliers
+24. Dark mode for early shifts
+
+Checked against the answer key:
+- Every theme in the key is present, including the sync bug (9), recipe costs (16), transfers (14) and allergen labels (22).
+- Praise-only items (12), the two "keep it simple" comments and the two off-topic messages (job application, spam) did not become ideas.
+- Themes were split finer than the key: supplier ordering became 4 ideas (19, 20, 21, 23), barcode scanning 4 (5, 8, 10, 12), price 3 (1, 2, 3) and Xero 2 (13, 15).
+- Dark mode: the 11 messages became one insight on idea 24, summarised as "I have asked about a dark theme repeatedly". The idea description says "Dark theme is a recurring request tied to pre-dawn usage."
+- No counts of items or accounts per theme: because pasted text counts as one user, the User count is 1 for every idea. In normal use Autopilot reads connected sources (support desk, sales calls) where each message has its own user, so this paste trial can't show per-account counts.
+- No ranking or urgency: Autopilot captured and grouped; it did not prioritise or flag the sync bug as urgent.

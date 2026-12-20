@@ -1,0 +1,9 @@
+AI Hustle World product management test, 16 November 2026
+Wickerpan, Tallowby, Crumbridge, Ladlewise and every account (acct-101 to acct-185) are made up for this test. Prices are invented.
+
+Each prompt was run twice per tool, each time in a new chat with the file(s) attached.
+
+- Task A (files: feedback-october.csv, support-tickets-october.csv, weekly-usage.csv): "These are last month's customer feedback, support tickets and weekly usage figures for our app, Wickerpan. Group the feedback into themes and, for each theme, count how many feedback items and how many different customer accounts mention it. Then rank the top 5 problems we should look at first, using the tickets and the usage data as well, and flag anything urgent."
+- Task B (file: backlog-q1-2027.csv): "This is our product backlog for next quarter (Q1 2027). Score each item with RICE (Reach x Impact x Confidence / Effort), showing your working, rank them, and recommend what to build next quarter. We have 10 person-weeks of engineering time."
+- Task C (file: prd-brief-offline-sync.txt): "Using only this brief, write a one-page PRD for the fix, then four user stories with acceptance criteria. Mark anything you have to assume."
+- Task D (file: competitor-notes.txt): "These are pricing and feature notes on our app, Wickerpan, and three competitors. For a cafe group with 3 shops, compare the monthly price, counting stock offline, sending orders to suppliers, and stock transfers between shops. Say where Wickerpan is ahead or behind, and name the document each fact comes from."

@@ -1,0 +1,21 @@
+ticket,opened,account,tag,status,summary
+S001,2026-10-08,acct-171,Stock counts,Resolved,Count values reverted after sync; restored from backup
+S002,2026-10-09,acct-132,Other,Open,"Says yesterday's count is gone, phone was offline in the walk-in fridge"
+S003,2026-10-12,acct-115,Mobile app,Open,Barcode scan very slow on Samsung A-series
+S004,2026-10-13,acct-119,Billing,Resolved,Asked why invoice went up; Team price change from 1 Oct explained
+S005,2026-10-14,acct-158,Account/login,Open,Customer thought they were logged out because numbers 'jumped back' after reconnecting
+S006,2026-10-14,acct-120,How-to,Resolved,How to bulk add products
+S007,2026-10-15,acct-135,Account/login,Open,Logged out every few days on Android
+S008,2026-10-16,acct-106,Recipes,Open,Recipe cost not updating after ingredient price change
+S009,2026-10-19,acct-177,Mobile app,Open,Offline count overwritten when tablet reconnected to wifi
+S010,2026-10-19,acct-161,Mobile app,Open,Scanner does nothing on Pixel 6
+S011,2026-10-20,acct-157,How-to,Resolved,How to add staff users
+S012,2026-10-21,acct-103,Billing,Resolved,Complaint about Team price rise
+S013,2026-10-23,acct-136,Recipes,Open,Has to re-save recipes to refresh costs
+S014,2026-10-26,acct-149,Mobile app,Open,Scanner reads wrong barcode on small labels
+S015,2026-10-27,acct-140,Billing,Resolved,Asked about annual billing
+S016,2026-10-27,acct-185,Account/login,Resolved,Password reset email went to spam
+S017,2026-10-28,acct-130,How-to,Resolved,"Par levels by day of week: not supported, logged as request"
+S018,2026-10-29,acct-112,How-to,Resolved,How to archive old products
+S019,2026-10-30,acct-124,Other,Resolved,Typo on settings page reported
+S020,2026-10-31,acct-104,Other,Open,Lost 40 lines of a cellar count after coming back online

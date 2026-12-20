@@ -1,0 +1,81 @@
+id,date,channel,account,plan,text
+F001,2026-10-01,in-app,acct-106,Team,Changed the price of butter in ingredients but my croissant cost didn't change.
+F002,2026-10-01,in-app,acct-117,Solo,Any update on dark mode?
+F003,2026-10-02,in-app,acct-117,Solo,I'll keep asking until you add dark mode :)
+F004,2026-10-03,in-app,acct-138,Solo,Label printing with ingredients and allergens in bold would be ideal.
+F005,2026-10-03,in-app,acct-155,Team,Need recipe cost to recalculate when invoice prices change.
+F006,2026-10-04,email,,,"Hi, are you hiring developers? I've attached my CV."
+F007,2026-10-04,in-app,acct-118,Solo,Recipe costs are stale. Flour went up 12% and the margins screen still shows the old cost.
+F008,2026-10-04,in-app,acct-127,Team,Please add 'email order to supplier'. Right now I screenshot the order screen.
+F009,2026-10-05,in-app,acct-117,Solo,"Dark mode. That's it, that's the feedback."
+F010,2026-10-05,NPS comment (score 10),acct-121,Team,Easy to train new staff on it.
+F011,2026-10-05,in-app,acct-133,Solo,"Camera scan is slow on Android, fine on my iPad."
+F012,2026-10-05,in-app,acct-153,Team,"Keep it simple please. I don't need integrations, just counts and orders."
+F013,2026-10-06,app review (5 stars),acct-141,Team,Simple and does what it says.
+F014,2026-10-06,in-app,acct-148,Team,The par levels feature is genius.
+F015,2026-10-06,in-app,acct-172,Solo,Bigger text option for older staff?
+F016,2026-10-08,in-app,acct-119,Team,GBP 45 a month is steep for a single cafe.
+F017,2026-10-08,app review (2 stars),acct-122,Solo,Used to be great. Since the October update my counts don't stick if the wifi drops. Not what you want at 6am.
+F018,2026-10-09,email,acct-103,Team,Team plan price went up and we didn't get any new features.
+F019,2026-10-09,in-app,acct-113,Team,Our veg supplier only takes orders by WhatsApp. Copying lines across by hand every night.
+F020,2026-10-09,in-app,acct-117,Solo,The white screen is blinding at 4am. DARK MODE.
+F021,2026-10-09,in-app,acct-120,Team,Can I import my product list from a CSV?
+F022,2026-10-09,in-app,acct-178,Multi-site,Can't see how to move stock from our central kitchen to the shops.
+F023,2026-10-10,in-app,acct-117,Solo,Me again. Dark mode?
+F024,2026-10-10,in-app,acct-123,Solo,"We need the allergen info from recipes on our labels, currently retyping."
+F025,2026-10-11,email,acct-116,Solo,Support were really helpful when I set up.
+F026,2026-10-12,email,acct-169,Solo,Any accounting integration planned (Xero)?
+F027,2026-10-13,in-app,acct-112,Team,"Please don't add too many features, the simplicity is why we chose you."
+F028,2026-10-13,in-app,acct-124,Solo,Typo on the settings page: 'Recieve'.
+F029,2026-10-13,in-app,acct-129,Solo,A dark theme for early shifts would be nice.
+F030,2026-10-13,in-app,acct-157,Team,Can staff have read-only accounts?
+F031,2026-10-14,in-app,,,Boost your SEO ranking today!!! Click here
+F032,2026-10-14,in-app,acct-128,Solo,"Accountant wants closing stock in Xero, can you integrate?"
+F033,2026-10-14,NPS comment (score 10),acct-173,Team,Our waste is down 18% since we started using it.
+F034,2026-10-15,email,acct-131,Solo,Export order as PDF please!
+F035,2026-10-15,NPS comment (score 7),acct-165,Multi-site,Inter-site transfer is the one thing missing for us.
+F036,2026-10-15,in-app,acct-168,Solo,re-saving 60 recipes every time eggs go up is not sustainable
+F037,2026-10-16,email,acct-140,Team,Would pay annually if there was a discount.
+F038,2026-10-17,in-app,acct-102,Team,Can I send the order straight to my supplier on WhatsApp? He doesn't read email.
+F039,2026-10-17,app review (5 stars),acct-110,Solo,Best stock app we've tried for a small bakery.
+F040,2026-10-17,in-app,acct-117,Solo,Please please dark mode
+F041,2026-10-17,email,acct-118,Solo,Following up on recipe costs: still showing September prices.
+F042,2026-10-18,in-app,acct-126,Team,"Love the waste log, it's changed how we bake."
+F043,2026-10-18,email,acct-146,Team,Xero integration for purchase orders would be great.
+F044,2026-10-18,in-app,acct-170,Team,Print labels from recipes (with allergens)?
+F045,2026-10-18,in-app,acct-176,Team,Any plans for sending purchase orders by text or WhatsApp?
+F046,2026-10-19,email,acct-139,Multi-site,"Two of us counted the same shop at once, one on wifi and one offline. Whoever synced last wiped the other's numbers. Is that expected?"
+F047,2026-10-19,in-app,acct-149,Solo,Scanning keeps reading the wrong barcode on small labels.
+F048,2026-10-20,NPS comment (score 9),acct-154,Team,"Very happy, would recommend."
+F049,2026-10-20,call note,acct-158,Solo,"Customer said stock figures 'jumped back' after the phone reconnected. Thinks it happened twice this month. Very annoyed, mentioned looking at alternatives."
+F050,2026-10-21,in-app,acct-107,Team,"Scanner won't focus on my Android phone, have to type barcodes."
+F051,2026-10-21,in-app,acct-115,Team,Barcode scanning takes 5-6 seconds per item on Samsung.
+F052,2026-10-21,in-app,acct-117,Solo,Dark mode please
+F053,2026-10-21,call note,acct-142,Multi-site,Ops manager says if transfers aren't in by January they'll move all 7 sites to another system at renewal (31 January).
+F054,2026-10-21,email,acct-162,Team,Thank you for the quick fix last week!
+F055,2026-10-22,in-app,acct-125,Team,Is recipe costing meant to update automatically when supplier prices change? Mine doesn't.
+F056,2026-10-22,in-app,acct-130,Team,Would like to set different par levels for weekdays and weekends.
+F057,2026-10-22,app review (3 stars),acct-166,Team,"Good app, a bit pricey for what it does."
+F058,2026-10-24,in-app,acct-105,Solo,"The new ordering screen is so much quicker, thanks!"
+F059,2026-10-24,in-app,acct-109,Solo,Would love a PDF of the purchase order I can email to the dairy.
+F060,2026-10-24,in-app,acct-117,Solo,Still no dark mode?
+F061,2026-10-24,in-app,acct-134,Solo,Just wanted to say the app is great.
+F062,2026-10-24,email,acct-139,Multi-site,We move stock between our 3 shops daily and have to log it as waste in one and a delivery in the other. Need proper transfers.
+F063,2026-10-24,NPS comment (score 6),acct-145,Solo,"Love the app overall, the ordering screen is brilliant. Only niggle: lost a Saturday count when my phone went into flight mode on the train."
+F064,2026-10-25,in-app,acct-101,Team,"Brilliant app, saves me an hour a week."
+F065,2026-10-25,in-app,acct-160,Solo,Option for dark mode?
+F066,2026-10-25,in-app,acct-171,Team,"Numbers reset after sync?? I counted 12 trays of butter, now it says 3 again."
+F067,2026-10-25,in-app,acct-174,Team,barcode scanner unusable in low light
+F068,2026-10-26,in-app,acct-111,Solo,Can it print allergen labels for grab-and-go items?
+F069,2026-10-27,in-app,acct-150,Team,Send orders to suppliers directly from the app (email is fine).
+F070,2026-10-28,in-app,acct-144,Solo,WhatsApp integration for orders would save me 20 minutes a day.
+F071,2026-10-28,in-app,acct-152,Solo,Allergen labels please. Our reseller requires them on all packaged items from February.
+F072,2026-10-28,in-app,acct-163,Solo,It'd be great if the order went to the supplier automatically at 8pm.
+F073,2026-10-29,in-app,acct-117,Solo,Dark mode would make this app perfect
+F074,2026-10-29,in-app,acct-135,Solo,The app logs me out every few days.
+F075,2026-10-29,in-app,acct-136,Solo,"The costing page is wrong after I update an ingredient price, I have to re-save every recipe."
+F076,2026-10-29,in-app,acct-142,Multi-site,"Transfers between locations please, our stock values are a mess."
+F077,2026-10-30,email,acct-108,Solo,Export stock value to Xero at month end?
+F078,2026-10-30,in-app,acct-161,Solo,Scan button opens the camera but nothing happens (Pixel 6).
+F079,2026-10-31,in-app,acct-104,Team,Did a full stock count on the tablet in the cellar (no signal down there) and when I came back up half the numbers had gone back to last week's. Had to redo 40 lines.
+F080,2026-10-31,in-app,acct-147,Solo,Margins on cakes looked too good to be true. Turns out the costs never refreshed.

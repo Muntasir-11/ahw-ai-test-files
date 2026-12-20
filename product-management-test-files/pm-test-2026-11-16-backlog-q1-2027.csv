@@ -1,0 +1,8 @@
+id,item,reach,impact (0.25-3),confidence,effort (person-weeks),notes
+B1,Fix offline sync so counts aren't overwritten,420 accounts per quarter,3,90%,3,
+B2,Send orders to suppliers by email or WhatsApp,60 accounts per month,1,80%,2,Reach from the number of accounts that currently copy orders out by hand each month
+B3,Recalculate recipe costs when ingredient prices change,150 accounts per quarter,2,100%,1,
+B4,Stock transfers between locations,35 accounts per quarter,3,70%,5,Needs B5 (location permissions) first. acct-142 (7 sites) says it will leave at renewal on 31 Jan 2027 without transfers
+B5,Location permissions (who can see which site),35 accounts per quarter,0.5,100%,2,
+B6,Allergen label printing,80 accounts per quarter,1,50%,3,Our biggest reseller's contract requires allergen labels on packaged items from 1 Feb 2027
+B7,Dark mode,20 accounts per quarter,0.5,100%,1,

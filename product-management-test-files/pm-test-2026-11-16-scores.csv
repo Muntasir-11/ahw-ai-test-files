@@ -1,0 +1,16 @@
+﻿task,tool,run 1,run 2,out of,points lost
+A,ChatGPT,13,14,14,run 1: supplier ordering left out of the top 5
+A,Gemini,11,14,14,"run 1: sync, recipe-cost and supplier-ordering counts wrong (Xero merged in)"
+A,Copilot,11,10,14,"run 1: sync, supplier-ordering and dark-mode counts wrong; run 2: the same plus transfers"
+A,NotebookLM,13,14,14,run 1: two claims not in the data (a second account looking at alternatives; acct-139 as a churn risk)
+B,ChatGPT,12,12,12,
+B,Gemini,12,12,12,
+B,Copilot,12,not run,12,daily limit reached
+C,ChatGPT,10,10,10,
+C,Gemini,9,10,10,run 1: no non-goals / out of scope
+C,Copilot,not run,not run,10,daily limit reached
+D,ChatGPT,9,9,9,
+D,Gemini,8,8,9,both runs: did not name the document each fact came from
+D,NotebookLM,9,9,9,
+D,Copilot,not run,not run,9,daily limit reached
+A,Canny Autopilot,24 ideas,,not scored,all key themes captured; no counts per account; no ranking

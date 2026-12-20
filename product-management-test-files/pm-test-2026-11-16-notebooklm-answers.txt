@@ -1,0 +1,214 @@
+AI Hustle World product management test, 16 November 2026
+Wickerpan, Tallowby, Crumbridge, Ladlewise and every account (acct-101 to acct-185) are made up for this test. Prices are invented.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy.
+Tool: NotebookLM (shown as 'Gemini Notebook'), free
+======================================================================
+TASK A: FEEDBACK, TICKETS AND USAGE, RUN 1
+
+[NotebookLM (now named "Gemini Notebook"), free. The three files were added as "Copied text" sources with their contents unchanged, because the upload button opens a system file picker. Numbered citation markers are left out.]
+
+Here is the synthesized analysis of last month's customer feedback (80 total submissions), support tickets (20 tickets), and weekly usage trends for Wickerpan.
+
+1. Feedback Themes Breakdown
+Below is the complete grouping of feedback, ordered by volume of distinct customer accounts mentioning each theme:
+Theme | Feedback Items | Unique Accounts | Support Tickets | Key Observations & Details
+Positive Praise & Compliments | 12 | 12 | 0 | High satisfaction with ordering UI, waste tracking (waste down 18%), and staff onboarding ease.
+Supplier Ordering Enhancements | 9 | 9 | 0 | 4 accounts request WhatsApp ordering; 5 request direct email/PDF export and order automation.
+Recipe Cost Recalculation Bug | 8 | 7 | 2 (2 Open) | Ingredient price changes do not automatically update recipe costs or margins.
+Offline Sync & Data Loss Bug | 6 | 6 | 5 (4 Open) | Stock counts reset or overwrite upon reconnecting after offline use.
+Barcode Scanner Performance & Bugs | 6 | 6 | 3 (3 Open) | Camera scan fails on Pixel 6, slow (5–6s) on Samsung, misreads small labels, fails in low light.
+Label Printing & Allergen Info | 5 | 5 | 0 | Requests to print ingredient/allergen labels from recipes for grab-and-go items.
+Multi-Site Stock Transfers | 5 | 4 | 0 | Need capability to transfer stock between locations (kitchen to shop/inter-site).
+Pricing & Billing Concerns | 4 | 4 | 3 (0 Open) | Complaints regarding Team plan price increase (£45/mo) and inquiries for annual discounts.
+Accounting Integrations (Xero) | 4 | 4 | 0 | Requests to export closing stock values and POs directly to Xero.
+Dark Mode Request | 11 | 3 | 0 | Highly vocal theme, but 9 of the 11 items come from a single user (acct-117).
+Desire for Simplicity | 2 | 2 | 0 | Requests to avoid feature bloat/complex integrations.
+Session / Logout Bug (Android) | 1 | 1 | 1 (1 Open) | App logs out Android users every few days (acct-135).
+Single Feature & Usability Requests | 4 | 4 | 4 (0 Open) | Product CSV import, read-only staff accounts, weekday/weekend par levels, bigger font size.
+Minor UI Typo | 1 | 1 | 1 (0 Open) | Typo ('Recieve') on settings page (acct-124).
+Out-of-Scope / Spam | 2 | 0 | 0 | 1 job inquiry/CV, 1 SEO promotion spam message.
+
+2. Top 5 Ranked Problems to Address First
+By combining feedback counts, support ticket severity, and weekly usage metrics, here is the prioritized ranking of problems to resolve:
+
+Rank 1: Offline Sync & Data Loss Bug (Release 4.2 Regression) — 🚨 URGENT (P0)
+Metrics: 6 Feedback Items | 6 Accounts | 5 Support Tickets (4 Open: S002, S005, S009, S020)
+Usage Impact: Release 4.2 was deployed on Tue 6 Oct. Immediately following the update: Weekly sync conflicts surged ~14x, rising from 3/week in September up to 44/week by late October. Stock count completion rate dropped from 96–97% down to 87%, leaving ~220 stock counts per week failing or abandoned.
+Why It's #1: Active data loss occurs when phones/tablets reconnect after being offline (e.g., in cellar walk-in fridges). Users report losing up to 40 lines of stock data or having counts overwritten. Multiple accounts (acct-158, acct-122) explicitly mention looking at alternative software due to this bug.
+
+Rank 2: Recipe Cost Recalculation Bug
+Metrics: 8 Feedback Items | 7 Accounts | 2 Support Tickets (2 Open: S008, S013)
+Usage Impact: Customers view recipe costs ~650 times per week, making recipe margin tracking a core daily feature.
+Why It's #2: When ingredient prices are updated, recipe costs and profit margins fail to recalculate automatically (acct-106, acct-118, acct-125). Users are forced to manually open and re-save dozens of recipes (e.g., acct-168 notes re-saving 60 recipes manually whenever egg prices change). This leads to incorrect profit margin displays (acct-147).
+
+Rank 3: Multi-Site Stock Transfers — 🚨 COMMERCIAL RISK
+Metrics: 5 Feedback Items | 4 Accounts (representing 12+ physical locations) | 0 Tickets
+Why It's #3: Multi-site customers (acct-139, acct-142, acct-165, acct-178) cannot move stock between central kitchens and stores without logging them awkwardly as waste/deliveries.
+Commercial Impact: acct-142 (call note F053) explicitly stated that if stock transfers are not implemented by January, they will move all 7 sites to a competing system upon renewal on January 31.
+
+Rank 4: Barcode Scanner Performance & Device Failures
+Metrics: 6 Feedback Items | 6 Accounts | 3 Support Tickets (3 Open: S003, S010, S014)
+Why It's #4: Scanning is a primary entry method during stock takes. The scanner completely fails/does nothing on Pixel 6 (S010, F078), takes 5–6 seconds per scan on Samsung A-series (S003, F051), misreads small barcode labels (S014, F047), and struggles in low lighting (F067).
+
+Rank 5: Supplier Ordering Dispatch (WhatsApp, Email & PDF Exports)
+Metrics: 9 Feedback Items | 9 Accounts | 0 Tickets
+Usage Impact: High feature engagement with ~2,350 orders placed in-app every week.
+Why It's #5: 4 accounts (acct-102, acct-113, acct-144, acct-176) state their suppliers only accept orders via WhatsApp and do not check email. 5 other accounts request automated PO emailing or downloadable PDF orders (acct-109, acct-131). Adding direct WhatsApp/PDF dispatch would eliminate ~20 minutes of daily manual work per customer.
+
+3. Summary of Urgent Flags
+Immediate Technical Hotfix Required (P0): Fix the offline data sync overwriting logic introduced in Release 4.2 to halt data loss and curb rising customer churn threats.
+Key Account Churn Deadline: Deliver Multi-Site Stock Transfers before January 31 to prevent losing acct-142 (7 sites) and acct-139 (3 sites).
+Regulatory Deadline Flag: acct-152 noted that their reseller requires allergen labels on packaged grab-and-go items starting in February, making label printing a timely compliance requirement.
+💡 Would you like me to draft a product roadmap update or create a detailed report artifact summarizing these findings for your team?
+
+======================================================================
+TASK A: FEEDBACK, TICKETS AND USAGE, RUN 2
+
+[NotebookLM (now named "Gemini Notebook"), free. Run 2 used a copy of the run 1 notebook (same three sources; NotebookLM's copy leaves out the chat history). Citation markers and suggested follow-up questions are left out.]
+
+Feedback Themes & Breakdown
+Analyzing all 80 customer feedback items from last month reveals 12 distinct themes. Below is the breakdown of feedback items and unique customer accounts per theme:
+Theme | Feedback Items | Unique Accounts | Key Focus / Notes
+General Praise & Positive Feedback | 14 | 14 | High satisfaction with simplicity, setup support, waste tracking, and fast ordering.
+Dark Mode Request | 11 | 3 | Highly requested UI option, though heavily driven by one persistent account (acct-117 filed 9 of the 11 items).
+Supplier Ordering (WhatsApp / Email / PDF) | 9 | 9 | Top requested capability by unique account volume; users need direct WhatsApp integration, email dispatch, and PDF export.
+Recipe Costing & Stale Margins Bug | 8 | 7 | Recipe costings and profit margins fail to recalculate automatically when ingredient prices update.
+Barcode Scanning Issues | 6 | 6 | Slow scanning on Samsung, Pixel 6 camera opening failure, low-light issues, and misreading small labels.
+Offline Sync & Data Loss | 6 | 6 | Severe post-update regression; offline stock counts reset or overwrite upon reconnecting to Wi-Fi.
+Usability & Minor Feature Requests | 6 | 6 | Text scaling for older staff, CSV imports, settings typo, read-only accounts, par levels by weekday/weekend, and session logouts.
+Label Printing & Allergen Info | 5 | 5 | Printing grab-and-go labels directly from recipes with bold allergen tagging.
+Inter-Site Stock Transfers | 5 | 4 | Multi-location accounts needing stock transfers between central kitchens and retail shops.
+Accounting / Xero Integration | 4 | 4 | Exporting closing stock values and purchase orders to Xero at month-end.
+Pricing & Plan Options | 4 | 4 | Feedback on the October Team plan price change and requests for annual plan discounts.
+Spam / Unrelated | 2 | 0 | One developer job application CV and one external SEO marketing submission.
+
+Top 5 Problems to Address First
+Cross-analyzing customer feedback, support tickets, and weekly usage data yields the following ranked priority list:
+
+1. Offline Sync Regression & Data Loss (CRITICAL / URGENT)
+Why it's #1: Introduced in Release 4.2 (Tuesday, Oct 6). Offline stock counts fail to save properly or overwrite existing data when tablets reconnect to Wi-Fi. Users report losing up to 40 lines of counting data at a time.
+Usage Data Proof: Weekly sync conflicts skyrocketed by 12.8x—from an average of 3/week in September to 31, 38, 41, and 44 per week in October (154 total sync conflicts). The stock count completion rate dropped from 96.2% down to 87.0%, abandoning over 180–200 stock counts per week.
+Tickets & Feedback: 6 feedback items (F017, F046, F049, F063, F066, F079) and 5 support tickets (S001, S002, S005, S009, S020), with 4 tickets remaining open. Account acct-158 explicitly noted they are evaluating alternative software due to this issue (F049).
+
+2. Stale Recipe Costing & Auto-Update Bug (HIGH FINANCIAL SEVERITY / URGENT)
+Why it's #2: When ingredient prices or supplier invoice prices change, recipe costs and profit margins do not recalculate automatically. Users must manually open and re-save every single recipe (up to 60+ recipes) to refresh margins.
+Impact: Businesses are unknowingly making menu pricing and purchasing decisions based on false, outdated cost margins (F007, F080).
+Tickets & Feedback: 8 feedback items across 7 accounts (F001, F005, F007, F036, F041, F055, F075, F080) and 2 open support tickets (S008, S013). Usage figures show recipe cost views remain high (~650 views/week), meaning customers actively rely on this incorrect data.
+
+3. Inter-Site Stock Transfers (URGENT REVENUE & CHURN THREAT)
+Why it's #3: Multi-location customers currently cannot move inventory between central production kitchens and retail stores without misusing waste logs and delivery entries, polluting their inventory valuation.
+Churn Threat: Account acct-142 (a 7-site multi-location client) explicitly warned that if inter-site transfers are not released by January, they will move all 7 locations to a competitor at their January 31 renewal (F053).
+Feedback: 5 feedback entries from 4 high-value multi-site accounts (F022, F035, F053, F062, F076).
+
+4. Expanded Supplier Ordering Options (WhatsApp, Email & PDF Exports)
+Why it's #4: Highest customer demand by unique account count (9 distinct accounts). Many fresh produce and dairy suppliers only accept orders via WhatsApp, text, or email PDF.
+Impact: App usage metrics show over 2,350 orders placed weekly. The lack of direct WhatsApp or PDF export forces users into repetitive manual workarounds, such as taking screenshots or retyping order lines by hand every night (F008, F019, F070).
+Feedback: 9 feedback items across 9 unique accounts (F008, F019, F034, F038, F045, F059, F069, F070, F072).
+
+5. Barcode Scanner Mobile Failures & Latency
+Why it's #5: Hardware- and camera-level scanning issues degrade the core stock-counting workflow on Android and specific camera hardware.
+Specific Failures: Scanning takes 5–6 seconds per item on Samsung A-series (F051, S003), fails completely on Pixel 6 (F078, S010), misreads small item labels (F047, S014), and struggles in low lighting (F067).
+Tickets & Feedback: 6 feedback items across 6 accounts (F011, F047, F050, F051, F067, F078) and 3 support tickets (S003, S010, S014), all 3 of which remain open.
+
+Urgent Action Items Summary
+🚨 Immediate Patch Required (Release 4.2 Offline Sync): Roll back or hotfix the offline sync logic from Release 4.2 to resolve conflict resolution bugs and prevent user count data from being overwritten.
+🚨 Financial Data Integrity Fix (Recipe Costing): Deploy a background recalculation job to automatically update recipe costs and margins whenever ingredient prices change.
+🚨 Commercial Renewal Risk (Multi-Site Transfers): Prioritize the Inter-Site Stock Transfer feature for Q4 release to safeguard the 7-site renewal due on January 31 (acct-142).
+📊 Would you like me to put together a detailed executive summary report or roadmap artifact for your product team based on these findings?
+
+======================================================================
+TASK D: COMPETITOR NOTES, RUN 1
+
+[NotebookLM (now named "Gemini Notebook"), free. competitor-notes.txt added as a "Copied text" source with its content unchanged. Numbered citation markers are left out; the table's last column named documents for each row.]
+
+Here is the comparison for a cafe group operating 3 shops, based on your notes:
+
+Feature & Pricing Comparison (3 Shops)
+App | Monthly Price (3 Shops) | Counting Stock Offline | Sending Orders to Suppliers | Stock Transfers Between Shops | Document Source(s)
+Wickerpan | GBP 117 / mo (£39/location) | Supported (Full count on iOS/Android; syncs online) | Outside App Only (Builds from par levels in app, sending done outside) | Not Available | Doc 1: Wickerpan pricing and features
+Tallowby | GBP 57 / mo (£19/location) | Supported (Counts on phone/tablet; syncs when back in signal) | Supported (One-tap email PDF purchase orders) | Supported (Move stock & see value per site) | Doc 2: Tallowby pricing page
+Crumbridge | GBP 79 / mo flat (Covers up to 5 locations) | Not Supported Yet ("Coming soon" beta waitlist) | Supported (WhatsApp or email straight from app) | Official: Not supported yet; User Review: Supported | Doc 3: Crumbridge features page; Doc 4: Crumbridge user review
+Ladlewise | GBP 117 / mo (£39/location as of March 2026) | Not Supported (Shows last synced levels; counting while offline disabled) | Supported (Email orders from app) | Supported (Transfer stock between locations) | Doc 5: Ladlewise pricing page; Doc 6: Ladlewise changelog
+
+Detailed Analysis by App
+1. Wickerpan (Our App)
+Monthly Price (3 Shops): GBP 117 per month under the Multi-site plan (£39 per location per month, minimum 2 locations, unlimited users). Document: Doc 1: Wickerpan pricing and features.
+Offline Stock Counting: Fully supported on iOS and Android with automatic syncing when back online. Document: Doc 1.
+Supplier Ordering: Partial — orders can be built in-app using par levels, but sending the order to suppliers must be done outside the app. Document: Doc 1.
+Stock Transfers: Not available. Document: Doc 1.
+
+2. Tallowby
+Monthly Price (3 Shops): GBP 57 per month (£19 per location per month, unlimited users). Document: Doc 2: Tallowby pricing page.
+Offline Stock Counting: Supported on any phone or tablet. Document: Doc 2.
+Supplier Ordering: Supported directly via one-tap PDF email ordering. Document: Doc 2.
+Stock Transfers: Supported, including stock valuation tracking per site. Document: Doc 2.
+
+3. Crumbridge
+Monthly Price (3 Shops): GBP 79 per month flat via the Crumbridge Group plan (which covers up to 5 locations). Document: Doc 3: Crumbridge features page.
+Offline Stock Counting: Not available yet (listed as "Coming soon"). Document: Doc 3.
+Supplier Ordering: Supported via WhatsApp or email directly from the app. Document: Doc 3.
+Stock Transfers: Discrepancy in notes — the official website states transfers are "not supported yet", but a third-party review claims users can move stock between shops easily. Documents: Doc 3: Crumbridge features page and Doc 4: Crumbridge user review.
+
+4. Ladlewise
+Monthly Price (3 Shops): GBP 117 per month. The legacy pricing was £29/location/month (Jan 2025), but updated on 1 March 2026 to £39/location/month. Documents: Doc 5: Ladlewise pricing page and Doc 6: Ladlewise changelog.
+Offline Stock Counting: Not supported — offline mode only displays the last synced stock levels, and counting while offline is explicitly disabled. Document: Doc 6: Ladlewise changelog.
+Supplier Ordering: Supported via email directly from the app. Document: Doc 5: Ladlewise pricing page.
+Stock Transfers: Supported between locations. Documents: Doc 5 and Doc 6.
+
+Where Wickerpan is Ahead vs. Behind
+Where Wickerpan is Ahead:
+Offline Stock Counting: Wickerpan offers full offline counting capabilities on both iOS and Android. It leads Crumbridge (where offline mode is only "coming soon") and Ladlewise (which strictly prohibits stock counting while offline).
+Where Wickerpan is Behind:
+Pricing for 3 Shops: At GBP 117/month, Wickerpan is significantly more expensive than Tallowby (£57/month) and Crumbridge (£79/month flat). It ties with Ladlewise following its 2026 price increase.
+Direct Supplier Ordering: Wickerpan requires users to send purchase orders outside the app, whereas Tallowby, Crumbridge, and Ladlewise all support sending orders directly to suppliers via email or WhatsApp.
+Inter-Store Stock Transfers: Wickerpan has no stock transfer functionality, putting it behind Tallowby and Ladlewise, which both support stock movements between locations.
+📊 Would you like me to generate a formatted PDF report or slide deck outlining these competitive gaps for your product roadmap review?
+
+======================================================================
+TASK D: COMPETITOR NOTES, RUN 2
+
+[NotebookLM (now named "Gemini Notebook"), free. Run 2 used a new notebook with the same "Copied text" source. Citation markers are left out.]
+
+Here is the side-by-side comparison for a 3-shop cafe group, evaluating Wickerpan against its three competitors across all four requested criteria.
+
+📊 Summary Comparison (3-Shop Cafe Group)
+Feature / Metric | Wickerpan | Tallowby | Crumbridge | Ladlewise
+Monthly Price (3 Shops) | GBP 117 / mo (GBP 39/loc) | GBP 57 / mo (GBP 19/loc) | GBP 79 / mo (Flat rate up to 5 locs) | GBP 117 / mo (GBP 39/loc as of Mar 2026)
+Counting Stock Offline | Fully supported (iOS & Android; syncs online) | Fully supported (Phones & tablets; syncs online) | Not supported ("Coming soon / beta waitlist") | Not supported (View only; counting offline disabled)
+Sending Supplier Orders | Outside app only (Builds in-app from par levels) | Direct from app (One-tap PDF email) | Direct from app (Email or WhatsApp) | Direct from app (Email)
+Stock Transfers Between Shops | Not available | Fully supported (Includes stock value per site) | Not supported officially (User review claims support) | Fully supported
+
+🔍 Detailed Breakdown & Wickerpan's Position
+
+1. Monthly Price for 3 Shops
+Wickerpan: GBP 117 per month (calculated at GBP 39 per location per month under the Multi-site plan). Document: DOC 1: Wickerpan pricing and features (our own website, October 2026)
+Tallowby: GBP 57 per month (GBP 19 per location per month). Document: DOC 2: Tallowby pricing page (tallowby website, September 2026)
+Crumbridge: GBP 79 per month flat (Group plan covers up to 5 locations). Document: DOC 3: Crumbridge features page (crumbridge website, August 2026)
+Ladlewise: GBP 117 per month (Standard plan was GBP 29/loc in Jan 2025, but increased to GBP 39 per location per month on 1 March 2026). Documents: DOC 5: Ladlewise pricing page (archived copy, January 2025) & DOC 6: Ladlewise changelog (ladlewise website, March 2026)
+Wickerpan Status: BEHIND. Wickerpan is tied with Ladlewise for the highest monthly cost (GBP 117/mo). Tallowby is 51% cheaper (GBP 57/mo), and Crumbridge is 32% cheaper (GBP 79/mo).
+
+2. Counting Stock Offline
+Wickerpan: Full stock counting offline on iOS and Android; automatically syncs when back online. Document: DOC 1
+Tallowby: Supported on any phone or tablet; syncs when back in signal. Document: DOC 2
+Crumbridge: Not supported yet ("Coming soon. Join the beta waitlist"). Document: DOC 3
+Ladlewise: Not supported for counting. While an older page mentioned viewing stock offline, the March 2026 update clarified offline mode only shows last synced stock levels and requires an online connection to start counts. Documents: DOC 5 (January 2025) & DOC 6 (March 2026)
+Wickerpan Status: AHEAD. Wickerpan shares the market lead with Tallowby. Lacking offline counting is a key weakness for Crumbridge and Ladlewise.
+
+3. Sending Orders to Suppliers
+Wickerpan: Incomplete in-app workflow. Orders are built in-app from par levels, but sending the order to suppliers must be done outside the app. Document: DOC 1
+Tallowby: Supported in-app via one-tap PDF email purchase orders. Document: DOC 2
+Crumbridge: Supported in-app via WhatsApp or email directly from the app. Document: DOC 3
+Ladlewise: Supported in-app via email directly from the app. Document: DOC 5
+Wickerpan Status: BEHIND. Wickerpan is the only platform that cannot send supplier orders directly from within the app.
+
+4. Stock Transfers Between Shops
+Wickerpan: Not available. Document: DOC 1
+Tallowby: Supported, allowing stock movement between sites and viewing stock value per site. Document: DOC 2
+Crumbridge: Not supported officially yet on their website ("Transfers between locations are not supported yet"), although a third-party review claims users can move stock between shops easily. Documents: DOC 3 (August 2026) & DOC 4: Crumbridge user review (third-party site, May 2026)
+Ladlewise: Supported between locations. Document: DOC 5
+Wickerpan Status: BEHIND. Wickerpan lacks multi-site inventory transfers, whereas Tallowby and Ladlewise provide full transfer functionality.
+
+💡 Would you like me to create a standalone written report or product feature roadmap summarizing these competitive gaps for your team?
+
+======================================================================
+NOTE: NotebookLM was run on tasks A and D only. The files were added as 'Copied text' sources with their contents unchanged.

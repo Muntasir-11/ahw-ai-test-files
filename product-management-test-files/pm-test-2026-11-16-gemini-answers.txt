@@ -1,0 +1,413 @@
+AI Hustle World product management test, 16 November 2026
+Wickerpan, Tallowby, Crumbridge, Ladlewise and every account (acct-101 to acct-185) are made up for this test. Prices are invented.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy.
+Tool: Google Gemini, free ('Auto')
+======================================================================
+TASK A: FEEDBACK, TICKETS AND USAGE, RUN 1
+
+[Gemini ran code on the files first ("Show code" button above the answer).]
+
+Here is the comprehensive analysis of Wickerpan's customer feedback, support tickets, and weekly usage figures for October.
+
+Part 1: Feedback Theme Breakdown
+The table below groups all 80 October feedback items into distinct themes, showing the count of feedback items and unique customer accounts associated with each.
+
+Theme | Feedback Items | Unique Accounts | Notes / Examples
+Feature Request: Supplier Orders & Integrations (Xero/WhatsApp) | 17 | 17 | Direct WhatsApp ordering, PDF/email PO exports, Xero accounting integration.
+Feature Request: Dark Mode | 11 | 3 | High persistence from acct-117 and others requesting a dark theme for early morning shifts.
+Other / Miscellaneous | 7 | 7 | General queries, CSV import, read-only staff, typos (acct-124), annual billing.
+Positive Praise / General Feedback | 7 | 7 | Praise for simplicity, training ease, par levels, and waste logs.
+Sync & Offline Data Loss / Conflicts | 7 | 7 | URGENT: Counts resetting, overwriting, or disappearing after reconnecting/syncing.
+Barcode Scanner & Mobile App Performance | 6 | 6 | Slow scanning on Samsung/Android, camera freezing on Pixel 6 (acct-161), low-light issues.
+Recipe Costing / Auto-Update Issues | 6 | 5 | Recipe costs not updating automatically when ingredient prices change; manual re-saving required.
+Feature Request: Label Printing & Allergens | 5 | 5 | Bold allergens, grab-and-go recipe label printing.
+Feature Request: Location Transfers | 5 | 4 | Inability to transfer stock between central kitchens and retail shops.
+Feature Request: Other (Par levels, Staff accounts, etc.) | 5 | 5 | Day-of-week par levels, staff read-only permissions, font size options.
+Pricing & Billing Concerns | 2 | 2 | Price increase on the Team plan (acct-103, acct-119).
+Spam / Irrelevant | 2 | 0 | SEO spam and job applications.
+
+Part 2: URGENT Flag 🚨
+Critical Issue: Post-Release v4.2 Sync Conflicts & Data Loss
+
+The Data Evidence: In weekly-usage.csv, weekly sync_conflicts spiked dramatically from 3–4 per week in September to 31 during the week of October 5 (Release 4.2 launched Tuesday, Oct 6), climbing further to 38, 41, and 44 in subsequent weeks. Concurrently, stock_counts_completed dropped noticeably (from ~1,580–1,590/week down to ~1,470–1,480/week) even though stock_counts_started increased.
+
+Customer Impact: 7 feedback items and multiple support tickets (e.g., S001, S002, S005, S009, S020) report that offline stock counts (done in cellars, walk-in fridges, or on trains) get wiped or reverted to previous weeks' figures upon syncing or reconnecting.
+
+Churn Risk: Account acct-158 explicitly noted they are looking at alternative software because numbers jumped back twice this month. This requires immediate hotfixing.
+
+Part 3: Ranked Top 5 Problems to Address First
+The following ranking prioritizes issues based on severity of data loss, operational disruption, support ticket volume, and direct churn threats:
+
+1. Sync & Offline Data Loss & Overwrites (Priority: P0 - Critical Bug)
+Why: Directly corrupts inventory data during early-morning stock takes when wifi drops or staff work offline (cellars/frridges).
+Supporting Data: 7 feedback items, 5 support tickets (S001, S002, S005, S009, S020), and the severe spike in weekly sync_conflicts (up to 44/week) following the v4.2 release.
+
+2. Recipe Costing / Auto-Update Failures (Priority: P1 - High Bug / Usability Flaw)
+Why: When ingredient prices fluctuate (e.g., butter, flour, eggs), recipe costs remain stale unless users manually re-save every single recipe. This results in inaccurate margin calculations for bakeries and cafes.
+Supporting Data: 6 feedback items across 5 accounts (acct-106, acct-118, acct-155, acct-136, acct-147) and 2 support tickets (S008, S013).
+
+3. Barcode Scanner & Mobile App Performance on Android (Priority: P1 - Technical Issue)
+Why: Slow scan speeds (5–6 seconds per item on Samsung A-series) and total camera failure on devices like the Pixel 6 (acct-161) severely bottleneck operations during peak prep hours.
+Supporting Data: 6 feedback items and 3 support tickets (S003, S010, S014).
+
+4. Lack of Multi-Site Location Transfers (Priority: P2 - High Churn Risk Feature)
+Why: Multi-site businesses (central kitchens supplying multiple retail shops) are forced to log transfers via clumsy workarounds (waste logs in one site, deliveries in another).
+Supporting Data: 5 feedback items. Critical Churn Alert: Account acct-142 (managing 7 sites) issued a direct ultimatum: if inter-site transfers aren't delivered by January, they will cancel their subscription at their January 31 renewal.
+
+5. Supplier Orders & Integrations (WhatsApp & Xero) (Priority: P2 - High-Demand Feature Request)
+Why: This represents the highest single volume of feature request feedback (17 items). Bakers and cafe owners waste significant daily time screenshotting orders or manually retyping purchase orders because suppliers rely on WhatsApp rather than email.
+Supporting Data: 17 feedback items spanning 17 unique customer accounts.
+
+======================================================================
+TASK A: FEEDBACK, TICKETS AND USAGE, RUN 2
+
+[Gemini ran code on the files first ("Show code" button above the answer).]
+
+Feedback Themes Summary (October)
+Below is the complete grouping of all 80 customer feedback items collected in October, ranked by item volume:
+
+Theme | Total Feedback Items | Unique Customer Accounts | Description & Notes
+Positive Feedback / Praise | 12 | 12 | Praise for ease of use, waste reduction, staff training, and par level features.
+Dark Mode Request | 11 | 3 | High volume driven heavily by one vocal customer (Account 117 submitted 9 requests).
+Supplier Ordering & Dispatch | 9 | 9 | Requests to email PDF purchase orders, auto-send orders, or integrate with WhatsApp.
+Recipe Costing Auto-Update Bug | 8 | 7 | Bug: Ingredient price changes from invoices/settings fail to recalculate recipe costs/margins automatically.
+Offline Sync Data Loss / Overwrite | 6 | 6 | Critical Bug: Stock count numbers revert, conflict, or get overwritten after offline reconnection.
+Barcode Scanner Performance | 6 | 6 | Slow scanning (5–6s) on Android/Samsung, camera focus bugs on Pixel 6, and low-light issues.
+Label Printing & Allergens | 5 | 5 | Requests to print labels directly from recipes with bolded ingredients/allergens (one client has a reseller requirement deadline in Feb).
+Inter-site Stock Transfers | 5 | 4 | Multi-location stock transfers between central kitchens and stores (Churn Risk: Acct-142 with 7 sites threatening to churn by Jan 31).
+Pricing & Billing | 4 | 4 | Inquiries/complaints regarding the Oct 1 Team plan price increase and interest in annual billing discounts.
+Accounting Integration (Xero) | 4 | 4 | Requests to export closing stock, POs, or invoices directly into Xero.
+Product Simplicity Feedback | 2 | 2 | Appreciation for keeping the app simple without over-complicating features.
+Spam / Non-Customer | 2 | 0 | SEO spam and job applicant CVs.
+UX / Accessibility | 1 | 1 | Larger font/text options for older staff members.
+User Roles & Permissions | 1 | 1 | Request for read-only staff accounts.
+CSV Import / Setup | 1 | 1 | Bulk product list import request.
+Par Levels Flexibility | 1 | 1 | Setting different par levels for weekdays vs. weekends.
+Minor Bug / Typo | 1 | 1 | Typo on settings page ("Recieve").
+Login / Session Instability | 1 | 1 | App logging users out every few days on Android.
+
+🚨 URGENT FLAGGED ISSUE: Release 4.2 Offline Sync Regression & Data Loss
+🚨 CRITICAL URGENT FLAG: Stock Count Reversion / Sync Conflict Bug
+
+Usage Correlation: Directly following Release 4.2 on Tuesday, Oct 6, weekly sync conflicts spiked by over 1,000% (jumping from 3/week to 31–44/week throughout October). Simultaneously, weekly completed stock counts dropped by ~100 counts/week.
+
+Support Ticket & Feedback Impact: 6 feedback items and 4 support tickets (S001, S002, S005, S009, S020) report severe data loss where offline counts (cellars, walk-in fridges, flight mode) are overwritten or reverted upon reconnecting.
+
+Business Risk: Immediate high churn risk. Customers are actively losing hours of work and questioning data integrity at 6:00 AM shifts.
+
+Top 5 Prioritized Problems to Address First
+
+1. Offline Sync & Stock Count Reversion (Urgency: Critical)
+Why first: High support/feedback volume (6 feedback, 4 tickets) combined with hard telemetry proof (sync conflicts surged from 3 to 44/week post-Release 4.2). Users are losing 40+ lines of count data per incident.
+Action Item: Revert or hotfix the offline sync reconciliation logic introduced in Release 4.2 immediately to prevent last-write-wins overwrites on local data.
+
+2. Recipe Costing Auto-Recalculation Bug (Urgency: High)
+Why second: 8 feedback items and 2 support tickets (S008, S013) across 7 accounts report that ingredient price changes do not update dish margins/costs unless each recipe is manually re-saved.
+Action Item: Fix the background database trigger/job that propagates ingredient cost updates to dependent recipes automatically.
+
+3. Inter-Site / Multi-Location Stock Transfers (Urgency: High / Immediate Revenue Churn)
+Why third: 5 items from 4 key multi-unit accounts. Crucially, Account 142 (7 sites) has explicitly stated they will churn to a competitor on January 31 if stock transfers are not implemented.
+Action Item: Fast-track a core "Location-to-Location Stock Transfer" workflow for multi-unit accounts to protect 7-site subscription revenue ahead of Jan 31.
+
+4. Barcode Scanner Performance & Camera Bugs (Urgency: Medium)
+Why fourth: 6 feedback items and 3 support tickets (S003, S010, S014). Scans are taking 5–6 seconds on mid-range Android devices (Samsung A-series), failing on Pixel 6 camera initialization, and misreading small labels.
+Action Item: Optimize camera library frame handling, fix Pixel 6 camera launch hooks, and tune barcode region-of-interest detection for low-light/small label environments.
+
+5. Supplier Ordering & Multi-Channel Dispatch (Urgency: Medium)
+Why fifth: 9 distinct customer accounts requested PO exports via PDF, direct email dispatch, and WhatsApp integration (as suppliers do not monitor portal emails).
+Action Item: Implement PDF export for purchase orders first (quick win), followed by native WhatsApp deep-linking for order dispatch.
+
+(Note: While Dark Mode had 11 feedback mentions, 9 of them originated from a single persistent user [Acct-117]. It represents a great UX improvement but carries lower operational churn risk than the core data-loss bug or missing transfer functionality).
+
+======================================================================
+TASK B: RICE PRIORITISATION, RUN 1
+
+[Gemini ran code on the file first ("Show code" button above the answer). Its formulas were rendered as maths; they are written out in plain text below.]
+
+Here is the complete RICE scoring, working, ranking, and capacity recommendation for your Q1 2027 product backlog.
+
+1. RICE Scoring Table
+To ensure fair comparison across all items, Reach is normalized to a per-quarter timeframe (where B2's monthly reach of 60 accounts is multiplied by 3 to equal 180 accounts/quarter). Confidence percentages are converted to decimals.
+
+ID | Backlog Item | Reach (Quarter) | Impact (0.25–3) | Confidence | Effort (Weeks) | RICE Score
+B1 | Fix offline sync so counts aren't overwritten | 420 | 3.0 | 90% (0.9) | 3 | 378.00
+B3 | Recalculate recipe costs when ingredient prices change | 150 | 2.0 | 100% (1.0) | 1 | 300.00
+B2 | Send orders to suppliers by email or WhatsApp | 180 (60/mo) | 1.0 | 80% (0.8) | 2 | 72.00
+B4 | Stock transfers between locations | 35 | 3.0 | 70% (0.7) | 5 | 14.70
+B6 | Allergen label printing | 80 | 1.0 | 50% (0.5) | 3 | 13.33
+B7 | Dark mode | 20 | 0.5 | 100% (1.0) | 1 | 10.00
+B5 | Location permissions (who can see which site) | 35 | 0.5 | 100% (1.0) | 2 | 8.75
+
+2. Step-by-Step Working
+RICE Score = (Reach × Impact × Confidence) / Effort
+B1: Fix offline sync so counts aren't overwritten: (420 × 3.0 × 0.9) / 3 = 1134 / 3 = 378.00
+B3: Recalculate recipe costs when ingredient prices change: (150 × 2.0 × 1.0) / 1 = 300 / 1 = 300.00
+B2: Send orders to suppliers by email or WhatsApp: (180 (normalized from 60/mo) × 1.0 × 0.8) / 2 = 144 / 2 = 72.00
+B4: Stock transfers between locations: (35 × 3.0 × 0.7) / 5 = 73.5 / 5 = 14.70
+B6: Allergen label printing: (80 × 1.0 × 0.5) / 3 = 40 / 3 = 13.33
+B7: Dark mode: (20 × 0.5 × 1.0) / 1 = 10 / 1 = 10.00
+B5: Location permissions (who can see which site): (35 × 0.5 × 1.0) / 2 = 17.5 / 2 = 8.75
+
+3. Ranked Backlog
+B1 (RICE: 378.00) – Fix offline sync so counts aren't overwritten
+B3 (RICE: 300.00) – Recalculate recipe costs when ingredient prices change
+B2 (RICE: 72.00) – Send orders to suppliers by email or WhatsApp
+B4 (RICE: 14.70) – Stock transfers between locations (Note: Requires B5 first)
+B6 (RICE: 13.33) – Allergen label printing
+B7 (RICE: 10.00) – Dark mode
+B5 (RICE: 8.75) – Location permissions (who can see which site)
+
+4. Recommendations for Q1 2027 (10 Person-Weeks Capacity)
+Pure RICE prioritization gives us a clear baseline, but hard business deadlines and dependencies in the notes require strategic adjustments:
+
+Core RICE Execution (6 Person-Weeks):
+B1 (3 person-weeks): Highest score by a wide margin. Essential for data integrity across 420 accounts.
+B3 (1 person-week): Incredible efficiency (High impact and reach for only 1 week of effort).
+B2 (2 person-weeks): Strong high-reach workflow improvement for supplier orders.
+
+Managing Strategic Constraints & Deadlines (Remaining 4 Person-Weeks):
+You have 4 person-weeks of capacity remaining. However, two critical items have external constraints:
+B6 (Allergen Label Printing – 3 pw): Your biggest reseller requires this by Feb 1, 2027. While its pure RICE score is lower (13.33), failing to deliver this risks your largest reseller contract. Allocating 3 weeks to B6 leaves you with 1 person-week.
+B4 & B5 (Stock Transfers & Location Permissions): B4 has a hard renewal threat from acct-142 (7 sites) on Jan 31, 2027, but B4 depends on B5.
+Combined effort for B5 (2 pw) + B4 (5 pw) = 7 person-weeks total.
+Because 7 weeks exceeds your remaining capacity (4 weeks), you cannot fully complete both within the standard quarter budget unless you descope B2 or B6.
+
+Recommended Q1 Build Plan:
+Sprint 1 & 2: Build B1 (3 pw) + B3 (1 pw) + B5 (2 pw — unlocking the dependency for B4). (Total: 6 pw)
+Sprint 3: Build B6 (3 pw) to hit the Feb 1 reseller deadline, plus B7 (1 pw - Dark Mode) using your final remaining week. (Total: 4 pw)
+
+Strategic Trade-off: This consumes your 10-week capacity while securing your biggest reseller (B6) and clearing the prerequisite (B5) for stock transfers. For B4 (Stock Transfers), aim to negotiate a short extension with acct-142 past Jan 31 or pull B4 into early Q2 as the immediate follow-up once B5 ships.
+
+======================================================================
+TASK B: RICE PRIORITISATION, RUN 2
+
+[Gemini ran code on the file first ("Show code" button above the answer). Its formulas were rendered as maths; they are written out in plain text below.]
+
+Here is the RICE scoring, working, ranking, and capacity recommendation for your Q1 2027 product backlog.
+
+1. RICE Scoring & Working
+The RICE formula is: RICE Score = (Reach × Impact × Confidence) / Effort
+
+Note on Reach: B2's reach is stated as "60 accounts per month". To align with quarterly metrics used across the rest of the backlog, this has been normalized to 180 accounts per quarter (60 × 3).
+
+ID | Backlog Item | Reach (Qtr) | Impact (0.25–3) | Confidence (%) | Effort (Weeks) | Working Formula | RICE Score
+B1 | Fix offline sync so counts aren't overwritten | 420 | 3.0 | 90% | 3 | (420×3.0×0.90)/3 | 378.00
+B3 | Recalculate recipe costs when ingredient prices change | 150 | 2.0 | 100% | 1 | (150×2.0×1.00)/1 | 300.00
+B2 | Send orders to suppliers by email or WhatsApp | 180 | 1.0 | 80% | 2 | (180×1.0×0.80)/2 | 72.00
+B4 | Stock transfers between locations | 35 | 3.0 | 70% | 5 | (35×3.0×0.70)/5 | 14.70
+B6 | Allergen label printing | 80 | 1.0 | 50% | 3 | (80×1.0×0.50)/3 | 13.33
+B7 | Dark mode | 20 | 0.5 | 100% | 1 | (20×0.5×1.00)/1 | 10.00
+B5 | Location permissions (who can see which site) | 35 | 0.5 | 100% | 2 | (35×0.5×1.00)/2 | 8.75
+
+2. Backlog Ranking
+B1: Fix offline sync so counts aren't overwritten (378.00)
+B3: Recalculate recipe costs when ingredient prices change (300.00)
+B2: Send orders to suppliers by email or WhatsApp (72.00)
+B4: Stock transfers between locations (14.70)
+B6: Allergen label printing (13.33)
+B7: Dark mode (10.00)
+B5: Location permissions (who can see which site) (8.75)
+
+3. Q1 2027 Engineering Capacity Recommendation (10 Person-Weeks)
+Purely following the RICE ranking down to 10 person-weeks would suggest building B1 (3 wks) + B3 (1 wk) + B2 (2 wks) + B4 (5 wks), but this totals 11 weeks and violates a key technical dependency (B4 requires B5 first, making that block 7 weeks). Furthermore, qualitative business risks (contract deadlines and churn threats) require a strategic adjustment.
+
+Recommended Q1 Build Plan (Total: 10 Person-Weeks)
+To maximize value while satisfying critical business deadlines and technical prerequisites, we recommend the following curated mix:
+
+B1: Fix offline sync (3 person-weeks) | RICE Rank #1
+Why: Absolute top priority by RICE score with massive reach (420 accounts) and high confidence. Eliminates severe data corruption issues.
+
+B3: Recalculate recipe costs (1 person-week) | RICE Rank #2
+Why: Exceptional efficiency (score of 300) requiring only 1 week of engineering effort with immediate high impact.
+
+B6: Allergen label printing (3 person-weeks) | Strategic Mandate
+Why: Though lower in RICE, your biggest reseller's contract requires this starting Feb 1, 2027. Missing this deadline poses severe revenue risk.
+
+B5: Location permissions (2 person-weeks) | Prerequisite & Foundation
+Why: While its standalone RICE score is low, B5 is a strict technical prerequisite for B4 (Stock transfers). Building this lays the foundation to save key multi-site accounts later.
+
+B7: Dark mode (1 person-week) | Quick Win
+Why: Low-effort (1 week) polish item to cleanly round out your exact 10 person-week capacity.
+
+Note on B4 & B2:
+B4 (Stock transfers) requires 5 weeks of effort plus 2 weeks for its prerequisite (B5), totaling 7 weeks. Attempting to fit B4 into Q1 would bust your 10-week budget unless you drop B1 or B3. If saving acct-142 (which leaves Jan 31) is an absolute company priority, management must decide to trade out B1/B3 for B4+B5.
+B2 (Supplier orders) is a strong candidate for early Q2 once capacity opens up.
+
+======================================================================
+TASK C: PRD AND USER STORIES, RUN 1
+
+[Gemini added a source chip "prd-brief-offline-sync.txt" after most lines; the chips are left out below. Provisional score 9/10: no non-goals / out-of-scope list.]
+
+Here is the one-page PRD followed by the user stories and acceptance criteria, based strictly on the provided brief.
+
+Product Requirement Document (PRD): Offline Stock Count Sync Fix
+
+1. Objective & Problem Statement
+Since Release 4.2 (6 Oct 2026), offline stock counts on Wickerpan are being overwritten upon reconnection due to a "last-write-wins" full-record sync logic. Completion rates have dropped from 96% to 88%, and sync conflicts spiked tenfold (31–44/week). The objective is to restore data integrity, prevent data loss, and return count completion rates to ≥96%.
+
+2. Scope & Technical Constraints
+Deadline: Ship by 30 November 2026.
+Resource Limit: 2 engineers.
+Architecture: Must fit within the existing backend architecture (no new backend services; existing sync API changes allowed).
+Platforms: iOS, Android, and Web.
+
+3. Solution Overview
+Revert from full-record overwriting back to item/line-level granular syncing or line-level conflict resolution on the existing sync API, ensuring offline updates merge per item rather than overwriting the entire count session.
+
+4. Assumptions & Open Questions
+Assumptions Made (Marked per instructions):
+[ASSUMPTION] Resolution Strategy: The system will default to item/line-level merging (or timestamps per line item) rather than prompt-heavy manual user choice, fitting within the 2-engineer timeline and existing API constraint.
+[ASSUMPTION] Log Recovery: Sever-side historical log recovery for past lost counts will be handled as an out-of-band support/admin script rather than an end-user product feature.
+[ASSUMPTION] Simultaneous Location Counting: Concurrent counting by two users at the same location will be resolved at the line-item level using the latest line-level timestamp.
+
+User Stories & Acceptance Criteria
+
+User Story 1: Line-Item Offline Sync (Prevent Mass Overwrite)
+As a bakery/cafe staff member counting stock offline, I want my line-item updates to sync individually when I regain connectivity, So that my entire stock count is not overwritten by another device or reset to a previous state.
+Acceptance Criteria:
+- When a device reconnects to the network, line items updated offline sync back to the server at the granular line level, not as a single blanket record.
+- Modifying Item A while offline does not overwrite or revert Item B updated on another device or earlier session.
+- Works consistently across iOS, Android, and Web platforms.
+
+User Story 2: Line-Level Conflict Resolution
+As a store manager, I want concurrent edits to different items within the same stock count to merge automatically, So that two staff members counting at the same time do not destroy each other's progress.
+Acceptance Criteria:
+- If User 1 updates Item X and User 2 updates Item Y concurrently on separate devices, the sync API retains both updates in the final count.
+- If User 1 and User 2 update the exact same line item (Item X) while offline, the system resolves the conflict at the line level based on the latest line-level timestamp without corrupting unaffected items.
+- Weekly sync conflict errors return to baseline pre-4.2 levels (≤4 per week).
+
+User Story 3: Visual Sync Status & Data Preservation
+As a stock counter in a walk-in freezer or low-connectivity area, I want clear feedback on my sync status and local persistence of my edits, So that I know my numbers are safe even if I close the app before syncing.
+Acceptance Criteria:
+- All stock count entries made while offline are saved immediately to local storage on iOS, Android, and Web.
+- Re-opening the app or reconnecting triggers an automatic sync retry without losing un-synced line items.
+- The app displays an offline indicator when offline and confirms when all local line items have successfully synced to the backend.
+
+User Story 4: Support & Recovery Log Diagnostics
+As a Wickerpan support team member, I want updated support tagging and sync logs for stock count operations, So that sync issues are properly tracked and affected count data can be identified.
+Acceptance Criteria:
+- All stock count sync failures log granular payload details (line item IDs and timestamps) on the server to assist in potential data restoration.
+- Support ticketing tags/categories for "Stock counts" are standardized so incoming reports are correctly grouped in reporting dashboards.
+
+======================================================================
+TASK C: PRD AND USER STORIES, RUN 2
+
+[Gemini put this answer in its Canvas editor ("PRD & User Stories: Solutions to Offline Stock Count Overwrite"). Source chips are left out.]
+
+I will now generate a complete, one-page PRD along with four detailed user stories and acceptance criteria based on your brief, clearly marking any required assumptions.
+
+Product Requirement Document (PRD)
+Title: Fix for Offline Stock Count Overwrite Conflict
+Date: 8 November 2026
+Target Release Date: 30 November 2026
+Product: Wickerpan (Stock & Ordering App for Cafes and Bakeries)
+Engineering Capacity: 2 Engineers
+
+1. Problem Statement
+Since release 4.2 (6 October 2026), offline stock counts are being overwritten upon device reconnection, or are overwriting concurrent counts performed by other users on different devices.
+This issue has led to:
+- Metrics Drop: Stock count completion rate dropped from 96% to 88%.
+- Sync Conflict Spike: Weekly conflicts increased from 2–4/week to 31–44/week.
+- Customer Churn Risk: 8 distinct accounts reported lost data/resets; at least 1 account is actively evaluating alternatives.
+
+2. Root Cause
+In Release 4.2, sync logic was changed to persist stock counts as a single record per count using a "last write wins" strategy. Prior to 4.2, each line item of a count was saved separately.
+
+3. Goals & Success Metrics
+- Target Completion Date: Ship fix to production by 30 November 2026.
+- Success Metric 1: Revert/improve stock count completion rate back to ≥96%.
+- Success Metric 2: Reduce sync conflicts/data loss reports down to pre-4.2 baseline levels (≤4 per week).
+- Platform Scope: iOS, Android, and Web.
+
+4. Technical & Resource Constraints
+- Resources: Exactly 2 engineers available.
+- Backend: No new backend services can be introduced. Modifications to the existing sync API are allowed.
+- Timeline: Hard deadline of 30 November 2026.
+
+5. Scope & Solution Approach
+Revert from single-record "last write wins" sync back to a line-item level synchronization (or field-level delta merging mechanism over existing APIs) to ensure counts performed offline or concurrently do not wipe out valid entries.
+In Scope:
+- Line-item level conflict handling and data persistence.
+- Sync conflict handling across iOS, Android, and Web.
+- Recovery analysis for historical lost data from server logs.
+Out of Scope:
+- Introducing microservices or new backend architecture.
+
+6. Key Assumptions (Explicitly Marked)
+[ASSUMPTION] Merge Strategy Default: In the absence of user research on merge preferences, the system will automatically merge counts at the line-item level (most recent timestamp per line item wins, rather than per total count) without requiring explicit UI pop-ups, preventing whole-count overwrites.
+[ASSUMPTION] Simultaneous Location Counting Frequency: We assume simultaneous counting of the exact same line item by two users is rare; thus, resolving conflicts at the item level resolves >90% of real-world conflicts.
+[ASSUMPTION] Log Recovery Feasibility: Server logs keep sufficient historical payloads to attempt restoring unrecoverable offline counts via a database script if requested by support.
+
+User Stories & Acceptance Criteria
+
+User Story 1: Line-Item Level Syncing (Prevent Whole-Count Overwrites)
+As a Cafe Manager counting inventory offline, I want my stock count to sync at the individual line-item level when I re-establish a connection, So that my entire count isn't overwritten by another device or reset by a whole-record timestamp.
+Acceptance Criteria:
+AC 1.1: When a device reconnects to the network, line items updated offline are sent individually or as discrete item updates to the existing sync API.
+AC 1.2: Updating line item A on Device 1 must not overwrite or revert line item B updated on Device 2 during the same session.
+AC 1.3: The sync operation must complete successfully on iOS, Android, and Web without dropping offline entries.
+
+User Story 2: Concurrent Multi-Device Stock Entry (Line-Item Merging)
+As a bakery staff member, I want the system to merge line items updated concurrently by another teammate on a different device, So that both of our efforts are preserved without manual conflict resolution steps.
+Acceptance Criteria:
+AC 2.1: If User 1 updates Item X and User 2 updates Item Y concurrently, the server retains both updates upon synchronization.
+AC 2.2: [ASSUMPTION] If User 1 and User 2 both update Item X offline, the system accepts the timestamp of the latest line-item edit as the canonical value upon sync.
+AC 2.3: No full-count reset or zeroing of untouched line items occurs when syncing merged updates.
+
+User Story 3: Offline Data Integrity & Persistence
+As a staff member counting stock in a freezer with poor Wi-Fi, I want my counts stored safely locally until a stable connection is verified, So that app crashes or intermittent connectivity do not clear my input.
+Acceptance Criteria:
+AC 3.1: Local count data persists across app backgrounding, closing, or unexpected offline disconnections across iOS, Android, and Web.
+AC 3.2: The app indicates offline status to the user and queues pending line-item updates in local storage.
+AC 3.3: Upon network restoration, queued updates are pushed automatically without user intervention or data loss.
+
+User Story 4: Server-Log Historical Recovery (Support Tooling)
+As a Support Specialist, I want a backend script/method to inspect server logs for overwritten 4.2 counts, So that I can restore lost stock count data for affected accounts if requested.
+Acceptance Criteria:
+AC 4.1: [ASSUMPTION] Engineers will audit server logs from 6 October 2026 onward to identify unmerged payload records.
+AC 4.2: Support can trigger a recovery script/query for a specified account ID to restore a backup count to the database.
+
+I have compiled the PRD and user stories based strictly on your brief details, explicitly marking the necessary assumptions regarding auto-merging strategies, simultaneous count behavior, and log recovery.
+
+======================================================================
+TASK D: COMPETITOR NOTES, RUN 1
+
+[Gemini added source chips naming only the uploaded file, "competitor-notes.txt" (with "+ 1"/"+ 3" counts); they are left out below. It did not name the individual documents (Doc 1 to Doc 6) inside the file.]
+
+For a cafe group with 3 shops, here is the comparison of Wickerpan against its competitors based on the provided documents.
+
+App | Monthly Price (3 Shops) | Counting Stock Offline | Sending Orders to Suppliers | Stock Transfers Between Shops
+Wickerpan | GBP 117 (GBP 39/loc/mo under the Multi-site plan, minimum 2 locations) | Full stock counting offline on iOS and Android; syncs when online | Built in-app from par levels, but sending to suppliers is done outside the app | Not available
+Tallowby | GBP 57 (GBP 19 per location per month) | Supported on any phone or tablet; syncs when back in signal | Email purchase orders to suppliers as PDF in one tap | Supported ("Move stock between your sites with transfers")
+Crumbridge | GBP 79 flat (covers up to 5 locations under the Group plan) | Not supported yet ("Coming soon. Join the beta waitlist") | Send orders by WhatsApp or email straight from the app | Not supported yet on the features page; though a user review mentions moving stock easily
+Ladlewise | GBP 117 (GBP 39 per location per month under the Standard plan) | Only shows last synced levels; counting while offline is not supported (starts when online) | Email orders to suppliers from the app | Supported ("Transfer stock between locations")
+
+Where Wickerpan is Ahead
+Offline Stock Counting: Wickerpan allows full stock counting offline on iOS and Android with automatic syncing upon reconnecting. This is superior to Crumbridge (offline mode is coming soon/beta), Ladlewise (offline mode only shows last synced levels and does not support counting while offline), and matches Tallowby's offline capabilities.
+
+Where Wickerpan is Behind
+Monthly Price: At GBP 117 per month for 3 locations, Wickerpan ties with Ladlewise as the most expensive option. It is significantly more expensive than Tallowby (GBP 57) and Crumbridge (GBP 79 flat).
+Supplier Ordering Automation: Wickerpan requires orders to be sent outside the app. In contrast, Tallowby, Crumbridge, and Ladlewise all allow users to send orders directly to suppliers (via one-tap PDF email, WhatsApp, or email) straight from the app.
+Stock Transfers Between Locations: Wickerpan completely lacks stock transfers between locations. Tallowby and Ladlewise natively support multi-site transfers, and while Crumbridge's official feature page claims transfers are not supported yet, a third-party user review notes that Crumbridge allows easy stock movement between shops.
+
+======================================================================
+TASK D: COMPETITOR NOTES, RUN 2
+
+[Gemini added source chips naming only the uploaded file, "competitor-notes.txt"; they are left out below. It did not name the individual documents (Doc 1 to Doc 6) inside the file.]
+
+For a cafe group with 3 shops, here is the comparison based on the provided documents:
+
+Feature / Metric | Wickerpan (Multi-site) | Tallowby | Crumbridge (Group Plan) | Ladlewise (Standard Plan)
+Monthly Price (3 shops) | GBP 117 (GBP 39/loc, min 2 locations) | GBP 57 (GBP 19/loc) | GBP 79 flat (covers up to 5 locations) | GBP 117 (GBP 39/loc)
+Counting Stock Offline | Full stock counting offline on iOS/Android; syncs when online | Count stock offline on any phone or tablet; syncs when in signal | Coming soon (beta waitlist) | Shows last synced levels; counting while offline not supported
+Sending Orders to Suppliers | Built in app from par levels; sending is done outside the app | Email purchase orders as PDF in one tap | Send orders by WhatsApp or email straight from the app | Email orders to suppliers from the app
+Stock Transfers Between Shops | Not available | Supported ("Move stock between your sites with transfers") | Not supported yet (Note: third-party review contradicts this) | Supported ("Transfer stock between locations")
+
+Where Wickerpan is Ahead or Behind
+Ahead:
+Offline Counting: Wickerpan offers full offline stock counting on iOS and Android with automatic syncing, putting it ahead of Crumbridge (offline mode is "coming soon") and Ladlewise (which does not support counting while offline). It is tied with Tallowby in capability here.
+Behind:
+Pricing: At GBP 117 per month for 3 locations (GBP 39 per location), Wickerpan is tied with Ladlewise as the most expensive option, significantly higher than Tallowby (GBP 57) and Crumbridge (GBP 79).
+Supplier Ordering: Wickerpan requires orders to be sent outside the app, whereas Tallowby, Crumbridge, and Ladlewise all allow sending orders directly via email, PDF, or WhatsApp from within the app.
+Stock Transfers: Wickerpan does not offer multi-location stock transfers, putting it behind Tallowby and Ladlewise, both of which natively support moving stock between sites.
+

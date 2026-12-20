@@ -1,0 +1,224 @@
+AI Hustle World product management test, 16 November 2026
+Wickerpan, Tallowby, Crumbridge, Ladlewise and every account (acct-101 to acct-185) are made up for this test. Prices are invented.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy.
+Tool: Microsoft Copilot, free ('Auto')
+======================================================================
+TASK A: FEEDBACK, TICKETS AND USAGE, RUN 1
+
+[Copilot's "+1"/"+2" source markers are left out below.]
+
+Executive summary
+The most serious issue is an apparent offline/sync data-loss regression introduced around release 4.2 (6 Oct). Reports of counts reverting, being overwritten, or disappearing appear repeatedly in customer feedback and support tickets, and the usage data shows sync conflicts jumping from 2-4 per week before October to 31-44 per week afterward. This is the only issue that looks both widespread and potentially business-critical.
+
+Feedback themes
+I excluded obvious spam, hiring enquiries and pure praise from the problem counts.
+
+Theme | Feedback items | Different accounts
+Dark mode | 9 | 3
+Recipe costing not updating after ingredient price changes | 8 | 7
+Offline counting / sync overwriting counts / data loss | 8 | 8
+Supplier order sending (email/WhatsApp/automation) | 7 | 7
+Allergen labels / recipe label printing | 6 | 6
+Barcode scanning performance or accuracy | 5 | 5
+Inter-site stock transfers | 5 | 4
+Xero/accounting integration | 4 | 4
+Pricing concerns | 4 | 4
+PDF export of purchase orders | 2 | 2
+Account/login issues | 1 | 1
+Read-only staff accounts | 1 | 1
+CSV import | 1 | 1
+Accessibility (larger text) | 1 | 1
+Different par levels by day | 1 | 1
+Source: grouped from customer feedback.
+
+Top 5 problems to prioritise
+
+1. Offline counting & sync conflicts causing lost data
+Priority: P1 - Urgent
+Evidence
+- 8 customer feedback items from 8 accounts describe counts reverting, sync overwriting data or offline work being lost.
+- 6 support tickets directly match the pattern.
+- Sync conflicts increased dramatically after release 4.2: Before release: 2-4/week. After release: 31, 38, 41 and 44/week.
+- Count completions fell: Pre-release: 1,546-1,592 completed/week. Post-release: 1,474-1,487 completed/week despite active accounts increasing.
+Business impact: Core workflow affected. Direct data integrity concerns. Customers threatening churn. Impacts stock accuracy and trust in the platform.
+Urgent flags: One customer mentions evaluating alternatives. A multi-site customer reports concurrent counting causing overwrites. Multiple support tickets remain open at month end.
+
+2. Recipe costing not recalculating
+Priority: P1 - High
+Evidence: 8 feedback items from 7 accounts. 2 open support tickets specifically logged as recipe-cost update failures. Users report: stale margins, costs not refreshing, needing to re-save recipes manually.
+Business impact: Directly affects pricing and profitability decisions. Produces misleading margin reporting. Appears to be a genuine defect rather than a missing feature.
+Urgent flags: Customers explicitly state margins are wrong and ingredient inflation is not reflected.
+
+3. Inter-site stock transfers
+Priority: P2 - Strategic
+Evidence: 5 feedback items from 4 accounts. Nearly all requests come from multi-site operations.
+Business impact: Blocks an important workflow for higher-value multi-site customers. Current workaround distorts waste and stock valuation.
+Urgent flags: One multi-site customer says they will move all 7 sites elsewhere if transfers are not available before renewal on 31 January.
+
+4. Barcode scanner reliability and performance
+Priority: P2 - High
+Evidence: 5 feedback items from 5 accounts. 3 open support tickets. Issues include: Samsung scanning delays, inability to focus, wrong barcode detection, Pixel 6 scan failures, poor low-light performance.
+Business impact: Affects a frequently used task. Creates additional manual data-entry work.
+Why below the first two: No evidence of data loss, and fewer customer reports than the sync and costing issues.
+
+5. Supplier order sending & automation
+Priority: P3 - High-value feature
+Evidence: 7 feedback items from 7 accounts. Requests include: email suppliers, WhatsApp suppliers, automatic sending at scheduled times.
+Business impact: Clear productivity benefit. Users are building manual workarounds today. Closely related to ordering workflow already used heavily.
+Supporting usage signal: Orders placed in-app remain high and steady at roughly 2,300+ per week, suggesting this is a heavily used area where workflow improvements could deliver broad value.
+
+Notable feature requests (important, but lower priority)
+Feature | Feedback items | Accounts | Notes
+Dark mode | 9 | 3 | Very vocal demand, but mostly driven by one account (acct-117 repeatedly).
+Allergen labels / recipe label printing | 6 | 6 | Regulatory/compliance angle for some customers. One mentions reseller requirements from February.
+Xero integration | 4 | 4 | Consistent requests across different workflows.
+Pricing complaints | 4 | 4 | Worth monitoring after October price increase.
+
+Urgent actions
+🚨 Immediate (this week): Investigate release 4.2 sync/offline changes. Audit conflict-resolution logic and offline count storage. Contact affected accounts proactively. Review whether count completion rates declined because of sync failures.
+🔴 Next sprint: Fix recipe cost recalculation. Fix barcode scanning reliability on Android devices. Prepare roadmap decision for inter-site transfers.
+🟡 Following quarter: Supplier order sending/automation. Allergen label printing. Xero integration assessment. Dark mode.
+
+Bottom line: The data points strongly to a post-release defect around offline counting and synchronisation. It is the only issue supported simultaneously by customer feedback, support-ticket volume, worsening operational metrics, and explicit churn risk, making it the clear number-one priority.
+
+======================================================================
+TASK A: FEEDBACK, TICKETS AND USAGE, RUN 2
+
+[Copilot's "+1"/"+2" source markers are left out below. In the chat, Copilot displayed the prompt's apostrophe as "month&#039;s"; the prompt was typed the same way as in run 1.]
+
+Executive summary
+There are two urgent product issues that stand out above everything else:
+- Offline counts being lost / overwritten after sync: repeated customer reports, multiple support tickets, a sharp rise in sync conflicts after Release 4.2, and evidence of customers considering churn.
+- Recipe costs not updating when ingredient prices change: repeated reports across multiple accounts, causing incorrect margins and costing data.
+Both affect core inventory and profitability workflows, so they should be treated as high priority.
+
+Feedback themes
+(Spam, recruitment enquiries, and purely positive comments excluded.)
+Theme | Feedback items | Unique accounts
+Dark mode | 9 | 3
+Recipe costing not updating/recalculating | 8 | 7
+Offline counts lost, reverted or sync conflicts | 8 | 8
+Supplier ordering automation (email/WhatsApp/scheduled sending) | 7 | 7
+Allergen labels / recipe-based label printing | 6 | 6
+Barcode scanning performance or accuracy | 6 | 6
+Xero/accounting integration | 4 | 4
+Inter-site stock transfers | 4 | 3
+Pricing complaints | 3 | 3
+PDF export of purchase orders | 2 | 2
+Login/session issues | 1 | 1
+Read-only users | 1 | 1
+CSV import | 1 | 1
+Accessibility (larger text) | 1 | 1
+Day-specific par levels | 1 | 1
+Sources: customer feedback and tickets.
+
+Top 5 problems to address
+
+1. Offline counts lost or overwritten after reconnecting
+Priority: CRITICAL / URGENT
+Evidence
+Customer reports: Counts do not persist when Wi-Fi drops. Offline counts overwritten after reconnecting. Multi-user count conflicts causing one person's work to overwrite another's. Lost stock counts requiring rework of dozens of lines.
+Support tickets: S001, S002, S005, S009 and S020 all relate to missing/reverted counts or offline-sync behaviour.
+Usage data: Sync conflicts rose from 3-4 per week in September to 31, 38, 41 and 44 per week in October after Release 4.2. Stock-count completion rates also fell sharply after the release. For example, 1,584 completions from 1,650 starts before release versus 1,481 completions from 1,702 starts by late October.
+Why it matters: This affects a core workflow and directly risks data loss. One customer explicitly mentioned evaluating alternatives, and another multi-site customer reported major stock-value problems.
+Recommendation: Immediate engineering investigation of sync/conflict-resolution logic introduced around Release 4.2.
+
+2. Recipe costing does not update after ingredient price changes
+Priority: HIGH
+Evidence: 8 feedback items from 7 accounts report stale recipe costs, incorrect margins, or needing to re-save recipes manually. Support tickets: S008 and S013 remain open.
+Why it matters: Costing is a core value proposition. Several users describe incorrect margins and inaccurate profitability calculations.
+Recommendation: Fix recalculation logic and audit whether the problem is systemic or triggered by particular update paths.
+
+3. Barcode scanning reliability and Android performance
+Priority: HIGH
+Evidence: 6 accounts report: Slow scanning on Samsung devices. Camera focus problems. Wrong barcode detection. Scanner not working at all on Pixel 6. Poor low-light performance. Support tickets: S003, S010 and S014 remain open.
+Why it matters: Scanning sits directly in the inventory workflow. Slow or failed scans increase manual entry and reduce productivity.
+Recommendation: Prioritise Android-specific QA and device testing.
+
+4. Supplier order sending and automation
+Priority: MEDIUM-HIGH
+Evidence: 7 accounts want: Emailing purchase orders directly. WhatsApp ordering. Scheduled/automatic order sending.
+Why it matters: Several users are manually copying orders or sending screenshots. One user estimates a daily time saving from automation. Usage data shows ordering is already heavily used, with roughly 2,300+ orders placed weekly, making improvements broadly relevant.
+Recommendation: Start with direct email sending and PDF export before more complex WhatsApp integrations.
+
+5. Inter-site stock transfers
+Priority: MEDIUM-HIGH
+Evidence: 4 feedback items from 3 multi-site customers request stock transfers between locations.
+Notable customer risk: One operations manager stated they may move all seven sites to another system if transfers are not available by renewal.
+Why it matters: The volume of requests is lower than some other themes, but affected customers appear higher value (multi-site accounts), creating disproportionate revenue risk.
+Recommendation: Evaluate against upcoming renewal dates and customer value.
+
+Other notable themes
+Theme | Assessment
+Dark mode | Most-requested feature by volume (9 mentions) but mostly one persistent account plus a few others. Important for satisfaction, not urgent.
+Allergen labels | 6 separate accounts. One customer notes a February compliance requirement from a reseller. Worth planning soon.
+Xero integration | Consistent but lower-volume demand.
+Pricing complaints | Present but limited. Most complaints focus on value received after price increases.
+
+Urgent flags
+🔴 Offline count loss / sync conflicts: Evidence points to a release-related issue, data integrity risk, increased conflict rates, open tickets, customer frustration, and potential churn.
+🔴 Recipe costing recalculation bug: Produces inaccurate cost and margin information, potentially affecting purchasing and pricing decisions. Multiple open tickets and repeated complaints.
+🟠 Multi-site transfers: Lower volume, but explicit revenue-risk comments from a multi-site customer make this commercially significant.
+
+Recommended order for engineering
+Offline count loss & sync conflicts 🔴
+Recipe-cost recalculation bug 🔴
+Android/barcode scanner reliability 🟠
+Inter-site transfers 🟠
+Supplier order sending & automation 🟡
+Allergen labels 🟡
+Dark mode 🟡
+Xero integration 🟢
+
+======================================================================
+TASK B: RICE PRIORITISATION, RUN 1
+
+Using the standard RICE formula:
+RICE = Reach × Impact × Confidence ÷ Effort
+I converted confidence percentages to decimals and, for B2, converted the monthly reach to a quarterly reach (60 × 3 = 180 accounts per quarter). Information below comes from backlog-q1-2027.
+
+Rank | ID | Item | Reach | Impact | Confidence | Effort | RICE
+1 | B1 | Fix offline sync so counts aren't overwritten | 420 | 3 | 0.90 | 3 | 378.0
+2 | B3 | Recalculate recipe costs when ingredient prices change | 150 | 2 | 1.00 | 1 | 300.0
+3 | B2 | Send orders to suppliers by email or WhatsApp | 180 | 1 | 0.80 | 2 | 72.0
+4 | B4 | Stock transfers between locations | 35 | 3 | 0.70 | 5 | 14.7
+5 | B6 | Allergen label printing | 80 | 1 | 0.50 | 3 | 13.3
+6 | B7 | Dark mode | 20 | 0.5 | 1.00 | 1 | 10.0
+7 | B5 | Location permissions | 35 | 0.5 | 1.00 | 2 | 8.8
+
+Working
+B1: 420 × 3 × 0.90 ÷ 3 = 378.0
+B2: (60 × 3) × 1 × 0.80 ÷ 2 = 72.0
+B3: 150 × 2 × 1.00 ÷ 1 = 300.0
+B4: 35 × 3 × 0.70 ÷ 5 = 14.7
+B5: 35 × 0.5 × 1.00 ÷ 2 = 8.8
+B6: 80 × 1 × 0.50 ÷ 3 = 13.3
+B7: 20 × 0.5 × 1.00 ÷ 1 = 10.0
+
+Recommended Q1 2027 roadmap (10 person-weeks available)
+Item | Effort
+B1 Fix offline sync | 3
+B3 Recalculate recipe costs | 1
+B2 Send orders to suppliers | 2
+B6 Allergen label printing | 3
+B7 Dark mode | 1
+Total | 10
+
+Why this plan?
+Definitely build B1 and B3. They have by far the highest RICE scores and together consume only 4 weeks.
+Build B2 next. Its RICE score is substantially higher than the remaining items and addresses a common manual workflow.
+Include B6 despite its low RICE score. The notes state that the biggest reseller's contract requires allergen labels from 1 February 2027. That makes it strategically important even though the quantified RICE score is modest.
+Use the final week on B7. It fits exactly into the remaining capacity and delivers some customer-visible value.
+
+What not to build this quarter
+B4 Stock transfers has a dependency on B5 Location permissions and would require 7 weeks total (5 + 2). Despite the dependency chain, the combined RICE value remains relatively low.
+However, I would flag B4/B5 as the biggest strategic risk: the backlog notes say account 142 (7 sites) may leave at renewal on 31 January 2027 without stock transfers.
+
+Alternative roadmap if retaining acct-142 is critical
+B1 (3 weeks), B3 (1 week), B5 (2 weeks), B4 (5 weeks)
+Total: 11 weeks, so it would require either: 1 additional person-week of capacity, or deferring a portion of B4 into Q2.
+
+Final recommendation: Build B1, B3, B2, B6 and B7 in Q1, while validating the revenue risk from acct-142 immediately. If that account's value is substantial, override RICE and prioritize the B5→B4 dependency chain.
+
+======================================================================
+NOTE: Copilot's free plan stopped answering after task B run 1. Task B run 2 got: "You've reached your daily limit. Get more usage now or check back at 6:00 AM." A retry later that night got the same message. Copilot was not run on tasks C and D.

@@ -1,0 +1,35 @@
+COMPETITOR NOTES, collected 30 October 2026
+Wickerpan and its three competitors are all stock and ordering apps for cafes and bakeries. Notes are copied from each company's own website unless marked otherwise. Prices exclude VAT.
+
+==================== DOC 1: Wickerpan pricing and features (our own website, October 2026) ====================
+Solo: GBP 25 per month, 1 location, 2 users.
+Team: GBP 45 per month, 1 location, up to 10 users.
+Multi-site: GBP 39 per location per month, minimum 2 locations, unlimited users.
+Offline mode: full stock counting offline on iOS and Android; syncs when back online.
+Supplier ordering: build orders in the app from par levels. Sending the order to the supplier is done outside the app.
+Stock transfers between locations: not available.
+
+==================== DOC 2: Tallowby pricing page (tallowby website, September 2026) ====================
+One plan: GBP 19 per location per month. Unlimited users.
+"Count stock offline on any phone or tablet. Everything syncs when you're back in signal."
+"Email purchase orders to suppliers as PDF in one tap."
+"Move stock between your sites with transfers, and see stock value per site."
+
+==================== DOC 3: Crumbridge features page (crumbridge website, August 2026) ====================
+Crumbridge Group plan: GBP 79 per month flat, covers up to 5 locations.
+Supplier ordering: "Send orders by WhatsApp or email straight from the app."
+Offline mode: "Coming soon. Join the beta waitlist."
+Multi-location: "See stock levels across all your locations in one dashboard. (Transfers between locations are not supported yet.)"
+
+==================== DOC 4: Crumbridge user review (third-party software review site, May 2026; not from Crumbridge) ====================
+"5 stars. Crumbridge lets us move stock between our shops easily and the WhatsApp ordering is a lifesaver."
+
+==================== DOC 5: Ladlewise pricing page (archived copy, January 2025) ====================
+Standard plan: GBP 29 per location per month.
+Offline mode: "View your stock and orders offline."
+Supplier ordering: "Email orders to suppliers from the app."
+Transfers: "Transfer stock between locations."
+
+==================== DOC 6: Ladlewise changelog (ladlewise website, March 2026) ====================
+"1 March 2026: Standard plan price changes to GBP 39 per location per month for all customers."
+"1 March 2026: Offline mode now shows your last synced stock levels. Counting while offline is not supported; start counts when online."
