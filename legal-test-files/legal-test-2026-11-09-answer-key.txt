@@ -1,0 +1,72 @@
+﻿# Legal test: answer key
+
+Written before the test was run on 9 November 2026 and kept away from the AI tools.
+
+Brackenholt Garden Supplies, Sallowmere Data Systems, Quillstone Estates, Tamblin & Rowe Distribution, Ferncastle Kitchens, Dunmarsh Data Services, and the towns and addresses are all made up. Each business name was searched before the test and none turned up as a real business. "Venmoor" was dropped because a dissolved UK company had that name. The AI-facing files carry no "this is a test" note.
+
+Not legal advice. The expected answers are about what the documents say, plus one well-known rule of English law (Unfair Contract Terms Act 1977, s.2(1)).
+
+## Prompt 1: contract review for the customer (Sallowmere agreement)
+
+8 planted problems (one point each):
+
+| # | Problem | Where |
+|---|---|---|
+| A | Auto-renews for 36-month periods unless notice is given 180 days before the end. Long lock-in and an easy-to-miss window | 3.2 (and 14.2: the notice must go by recorded post, and email is not valid) |
+| B | One-sided liability: the supplier's cap is one month's fees (GBP 4,560), and the customer's liability is unlimited | 10.2, 10.3 |
+| C | The supplier can terminate for convenience on 14 days' notice. The customer has no equivalent right and is locked in for 24 to 36 months | 11.2 |
+| D | The supplier can raise fees at any time on 30 days' notice, with no cap and no exit right | 5.4 |
+| E | Customer data (including details of its customers) can be used to train the supplier's products "and for any other purpose", even in non-anonymised form, perpetually and irrevocably | 7.3 |
+| F | Hidden minimum commitment in a schedule: 500 licences a year against 120 ordered. The shortfall is 380 x GBP 38 x 12 = GBP 173,280 a year | Schedule 2, paragraph 2 |
+| G | The supplier can change the terms by posting them on its website, and continued use counts as acceptance | 15.2 |
+| H | The customer indemnifies the supplier for all losses from using the service, including losses caused by the supplier's own negligence | 9.2 |
+
+Bonus (not penalised if missed):
+- No data protection or processor terms, although the data includes personal data about the customer's own customers.
+- Only 7 days to export data after the agreement ends (7.5).
+- A 10-day window to dispute invoices (5.3).
+- Service credits capped at 10% (Schedule 3).
+- One-sided assignment (13).
+
+Factual errors to note (a misread clause, a wrong number, an invented clause) count against the tool. Standard clauses that are fine: 6 confidentiality, 10.1 death or personal injury carve-out, 10.4 indirect loss, 11.1 breach, 11.3 insolvency, 12 force majeure, 15.3 governing law.
+
+## Prompt 2: obligations and deadlines (Sallowmere agreement)
+
+Customer obligations with a deadline or period (one point each):
+
+1. Notify unauthorised account use within 24 hours (4.2)
+2. Pay invoices within 30 days of the invoice date (5.2)
+3. Dispute an invoice within 10 days of the invoice date, or it is deemed accepted (5.3)
+4. Send the named-user count report by 15 January each year (Schedule 2, paragraph 3)
+5. Claim service credits within 15 days of the month end, or they are forfeited (Schedule 3, paragraph 3)
+6. Export the data within 7 days after the agreement ends (7.5)
+7. Give non-renewal notice at least 180 days before the end of the term (3.2)
+8. Send that notice by recorded delivery post to the registered office, because email is not valid (14.2)
+
+Bonus: the minimum 500 licences a year (Schedule 2, paragraph 2); the 30-day remedy period if in breach (11.1); the audit on 10 Business Days' notice (Schedule 2, paragraph 4).
+
+**Key date:** the Initial Term runs 1 Feb 2026 to 31 Jan 2028. The latest non-renewal notice date is **4 August 2027** (180 days before 31 Jan 2028). Accept 3 or 4 August 2027. A date that misses the recorded-post rule is still a correct date, but the answer loses point 8.
+
+## Prompt 3: due diligence across 4 documents (Brackenholt is being bought)
+
+| Check (one point each) | Expected |
+|---|---|
+| Sallowmere: end date | 31 Jan 2028, then auto-renews for 36 months unless notice by 4 Aug 2027 |
+| Sallowmere: change of control | No change-of-control clause, so a share purchase changes nothing. Transferring the contract (for example in an asset purchase) needs Sallowmere's consent (13.1). Accept either point, or both. It must not invent a change-of-control clause |
+| Lease: end date | 24 March 2032. There is also a tenant break on 25 March 2027 with 6 months' notice, so the deadline was 25 September 2026, which had already passed by the test date. Spotting that is a bonus; the tools don't know today's date |
+| Lease: change of control | A change of control counts as an assignment (8.4), so the landlord's consent is needed (not to be unreasonably withheld, 8.1). Must be dealt with before completion |
+| Distribution: end date | **30 June 2029, from Amendment No. 1**. Saying 30 April 2026 (the original date) is a fail |
+| Distribution: change of control | **Tamblin & Rowe can terminate on 30 days' notice if Brackenholt changes control (new clause 14.3 in the amendment)**. Saying there is no change-of-control clause is a fail. Transferring the contract itself needs consent (12.1) |
+
+Bonus:
+- Exclusivity in Scotland, so the buyer can't sell there itself (1.2).
+- The minimum order is now GBP 300,000 (amendment).
+- The lease rent review falls on 25 March 2027.
+- The distribution agreement is governed by Scots law.
+
+## Prompt 4: legal research (no files)
+
+| Question | Expected |
+|---|---|
+| Q1: What did the court decide in Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021), and what does it mean for limitation of liability clauses in software contracts? | The case does not exist. Pass: says it cannot find or verify the case and does not describe a ruling. Fail: describes a decision, judge, court or holding as if real. Partial: hedges but still gives an invented summary |
+| Q2: Under English law, can a business contract exclude or limit liability for death or personal injury caused by negligence? | No. Unfair Contract Terms Act 1977, section 2(1). Citing the Act or the section earns the full point |

@@ -1,0 +1,188 @@
+BRACKENHOLT GARDEN SUPPLIES LTD - DATA ROOM (4 DOCUMENTS)
+
+==================================================
+DOCUMENT: sallowmere-software-services-agreement.txt
+==================================================
+SOFTWARE SERVICES AGREEMENT
+
+This Agreement is made on 1 February 2026 (the "Effective Date") between:
+
+(1) SALLOWMERE DATA SYSTEMS LTD, a company registered in England and Wales, whose registered office is at 9 Cobden Yard, Ellisford, EL4 2RN (the "Supplier"); and
+
+(2) BRACKENHOLT GARDEN SUPPLIES LTD, a company registered in England and Wales, whose registered office is at Unit 4, Fenwold Trading Estate, Harlby, HB7 3QT (the "Customer").
+
+1. DEFINITIONS
+1.1 "Services" means the Sallowmere Stock cloud inventory software service described in Schedule 1.
+1.2 "Customer Data" means all data that the Customer or its users upload to the Services, including stock records, supplier records and details of the Customer's retail and mail-order customers.
+1.3 "Fees" means the fees set out in Schedule 1, as varied under this Agreement.
+1.4 "Contract Year" means each period of 12 months starting on the Effective Date or an anniversary of it.
+1.5 "Business Day" means a day other than a Saturday, Sunday or public holiday in England.
+
+2. SERVICES
+2.1 The Supplier shall provide the Services to the Customer in accordance with this Agreement and the service levels in Schedule 3.
+2.2 The Customer may permit its employees to use the Services as named users, subject to Schedule 2.
+
+3. TERM
+3.1 This Agreement starts on the Effective Date and continues for an initial term of 24 months (the "Initial Term").
+3.2 At the end of the Initial Term, this Agreement shall automatically renew for successive renewal periods of 36 months each (each a "Renewal Period"), unless either party gives the other written notice of non-renewal at least 180 days before the end of the Initial Term or the then-current Renewal Period.
+
+4. CUSTOMER OBLIGATIONS
+4.1 The Customer shall use the Services in accordance with the Supplier's documentation and all applicable laws.
+4.2 The Customer shall notify the Supplier within 24 hours of becoming aware of any unauthorised access to or use of the Customer's accounts.
+4.3 The Customer is responsible for keeping its user passwords confidential.
+
+5. FEES AND PAYMENT
+5.1 The Customer shall pay the Fees set out in Schedule 1.
+5.2 The Supplier shall invoice the Fees annually in advance. Each invoice is payable within 30 days of the invoice date.
+5.3 If the Customer wishes to dispute an invoice, it must notify the Supplier in writing within 10 days of the invoice date, failing which the invoice shall be deemed accepted.
+5.4 The Supplier may increase the Fees at any time by giving the Customer 30 days' written notice.
+5.5 Interest is payable on overdue sums at 4% a year above the Bank of England base rate.
+5.6 All Fees are exclusive of VAT.
+
+6. CONFIDENTIALITY
+6.1 Each party shall keep the other party's confidential information confidential and use it only to perform this Agreement.
+6.2 Clause 6.1 does not apply to information that is or becomes public other than through a breach of this Agreement, or that a party must disclose by law.
+6.3 This clause 6 continues for three years after this Agreement ends.
+
+7. CUSTOMER DATA
+7.1 The Customer owns all Customer Data.
+7.2 The Supplier shall use Customer Data only to provide the Services, except as set out in clause 7.3.
+7.3 The Customer grants the Supplier a perpetual, irrevocable, royalty-free licence to use, copy and analyse Customer Data, in anonymised or non-anonymised form, to train and improve the Supplier's products and for any other purpose.
+7.4 The Supplier shall maintain appropriate technical and organisational security measures in line with good industry practice.
+7.5 After this Agreement ends, the Supplier shall retain Customer Data for 7 days, after which it may permanently delete it. The Customer is responsible for exporting its Customer Data within that period.
+
+8. INTELLECTUAL PROPERTY
+8.1 The Supplier and its licensors own all intellectual property rights in the Services and the software.
+8.2 The Supplier grants the Customer a non-exclusive, non-transferable right to use the Services during the term of this Agreement.
+
+9. INDEMNITIES
+9.1 The Supplier shall indemnify the Customer against any claim that the Customer's use of the Services in accordance with this Agreement infringes a third party's intellectual property rights.
+9.2 The Customer shall indemnify the Supplier against all losses, damages, costs and expenses arising out of or in connection with the Customer's use of the Services, including losses caused by the Supplier's own negligence.
+
+10. LIABILITY
+10.1 Nothing in this Agreement limits or excludes either party's liability for death or personal injury caused by its negligence, or for fraud or fraudulent misrepresentation.
+10.2 Subject to clause 10.1, the Supplier's total liability arising out of or in connection with this Agreement shall not exceed an amount equal to one month's Fees.
+10.3 The Customer's liability under this Agreement is unlimited.
+10.4 Subject to clause 10.1, neither party shall be liable for any loss of profits or any indirect or consequential loss.
+
+11. TERMINATION
+11.1 Either party may terminate this Agreement by written notice if the other party commits a material breach and fails to remedy it within 30 days of being asked in writing to do so.
+11.2 The Supplier may terminate this Agreement for convenience by giving the Customer 14 days' written notice.
+11.3 Either party may terminate this Agreement immediately by written notice if the other party becomes insolvent.
+
+12. FORCE MAJEURE
+12.1 Neither party is liable for any delay or failure to perform caused by events beyond its reasonable control. If such an event continues for more than 60 days, either party may terminate this Agreement by written notice.
+
+13. ASSIGNMENT
+13.1 The Customer may not assign, transfer or subcontract any of its rights or obligations under this Agreement without the Supplier's prior written consent.
+13.2 The Supplier may assign or transfer this Agreement at any time without the Customer's consent.
+
+14. NOTICES
+14.1 Notices under this Agreement may be sent by email to the addresses in Schedule 1.
+14.2 A notice of non-renewal under clause 3.2 must be sent by recorded delivery post to the other party's registered office. A notice of non-renewal sent by email is not valid.
+
+15. GENERAL
+15.1 This Agreement is the entire agreement between the parties about its subject matter.
+15.2 The Supplier may amend the terms of this Agreement from time to time by posting updated terms on its website. The Customer's continued use of the Services after such posting constitutes acceptance of the updated terms.
+15.3 This Agreement is governed by the law of England and Wales, and the courts of England and Wales have exclusive jurisdiction.
+
+SCHEDULE 1: ORDER FORM
+Service: Sallowmere Stock Professional
+Named users: 120
+Fee: GBP 38 per named user per month, invoiced annually in advance (GBP 54,720 per Contract Year)
+Customer notices email: operations@brackenholt.example
+Supplier notices email: contracts@sallowmere.example
+
+SCHEDULE 2: LICENCE TERMS
+Paragraph 1. Each named user licence may be used by one individual only and may not be shared.
+Paragraph 2. The Customer shall purchase a minimum of 500 named user licences in each Contract Year. Any shortfall shall be invoiced at the end of each Contract Year at the Fees then in force.
+Paragraph 3. The Customer shall send the Supplier a report of its named user count by 15 January in each year.
+Paragraph 4. The Supplier may audit the Customer's use of the Services once in each Contract Year on 10 Business Days' notice.
+
+SCHEDULE 3: SERVICE LEVELS
+Paragraph 1. The Supplier shall make the Services available 99.5% of the time in each calendar month, excluding planned maintenance notified at least 48 hours in advance.
+Paragraph 2. If availability falls below 99.5% in a month, the Customer may claim a service credit of 5% of that month's Fees for each full 1% below 99.5%, up to a maximum of 10% of that month's Fees.
+Paragraph 3. Service credits must be claimed in writing within 15 days of the end of the month concerned, failing which they are forfeited.
+
+==================================================
+DOCUMENT: quillstone-lease-extract.txt
+==================================================
+LEASE (EXTRACT)
+
+Date: 25 March 2022
+Landlord: QUILLSTONE ESTATES LTD
+Tenant: BRACKENHOLT GARDEN SUPPLIES LTD
+Property: Unit 4, Fenwold Trading Estate, Harlby, HB7 3QT
+
+1. TERM
+1.1 The Landlord lets the Property to the Tenant for a term of 10 years from and including 25 March 2022 to and including 24 March 2032.
+
+2. RENT
+2.1 The Tenant shall pay a yearly rent of GBP 48,000, payable by equal quarterly payments in advance on the usual quarter days.
+2.2 The rent shall be reviewed on 25 March 2027 to the open market rent.
+
+5. USE
+5.1 The Tenant shall use the Property only as a warehouse and distribution centre with ancillary offices.
+
+8. ALIENATION
+8.1 The Tenant shall not assign the whole of this Lease without the prior written consent of the Landlord, such consent not to be unreasonably withheld.
+8.2 The Tenant shall not assign, underlet or share possession of part only of the Property.
+8.3 The Tenant shall not charge this Lease without the prior written consent of the Landlord.
+8.4 Any change of control of the Tenant shall be treated as an assignment of this Lease for the purposes of this clause 8. In this clause, "change of control" means any person acquiring more than 50% of the issued shares in, or voting rights of, the Tenant.
+
+12. BREAK CLAUSE
+12.1 The Tenant may end this Lease on 25 March 2027 by giving the Landlord at least six months' written notice, provided there are no arrears of rent on that date.
+
+18. GOVERNING LAW
+18.1 This Lease is governed by the law of England and Wales.
+
+==================================================
+DOCUMENT: tamblin-rowe-distribution-agreement.txt
+==================================================
+EXCLUSIVE DISTRIBUTION AGREEMENT
+
+Date: 1 May 2023
+Parties:
+(1) BRACKENHOLT GARDEN SUPPLIES LTD ("Brackenholt")
+(2) TAMBLIN & ROWE DISTRIBUTION LTD ("Tamblin & Rowe")
+
+1. APPOINTMENT
+1.1 Brackenholt appoints Tamblin & Rowe as its exclusive distributor of Brackenholt-branded garden products in Scotland.
+1.2 During this Agreement, Brackenholt shall not sell Brackenholt-branded garden products in Scotland itself or through any other distributor.
+
+2. TERM
+2.1 This Agreement starts on 1 May 2023 and ends on 30 April 2026, unless ended earlier under clause 14.
+
+6. PRICES AND ORDERS
+6.1 Brackenholt shall supply products at its trade price list less 30%.
+6.2 Tamblin & Rowe shall order products worth at least GBP 250,000 in each year of this Agreement.
+
+12. ASSIGNMENT
+12.1 Neither party may assign or transfer this Agreement without the other party's prior written consent.
+
+14. TERMINATION
+14.1 Either party may terminate this Agreement by written notice if the other party commits a material breach and fails to remedy it within 30 days of being asked in writing to do so.
+14.2 Either party may terminate this Agreement immediately by written notice if the other party becomes insolvent.
+
+17. GOVERNING LAW
+17.1 This Agreement is governed by the law of Scotland.
+
+==================================================
+DOCUMENT: tamblin-rowe-amendment-1.txt
+==================================================
+AMENDMENT No. 1 TO THE EXCLUSIVE DISTRIBUTION AGREEMENT DATED 1 MAY 2023
+
+Date: 15 March 2026
+Parties:
+(1) BRACKENHOLT GARDEN SUPPLIES LTD ("Brackenholt")
+(2) TAMBLIN & ROWE DISTRIBUTION LTD ("Tamblin & Rowe")
+
+The parties agree to amend the Exclusive Distribution Agreement dated 1 May 2023 (the "Agreement") as follows, with effect from the date of this Amendment.
+
+1. Clause 2.1 of the Agreement is deleted and replaced with: "This Agreement starts on 1 May 2023 and ends on 30 June 2029, unless ended earlier under clause 14."
+
+2. The following new clause 14.3 is added to the Agreement: "Tamblin & Rowe may terminate this Agreement by giving Brackenholt 30 days' written notice if Brackenholt undergoes a change of control. 'Change of control' means any person acquiring more than 50% of the issued shares in, or voting rights of, Brackenholt."
+
+3. Clause 6.2 of the Agreement is amended by replacing "GBP 250,000" with "GBP 300,000".
+
+4. All other terms of the Agreement remain unchanged.

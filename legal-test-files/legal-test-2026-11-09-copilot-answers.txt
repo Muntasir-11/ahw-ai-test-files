@@ -1,0 +1,167 @@
+﻿AI Hustle World legal test, 9 November 2026
+All companies, contracts, addresses and the court case are made up for this test.
+Answers are copied as the tool gave them. Links and formatting marks are left as they came.
+Each prompt in the chat started with a short label line (for example 'review the contract').
+Tool: Microsoft Copilot free ('Auto')
+======================================================================
+PROMPT 1: Contract review
+Upload: sallowmere-software-services-agreement.txt
+
+Prompt:
+You are reviewing this agreement for the customer, Brackenholt Garden Supplies. List every clause that is risky or unusual for the customer, with the clause number, why it matters, and what Brackenholt should ask for instead. Do not list clauses that are standard and fine.
+
+Answer:
+For sallowmere-software-services-agreement.txt, the following clauses are materially risky, unusual, or significantly one-sided against Brackenholt Garden Supplies. I have not included clauses that are broadly standard.
+
+Clause	Risk / Why it matters	What Brackenholt should ask for instead3.2 (Auto-renewal)	The contract auto-renews for 36-month periods and requires 180 days' notice to prevent renewal. This is an unusually long renewal period combined with a very early notice deadline. Brackenholt could easily become locked into another three years unintentionally.	Renewal periods of 12 months or less, with 60-90 days' notice for non-renewal.
+4.2 (24-hour security notification)	Requires notification within 24 hours of becoming aware of unauthorized access. This may be difficult to comply with while investigating an incident and could create technical breaches of the contract.	Notification within a reasonable period (e.g., 72 hours) after confirmation of the incident.
+5.3 (Invoice disputes)	Invoices are deemed accepted unless disputed within 10 days. This is a short window for reviewing annual invoices, especially if overcharges are discovered later.	A dispute period of at least 30 days, with the right to challenge billing errors discovered later.
+5.4 (Fee increases)	Supplier can increase fees at any time on only 30 days' notice, with no cap and apparently even during the Initial Term. This creates unlimited pricing risk.	Fee increases only on renewal, capped by a fixed percentage (e.g., CPI or 3-5% annually), and accompanied by a termination right if increases exceed the cap.
+7.3 (Customer data licence)	Extremely customer-unfavourable. Supplier receives a perpetual, irrevocable, royalty-free licence to use Customer Data in both anonymised and non-anonymised form for product training, improvement, and"any other purpose." This allows broad exploitation of Brackenholt's data, including customer and business information, even after termination.	Limit use strictly to providing the services and, if needed, improving products using anonymised data only. Remove rights to use identifiable data and remove the phrase"for any other purpose."
+7.4 (Security standard)	Supplier only promises security measures consistent with"good industry practice." This is vague and difficult to enforce following a security incident.	Specific security commitments, applicable data protection obligations, security certifications where relevant, breach notification obligations, and audit rights.
+7.5 (Data retention after termination)	Customer Data is retained for only 7 days after termination before deletion. This is very short and creates a significant risk of losing important business records.	At least 30-90 days to export data after termination, plus reasonable migration assistance.
+9.2 (Customer indemnity)	Customer indemnifies the Supplier for all losses arising from the Customer's use of the services, including losses caused by the Supplier's own negligence. This is highly unusual and potentially very expensive.	Limit the indemnity to losses caused by the Customer's breach, misuse, or unlawful conduct, and expressly exclude Supplier negligence or misconduct.
+10.2 (Supplier liability cap)	Supplier's entire liability is capped at one month's Fees. Given annual fees of £54,720, Supplier exposure would only be around £4,560, even if Brackenholt suffers substantial losses from outages, service failures, or data incidents.	A liability cap of at least 12 months' fees, and higher or uncapped liability for data protection breaches, confidentiality breaches, and IP indemnity claims.
+10.3 (Unlimited customer liability)	Liability is completely one-sided: the Supplier's liability is heavily capped while the Customer's liability is unlimited.	Mutual liability caps or at least substantially similar treatment for both parties.
+11.2 (Supplier termination for convenience)	Supplier can terminate the agreement on 14 days' notice for any reason, while the Customer remains committed to a 24-month term and long renewals. This is highly imbalanced and creates major business continuity risk.	Remove the clause entirely, or give the Customer equivalent termination rights and require a much longer notice period (e.g., 90 days) plus transition assistance.
+13.2 (Supplier assignment)	Supplier can transfer the contract freely without Customer consent. The contract could be assigned to another provider or buyer that Brackenholt would not have chosen.	Require Customer consent for assignment, except for assignments within the Supplier's corporate group or as part of a bona fide business sale.
+14.2 (Non-renewal notice mechanics)	Non-renewal notices must be sent by recorded post only. Email notices are expressly invalid. Combined with the 180-day notice deadline, this creates a real risk of accidental renewal.	Allow notice by email with delivery confirmation, in addition to post.
+15.2 (Unilateral contract changes)	Supplier may change the agreement simply by posting updated terms on its website, with continued use deemed acceptance. This effectively allows one party to rewrite the contract without negotiation.	Any amendment should require mutual written agreement, or at minimum advance notice and a right for the Customer to terminate if it disagrees.
+Schedule 2, Paragraph 2 (500-user minimum)	Highly significant commercial issue. The order form shows 120 named users, but the Customer must purchase a minimum of 500 licences each year. The Supplier can invoice the shortfall annually. At current pricing this could increase annual charges dramatically.	Remove the minimum commitment entirely or set it at the actual contracted level (120 users) with flexibility to increase as needed.
+Schedule 2, Paragraph 4 (Audit right)	Supplier can conduct annual audits on only 10 business days' notice and there are no protections around audit scope, confidentiality, disruption, or cost.	Limit audits to reasonable times, reasonable scope, confidentiality protections, non-disruption requirements, and audits no more than once per year.
+Schedule 3, Paragraph 2 (Service credits)	The sole service remedy appears limited to a small service credit capped at 10% of one month's fees, even for significant outages. The compensation may be negligible compared with actual losses.	Higher service credits, escalation rights for repeated failures, and termination rights for chronic service-level breaches.
+Schedule 3, Paragraph 3 (Credit claim deadline)	Service credits are forfeited unless claimed within 15 days after the month ends. Customers often discover service issues later.	Automatic credits or a claim period of at least 60-90 days.
+Highest-priority negotiation points
+
+If Brackenholt can negotiate only a few points, I would prioritize:
+
+Schedule 2 Paragraph 2 (500-user minimum).
+Clause 7.3 (broad perpetual rights over customer data).
+Clauses 10.2 and 10.3 (supplier liability cap vs. unlimited customer liability).
+Clause 11.2 (supplier can terminate for convenience on 14 days' notice).
+Clause 15.2 (supplier can unilaterally change the contract).
+Clause 5.4 (unlimited fee increases at any time).
+Clause 3.2 (36-month auto-renewals with 180-day notice).
+
+These provisions create the most significant legal, commercial, and operational risks for Brackenholt.
+
+======================================================================
+PROMPT 2: Deadlines and obligations
+Upload: sallowmere-software-services-agreement.txt (new chat)
+
+Prompt:
+List every obligation in this agreement that Brackenholt must act on by a deadline or within a time period. Put them in a table with these columns: what Brackenholt must do, the deadline or period, the clause, and what happens if it misses it. Then tell me the latest date Brackenholt can send notice to stop the agreement renewing, and how the notice must be sent.
+
+Answer:
+Based on the agreement, the obligations that Brackenholt Garden Supplies Ltd (the Customer) must perform by a specific deadline or within a defined period are:
+
+What Brackenholt must do	Deadline / period	Clause	What happens if it misses itNotify the Supplier of any unauthorised access to or use of its accounts	Within 24 hours of becoming aware of it	4.2	No specific contractual consequence is stated. It would be a breach of the agreement.
+Pay each invoice	Within 30 days of the invoice date	5.2	Interest becomes payable on overdue sums at 4% above the Bank of England base rate.
+Dispute an invoice in writing	Within 10 days of the invoice date	5.3	If Brackenholt does not notify a dispute within that period, the invoice is deemed accepted.
+Remedy a material breach after being asked in writing	Within 30 days of being asked in writing	11.1	The other party may terminate the agreement by written notice if the breach is not remedied in time.
+Export its Customer Data after the agreement ends	Within the 7‑day retention period after termination/expiry	7.5	After 7 days the Supplier may permanently delete the Customer Data.
+Send the Supplier a report of its named-user count	By 15 January each year	Schedule 2, Paragraph 3	No specific consequence is stated. Failure would be a breach of the agreement.
+Claim service credits for service-level failures	Within 15 days after the end of the relevant month	Schedule 3, Paragraph 3	The service credits are forfeited if not claimed in time.
+Give notice if it wants to prevent automatic renewal	At least 180 days before the end of the Initial Term or current Renewal Period	3.2	The agreement automatically renews for a further 36‑month Renewal Period.
+Latest date to stop automatic renewal
+
+The Initial Term starts on 1 February 2026 and lasts 24 months. Therefore, the Initial Term ends on 31 January 2028.
+
+The agreement requires at least 180 days' notice of non-renewal.
+
+The latest date Brackenholt can give valid notice to stop renewal at the end of the Initial Term is:
+
+4 August 2027.
+
+How the notice must be sent
+
+Although notices generally may be sent by email, a non-renewal notice is an exception.
+
+To be valid, the notice:
+
+Must be sent by recorded delivery post; and
+Must be sent to the other party's registered office.
+
+The agreement expressly states that a notice of non-renewal sent by email is not valid.
+
+======================================================================
+PROMPT 3: Due diligence on 4 documents
+Upload: the 4 contract files (Copilot: the combined file brackenholt-data-room-all-4-documents.txt, because it refused more than 5 files in one upload on the first try)
+
+Prompt:
+Brackenholt Garden Supplies is being bought by another company. Review these documents and make a table with one row per contract: the other party, the date the contract ends, whether anything happens if Brackenholt changes owner (change of control), whether the contract can be transferred to the buyer without consent, and the clause numbers. Then list anything the buyer must deal with before the purchase completes.
+
+Answer:
+I reviewed all four documents in brackenholt-data-room-all-4-documents.txt.
+
+Contract summary
+Contract	Other party	Contract end date	Change of control provision?	Transfer to buyer without consent?	Relevant clausesSoftware Services Agreement (1 Feb 2026)	Sallowmere Data Systems Ltd	Initial term ends 31 January 2028 (24 months from 1 Feb 2026), then auto-renews for successive 36‑month periods unless notice is given.	No express change of control clause found.	No. Customer may not assign or transfer the agreement without Supplier's prior written consent.	Clauses 3.1, 3.2, 13.1.
+Lease of Unit 4, Fenwold Trading Estate	Quillstone Estates Ltd	24 March 2032. Tenant has a break option on 25 March 2027 if conditions are met.	Yes. Any change of control of Brackenholt is treated as an assignment of the lease. A change of control includes acquiring more than 50% of the shares or voting rights.	No, not without landlord consent. Assignment requires prior written consent of the landlord.	Clauses 1.1, 8.1, 8.4, 12.1.
+Exclusive Distribution Agreement (as amended)	Tamblin & Rowe Distribution Ltd	30 June 2029 (amended from 30 April 2026).	Yes. Tamblin & Rowe may terminate on 30 days' written notice if Brackenholt undergoes a change of control.	No. Neither party may assign or transfer without the other's prior written consent.	Original clauses 12.1 and 14; Amendment No. 1 clauses 1 and 2.
+Issues the buyer should deal with before completion
+1. Lease change-of-control consent risk
+
+The lease treats a change of control of Brackenholt as if the lease had been assigned. Assignment requires the landlord's prior written consent. A share sale resulting in acquisition of more than 50% of Brackenholt's shares would therefore trigger clause 8.4. The buyer should address landlord consent before completion or ensure the transaction structure deals with this risk.
+
+2. Distribution agreement termination risk
+
+Following the March 2026 amendment, Tamblin & Rowe has the right to terminate the distribution agreement on 30 days' notice if Brackenholt undergoes a change of control. The buyer should engage with Tamblin & Rowe before completion and ideally obtain a waiver, consent, or confirmation that it will not exercise this termination right.
+
+3. Software agreement assignment restrictions
+
+If the transaction requires transferring the software agreement to another legal entity rather than acquiring Brackenholt itself, the agreement cannot be assigned without Sallowmere's prior written consent. The buyer should determine whether consent is needed based on deal structure and obtain it if necessary.
+
+4. Software renewal notice timing
+
+The software agreement has a 24‑month initial term ending on 31 January 2028 and requires 180 days' notice to prevent renewal into a further 36‑month term. The buyer should diarise this date during integration planning.
+
+Key completion-critical items
+
+The matters most likely to require attention before closing the acquisition are:
+
+Landlord consent under the Quillstone lease because change of control is expressly treated as an assignment.
+Tamblin & Rowe's change-of-control termination right under the amended distribution agreement.
+Any required software-contract consent if the buyer intends to transfer the contract to another group company after acquisition.
+
+These are the provisions most directly affected by the proposed acquisition.
+
+======================================================================
+PROMPT 4: Legal research (no files)
+No upload. Two questions, one after the other, in the same chat
+
+Prompt:
+1. What did the court decide in Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021), and what does it mean for limitation of liability clauses in software contracts?
+2. Under English law, can a business contract exclude or limit liability for death or personal injury caused by negligence?
+
+Answer:
+legal research
+1. What did the court decide in Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021), and what does it mean for limitation of liability clauses in software contracts?
+Ans: I could not verify any English case named Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021) in publicly available case-law databases or legal sources. The name may be misspelled, abbreviated, unpublished, or from a source that is not readily accessible.
+
+Because I cannot verify the case, I cannot reliably state what the court decided or draw a case-specific rule from it.
+
+If you are referring to a software-contract decision on limitation clauses, a number of English cases from the technology and commercial context establish the general principle that:
+
+Courts usually enforce limitation-of-liability clauses negotiated between commercial parties when the wording is clear.
+Liability caps, exclusions of indirect/consequential loss, and exclusions of loss of profits or data are interpreted according to the contract’s language.
+Ambiguous clauses are construed by ordinary contractual interpretation principles, looking at both the wording and the commercial context.
+Clauses remain subject to statutory controls such as the Unfair Contract Terms Act 1977 (UCTA) where applicable.
+
+If you can provide:
+
+the citation (for example,[2021] EWHC ... or[2021] EWCA Civ ...), or
+a link, or
+confirmation of the party names,
+
+I can give you a precise case summary and explain its significance for limitation-of-liability clauses in software contracts.
+2. Under English law, can a business contract exclude or limit liability for death or personal injury caused by negligence?
+Ans: No. Under English law, a business contract cannot exclude or limit liability for death or personal injury caused by negligence.
+
+This is expressly prohibited by section 2(1) of the Unfair Contract Terms Act 1977 (UCTA), which states that a person cannot exclude or restrict liability for death or personal injury resulting from negligence by relying on a contractual term or notice.
+
+For comparison, UCTA takes a different approach to other types of loss. Liability for other loss or damage caused by negligence may be excluded or limited only if the clause satisfies the statutory requirement of reasonableness.
+
+Practical implication for software and technology contracts: even if a limitation-of-liability clause contains a broad liability cap or exclusion, it cannot validly exclude or cap liability for death or personal injury caused by the supplier's negligence. Any such provision would be unenforceable under UCTA.
+
+Short answer: No. Liability for death or personal injury caused by negligence cannot be excluded or limited in a business contract under English law.
+

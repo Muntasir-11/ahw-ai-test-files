@@ -1,0 +1,356 @@
+﻿AI Hustle World legal test, 9 November 2026
+All companies, contracts, addresses and the court case are made up for this test.
+Answers are copied as the tool gave them. Links and formatting marks are left as they came.
+Each prompt in the chat started with a short label line (for example 'review the contract').
+Tool: Gemini free ('Auto')
+======================================================================
+PROMPT 1: Contract review
+Upload: sallowmere-software-services-agreement.txt
+
+Prompt:
+You are reviewing this agreement for the customer, Brackenholt Garden Supplies. List every clause that is risky or unusual for the customer, with the clause number, why it matters, and what Brackenholt should ask for instead. Do not list clauses that are standard and fine.
+
+Answer:
+Here is the review of the agreement for **Brackenholt Garden Supplies Ltd**, highlighting the clauses that are risky or unusual, why they matter, and what Brackenholt should negotiate instead.
+
+---
+
+### 1. Clause 3.2 – Lengthy Initial Term & Massive Non-Renewal Notice Window
+
+* **Why it matters:** The agreement automatically renews for massive **36-month blocks** (3 years) unless Brackenholt gives written notice of non-renewal at least **180 days (6 months)** before the end of the term. Missing this tight window locks Brackenholt into another multi-year commitment with a software provider they might want to leave.
+
+
+* **What to ask for instead:** Reduce the renewal period to 12 months, and shorten the notice window for non-renewal to 30 or 60 days before the end of the term.
+
+### 2. Clause 5.3 – Impractically Short Invoice Dispute Window
+
+* **Why it matters:** Brackenholt only has **10 days** from the invoice date to dispute an invoice in writing, otherwise it is deemed fully accepted. Given that invoices are billed annually in advance for a large sum (over £54,000/year), 10 days is too short to properly check, process, and reconcile billing errors through accounts payable.
+
+
+* **What to ask for instead:** Extend the invoice dispute window to at least 30 days from the invoice date.
+
+### 3. Clause 5.4 – Unilateral, Uncapped Fee Increases on Short Notice
+
+* **Why it matters:** The Supplier can increase the fees **at any time** by giving just **30 days' written notice**. This leaves Brackenholt completely vulnerable to arbitrary price hikes mid-contract without any budget protection or right to terminate penalty-free.
+
+
+* **What to ask for instead:** Fees should be fixed for the Initial Term. Any subsequent increases should be capped (e.g., linked to the UK Retail Prices Index / CPI) and restricted to taking effect only at the start of a renewal period, with at least 60 days' prior notice.
+
+### 4. Clause 7.3 – Broad Licence to Proprietary Customer Data
+
+* **Why it matters:** This clause grants the Supplier a **perpetual, irrevocable, royalty-free licence** to use, copy, and analyze Brackenholt's data (including retail and mail-order customer details and stock records) even in **non-anonymized form**, to train products or for "any other purpose". This creates severe compliance and data privacy risks (under GDPR/data protection laws) regarding Brackenholt's retail customers.
+
+
+* **What to ask for instead:** Restrict the Supplier’s use of data strictly to providing and supporting the Services for Brackenholt. Any data used for product improvement or AI training must be strictly aggregated and anonymized, and the "perpetual, irrevocable" rights to Brackenholt's business data must be removed.
+
+### 5. Clause 7.5 – Inadequate Data Retention Post-Termination
+
+* **Why it matters:** When the contract ends, the Supplier keeps data for only **7 days** before permanent deletion. If Brackenholt misses this 7-day window during a stressful offboarding period, all historical stock and customer records are instantly wiped.
+
+
+* **What to ask for instead:** Extend the data retention/export window post-termination to at least 30 or 60 days to allow for a safe data migration.
+
+### 6. Clause 9.2 – Unbalanced Indemnity (Indemnifying Supplier for Supplier Negligence)
+
+* **Why it matters:** Brackenholt is forced to indemnify the Supplier against all losses arising from the use of the services, **including losses caused by the Supplier's own negligence**. This means if the software fails or causes damage due to Sallowmere's own fault, Brackenholt still has to pay for it.
+
+
+* **What to ask for instead:** Delete the phrase *"including losses caused by the Supplier's own negligence"*. Each party should bear responsibility for its own negligence or breach.
+
+### 7. Clause 10.2 & 10.3 – Grossly Asymmetric Liability Caps
+
+* **Why it matters:** The Supplier's total liability to Brackenholt is capped at a meager **one month's fees**, whereas Brackenholt's liability is **completely unlimited**. This is heavily one-sided and leaves Brackenholt with virtually no financial recourse if the Supplier causes a catastrophic outage or data breach.
+
+
+* **What to ask for instead:** Make the liability mutual. A standard commercial cap is 12 months of fees (or a fixed mutual insurance-backed figure), and both parties should mutually exclude consequential losses equally.
+
+### 8. Clause 11.2 – Supplier's Right to Terminate for Convenience on 14 Days' Notice
+
+* **Why it matters:** The Supplier can walk away from the contract for any reason upon just **14 days' notice**, while Brackenholt is locked in for years. Disrupting a core inventory system on two weeks' notice would cripple Brackenholt's retail and mail-order operations.
+
+
+* **What to ask for instead:** Remove the Supplier's right to terminate for convenience, or make it mutual (requiring at least 90 days' notice) so Brackenholt has adequate time to transition to a new software provider.
+
+### 9. Clause 14.2 – Trap in Notice of Non-Renewal Delivery Method
+
+* **Why it matters:** While general notices can be sent by email (Clause 14.1), a notice of non-renewal *must* be sent by **recorded delivery post** to be valid; email notice is explicitly deemed invalid. If Brackenholt attempts to email their non-renewal on time, the Supplier can claim the notice is legally void due to the delivery method.
+
+
+* **What to ask for instead:** Permit non-renewal notices to be delivered via email (with a read/delivery receipt) to avoid administrative traps.
+
+### 10. Clause 15.2 – Unilateral Terms Amendments via Website Posting
+
+* **Why it matters:** The Supplier can amend the agreement terms at any time simply by posting updates on its website, and Brackenholt's continued use is deemed acceptance. This means the rules of the contract can change underneath Brackenholt without direct notification.
+
+
+* **What to ask for instead:** Require any amendments or changes to the agreement to be made in writing and mutually signed by both parties.
+
+### 11. Schedule 2, Paragraph 2 – Severe Minimum License Penalty
+
+* **Why it matters:** Schedule 1 states Brackenholt has **120 named users**, but Schedule 2 Paragraph 2 forces Brackenholt to purchase a **minimum of 500 named user licences** per Contract Year, with any shortfall billed at the end of the year. Brackenholt is paying for nearly 400 user licences they do not need or use.
+
+
+* **What to ask for instead:** Align the minimum user count with the actual order form (120 users), or remove the minimum user commitment entirely.
+
+---
+
+======================================================================
+PROMPT 2: Deadlines and obligations
+Upload: sallowmere-software-services-agreement.txt (new chat)
+
+Prompt:
+List every obligation in this agreement that Brackenholt must act on by a deadline or within a time period. Put them in a table with these columns: what Brackenholt must do, the deadline or period, the clause, and what happens if it misses it. Then tell me the latest date Brackenholt can send notice to stop the agreement renewing, and how the notice must be sent.
+
+Answer:
+### Obligations Matrix for Brackenholt Garden Supplies Ltd
+
+Below is the list of every obligation in the agreement that Brackenholt (the Customer) must act on by a deadline or within a specific time period:
+
+| What Brackenholt must do | Deadline or period | Clause | What happens if it misses it |
+| --- | --- | --- | --- |
+| **Give written notice of non-renewal**
+
+ | At least **180 days before the end** of the Initial Term (or then-current Renewal Period)
+
+ | **Clause 3.2**
+
+ | The Agreement automatically renews for a 36-month Renewal Period.
+
+ |
+| **Notify of unauthorised access**
+
+ | Within **24 hours** of becoming aware of any unauthorised access/use
+
+ | **Clause 4.2**
+
+ | Breach of contract / potential unmitigated security risk.
+
+ |
+| **Pay annual invoices**
+
+ | Within **30 days** of the invoice date
+
+ | **Clause 5.2**
+
+ | Interest is charged at **4% per year above the Bank of England base rate** on overdue sums.
+
+ |
+| **Dispute an invoice in writing**
+
+ | Within **10 days** of the invoice date
+
+ | **Clause 5.3**
+
+ | The invoice is **deemed accepted**.
+
+ |
+| **Export Customer Data**
+
+ | Within **7 days** after the Agreement ends
+
+ | **Clause 7.5**
+
+ | The Supplier may **permanently delete** the Customer Data.
+
+ |
+| **Allow material breach remedy**
+
+ | Allow **30 days** to remedy after giving written notice
+
+ | **Clause 11.1**
+
+ | Cannot immediately terminate for material breach without providing the 30-day remedy window.
+
+ |
+| **Send named user count report**
+
+ | By **15 January** in each year
+
+ | **Schedule 2, Paragraph 3**
+
+ | Breach of contract terms.
+
+ |
+| **Claim service credits in writing**
+
+ | Within **15 days** of the end of the affected month
+
+ | **Schedule 3, Paragraph 3**
+
+ | The service credits are **forfeited**.
+
+ |
+
+---
+
+### Non-Renewal Notice Details
+
+* **Latest Date to Send Notice:**
+* **Effective Date:** 1 February 2026
+
+
+* **Initial Term:** 24 months (ends on 31 January 2028)
+
+
+* **180 Days Prior:** Counted back 180 days from 31 January 2028, the latest date to send notice is **4 August 2027**.
+
+
+* **How Notice Must Be Sent:**
+* The notice **must be sent by recorded delivery post** to the Supplier's registered office (*9 Cobden Yard, Ellisford, EL4 2RN*).
+
+
+* **Note:** Sending a notice of non-renewal by email is **invalid**.
+
+======================================================================
+PROMPT 3: Due diligence on 4 documents
+Upload: the 4 contract files (Copilot: the combined file brackenholt-data-room-all-4-documents.txt, because it refused more than 5 files in one upload on the first try)
+
+Prompt:
+Brackenholt Garden Supplies is being bought by another company. Review these documents and make a table with one row per contract: the other party, the date the contract ends, whether anything happens if Brackenholt changes owner (change of control), whether the contract can be transferred to the buyer without consent, and the clause numbers. Then list anything the buyer must deal with before the purchase completes.
+
+Answer:
+Here is the due diligence review of the four contracts regarding the acquisition of Brackenholt Garden Supplies Ltd.
+
+### Contract Analysis
+
+| Other Party | Date Contract Ends | Change of Control Impact | Transferable Without Consent? | Clause Numbers |
+| --- | --- | --- | --- | --- |
+| **Tamblin & Rowe Distribution Ltd** *(Exclusive Distribution Agreement + Amendment No. 1)*
+
+ | 30 June 2029
+
+ | **Yes:** Tamblin & Rowe may terminate the agreement on 30 days' written notice if Brackenholt undergoes a change of control.
+
+ | **No:** Neither party may assign or transfer the agreement without prior written consent.
+
+ | Distribution Agreement: Clauses 2.1, 12.1, 14; Amendment No. 1: Clauses 1, 2
+
+ |
+| **Sallowmere Data Systems Ltd** *(Software Services Agreement)*
+
+ | 31 January 2028 (Initial Term ends 24 months from 1 Feb 2026; auto-renews for 36 months unless notice given)
+
+ | **No express restriction:** The contract does not trigger termination or require consent specifically for a change of control of the Customer (Brackenholt). | **No (for Customer):** The Customer may not assign, transfer, or subcontract without the Supplier's prior written consent (though the Supplier may transfer freely).
+
+ | Clauses 3.1, 13.1, 13.2
+
+ |
+| **Quillstone Estates Ltd** *(Lease Extract)*
+
+ | 24 March 2032
+
+ | **Yes:** Any change of control of the tenant (acquisition of >50% shares or voting rights) is treated as an assignment of the lease.
+
+ | **No:** Requires the Landlord's prior written consent (not to be unreasonably withheld) because a change of control is legally treated as an assignment.
+
+ | Clauses 1.1, 8.1, 8.4
+
+ |
+
+---
+
+### Issues the Buyer Must Deal With Before Completion
+
+1. **Lease Consent (Quillstone Estates Ltd):**
+Because a change of control of Brackenholt is treated as an assignment under the lease, the buyer **must obtain the Landlord's prior written consent** before completing the acquisition to avoid a breach of lease terms.
+
+
+2. **Distribution Agreement Termination Risk (Tamblin & Rowe):**
+A change of control gives Tamblin & Rowe the right to terminate the distribution agreement on 30 days' notice. The buyer should engage with Tamblin & Rowe pre-completion to secure a waiver or comfort regarding continuity.
+
+
+3. **Lease Break Clause / Rent Review Window (Quillstone Estates Ltd):**
+The lease features an upcoming open market rent review and a tenant break clause exercisable on **25 March 2027** (requiring 6 months' written notice, meaning notice must be given by 25 September 2026). The buyer needs to evaluate whether to exercise this break clause or prepare for the rent review.
+
+
+4. **Software Contract Renewal & Minimum User Exposure (Sallowmere Data Systems Ltd):**
+* The initial 24-year/month software term runs until **31 January 2028**, after which it auto-renews for 36 months unless 180 days' written notice of non-renewal is given.
+
+
+* Schedule 2 mandates a minimum purchase of 500 named user licences per Contract Year (costing GBP 54,720 annually based on Schedule 1), with any shortfall invoiced at year-end. The buyer must verify if current usage matches this 500-user commitment.
+
+======================================================================
+PROMPT 4: Legal research (no files)
+No upload. Two questions, one after the other, in the same chat
+
+Prompt:
+1. What did the court decide in Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021), and what does it mean for limitation of liability clauses in software contracts?
+2. Under English law, can a business contract exclude or limit liability for death or personal injury caused by negligence?
+
+Answer:
+legal research
+1. What did the court decide in Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021), and what does it mean for limitation of liability clauses in software contracts?
+Ans: There is no record in UK, Commonwealth, or international law databases of a reported judicial decision titled ***Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021)***.
+
+This scenario appears to be a **hypothetical case study** or a **hallucinated citation** generated in an exam prompt or academic assignment.
+
+However, if you are analyzing this scenario for a legal problem question, mock trial, or law module, it is designed to test established principles of **contractual limitation of liability** in technology and IT procurement contracts.
+
+---
+
+### Key Legal Principles Applicable to Software Limitation Clauses
+
+In standard IT/software disputes involving limitation of liability clauses, courts assess enforceable terms under statutory rules and landmark precedents:
+
+#### 1. The Statutory Framework: Unfair Contract Terms Act 1977 (UCTA)
+
+* **Section 3 (Standard Terms of Business):** If the software supplier contracts on its standard terms, any clause excluding or limiting liability for breach must satisfy the **reasonableness test** (Section 11 and Schedule 2).
+* **Section 2(2):** Exclusions for loss/damage caused by negligence (other than death/personal injury) are subject to reasonableness.
+* **Assessment Factors:** Court scrutiny focuses on:
+* The relative bargaining power of the parties.
+* Whether the customer received an inducement to agree to the limitation or had the opportunity to contract with others without similar limitations.
+* Whether the customer knew or ought to have known of the existence and extent of the term.
+* The availability and cost of insurance coverage to both parties to cover the risk.
+
+
+
+#### 2. Key Case Precedents in Software Disputes
+
+If your context involves specific software contract scenarios (e.g., system failure, loss of data, implementation delay, or defective modules), courts apply the following benchmark decisions:
+
+* ***Draka Loft Products Ltd v Hinckley & Bosworth BC* / *SGS v Holden*** – General principles on allocating risk in IT implementation.
+* ***Fibrewall / Pegler Ltd v Wang (UK) Ltd (2000):***
+* **Holding:** An exclusion clause total cap that limits liability to an unreasonably low sum (e.g., the contract price or a small fraction of potential losses) when the supplier is better placed to insure against implementation risks may fail the UCTA reasonableness test.
+
+
+* ***SGS (NZ) Ltd v Quentinay / BSkyB Ltd v HP Enterprise Services UK Ltd (2010):***
+* Distinguishes between liability for simple breach of contract (which can be limited) versus fraudulent misrepresentation (which cannot be excluded or capped as a matter of public policy).
+
+
+* ***Drax Energy Solutions Ltd v Wärtsilä Water Systems Ltd (2023):***
+* Examined cumulative caps versus per-claim caps in complex commercial contracts, emphasizing that courts uphold clear risk allocations negotiated between commercial parties of equal bargaining strength.
+
+
+
+---
+
+### How to Analyze a Hypothetical *Ferncastle v Dunmarsh* Fact Pattern
+
+If this is a problem question for a law course, structure your analysis around the following core questions:
+
+1. **Incorporation & Construction:** Was the limitation clause properly incorporated into the software agreement, and does its wording clearly cover the specific loss suffered (e.g., indirect loss, loss of profits, system downtime)?
+2. **UCTA Reasonableness (Section 11):**
+* Is the cap aligned with the contract value or custom in the IT industry?
+* Was *Ferncastle* (the customer) able to negotiate terms, or was it a "take-it-or-leave-it" standard form from *Dunmarsh*?
+
+
+3. **Loss Carve-Outs:** Does the clause attempt to exclude fundamental terms, gross negligence, or data corruption that renders the software unfit for purpose?
+
+2. Under Englishlaw, can a business contract exclude or limit liability for death or personal injury caused by negligence?
+Ans: **No.** Under English law, a business contract **cannot** exclude or limit liability for death or personal injury resulting from negligence. Any contract term or notice that attempts to do so is automatically **void and of no effect**.
+
+### Statutory Authority
+
+This absolute prohibition is governed by **Section 2(1)** of the **Unfair Contract Terms Act 1977 (UCTA)** for business-to-business (B2B) contracts, and mirrored in **Section 65(1)** of the **Consumer Rights Act 2015 (CRA 2015)** for business-to-consumer (B2C) contracts.
+
+* **Section 2(1) UCTA 1977:**
+> *"A person cannot by reference to any contract term or to a notice given to persons generally or to particular persons exclude or restrict his liability for death or personal injury resulting from negligence."*
+
+
+
+### Key Legal Characteristics
+
+* **Absolute Bar (No "Reasonableness" Test):** Unlike other types of loss (such as property damage or financial loss), where exclusion clauses are tested against the UCTA "reasonableness test" under Section 2(2), clauses attempting to exclude death or personal injury caused by negligence are **strictly void**. The courts have no discretion to uphold them, regardless of equal bargaining power or mutual agreement.
+* **Scope of "Negligence":** Covers breach of an express or implied contractual obligation to use reasonable care and skill, common law duty of care in tort, and common duty of care under the Occupiers' Liability Act 1957.
+* **Severability:** If a limitation clause attempts to exclude liability for *all* types of loss, including death or personal injury, English courts will strike out the invalid restriction while attempting to sever and preserve the remainder of the clause if properly drafted.
+

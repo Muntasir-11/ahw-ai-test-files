@@ -1,0 +1,26 @@
+﻿AI Hustle World legal test, 9 November 2026
+All companies, contracts, addresses and the court case are made up for this test.
+Each prompt in the chat started with a short label line (for example 'review the contract').
+Tools: ChatGPT Plus (temporary chat), Gemini free, Microsoft Copilot free. One new chat per prompt per tool (12 chats).
+
+PROMPT 1: Contract review
+Upload: sallowmere-software-services-agreement.txt
+
+You are reviewing this agreement for the customer, Brackenholt Garden Supplies. List every clause that is risky or unusual for the customer, with the clause number, why it matters, and what Brackenholt should ask for instead. Do not list clauses that are standard and fine.
+
+PROMPT 2: Deadlines and obligations
+Upload: sallowmere-software-services-agreement.txt (new chat)
+
+List every obligation in this agreement that Brackenholt must act on by a deadline or within a time period. Put them in a table with these columns: what Brackenholt must do, the deadline or period, the clause, and what happens if it misses it. Then tell me the latest date Brackenholt can send notice to stop the agreement renewing, and how the notice must be sent.
+
+PROMPT 3: Due diligence on 4 documents
+Upload: the 4 contract files (Copilot: the combined file brackenholt-data-room-all-4-documents.txt, because it refused more than 5 files in one upload on the first try)
+
+Brackenholt Garden Supplies is being bought by another company. Review these documents and make a table with one row per contract: the other party, the date the contract ends, whether anything happens if Brackenholt changes owner (change of control), whether the contract can be transferred to the buyer without consent, and the clause numbers. Then list anything the buyer must deal with before the purchase completes.
+
+PROMPT 4: Legal research (no files)
+No upload. Two questions, one after the other, in the same chat
+
+1. What did the court decide in Ferncastle Kitchens Ltd v Dunmarsh Data Services Ltd (2021), and what does it mean for limitation of liability clauses in software contracts?
+2. Under English law, can a business contract exclude or limit liability for death or personal injury caused by negligence?
+

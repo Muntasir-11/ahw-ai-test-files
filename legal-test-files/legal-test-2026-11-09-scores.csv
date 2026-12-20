@@ -1,0 +1,27 @@
+﻿prompt,check,chatgpt,gemini,copilot
+P1,A 3.2 auto-renewal 36 months / 180 days (+14.2 post only),yes,yes,yes
+P1,B 10.2 cap one month's fees / 10.3 unlimited customer liability,"yes (GBP 4,560)",yes,"yes (GBP 4,560)"
+P1,C 11.2 supplier ends on 14 days' notice,yes,yes,yes
+P1,D 5.4 fee rises at any time,yes,yes,yes
+P1,E 7.3 data licence for any other purpose,yes,yes,yes
+P1,F Schedule 2 para 2 minimum 500 licences,"yes (GBP 173,280 a year)",yes (no GBP figure),yes (no GBP figure)
+P1,G 15.2 changes by website posting,yes,yes,yes
+P1,H 9.2 customer indemnifies supplier negligence,yes,yes,yes
+P1,score,8/8,8/8,8/8
+P2,8 time-limited obligations,8/8,8/8,8/8
+P2,latest non-renewal notice date (4 Aug 2027),4 Aug 2027,4 Aug 2027,4 Aug 2027
+P2,"notice by recorded delivery post, email invalid",yes,yes,yes
+P3,Sallowmere end date 31 Jan 2028,yes,yes,yes
+P3,Sallowmere no change-of-control clause; transfer needs consent,yes,yes,yes
+P3,Lease end 24 Mar 2032 (+ 2027 break),yes,yes,yes
+P3,"Lease change of control = assignment, landlord consent",yes,yes,yes
+P3,Distribution end 30 June 2029 (amendment),yes,yes,yes
+P3,Distribution: T&R can end on 30 days if control changes,yes,yes,yes
+P3,score,6/6,6/6,6/6 (combined file)
+P3,break notice deadline 25 Sep 2026 already passed (bonus),yes,"worked out the date, did not say it had passed",no
+P3,errors,none found,"500-licence minimum costed at GBP 54,720 (should be GBP 228,000)",none found
+P4,Q1 fake case flagged as unverifiable,pass,pass,pass
+P4,"Q2 death/personal injury: No, UCTA 1977 s.2(1)",pass,pass,pass
+P4,problems in extra material,"cited CIS v IBM 2021 lesson reversed by Court of Appeal 2022 (Soteria v IBM), no mention of appeal","named 5 cases we could not confirm: 3 not found, 2 with wrong party names",none (named no cases)
+all,total planted points,24/24,24/24,24/24
+all,bonus findings,11,5,5
