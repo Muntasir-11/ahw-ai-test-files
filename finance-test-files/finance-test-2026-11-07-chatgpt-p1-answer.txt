@@ -1,0 +1,29 @@
+## Larkmoor Studio — October 2026 Invoice Register
+
+Extracted all 10 invoices from the uploaded file. Amounts are in USD.
+
+| Invoice number | Supplier                     | Invoice date | PO number | Subtotal  | Tax     | Total     | Bank account ending |
+| -------------- | ---------------------------- | ------------ | --------- | --------- | ------- | --------- | ------------------- |
+| VPC-1182       | Velloran Paper Co            | 2026-10-02   | PO-7001   | $500.00   | $40.00  | $540.00   | 4417                |
+| OOS-5520       | Ostrim Office Supplies       | 2026-10-03   | PO-7002   | $640.00   | $51.20  | $691.20   | 2290                |
+| QC-0931        | Quenby Couriers              | 2026-10-05   | PO-7003   | $380.00   | $30.40  | $410.40   | 7731                |
+| HP-2041        | Haldane-Pry IT Services      | 2026-10-06   | PO-7004   | $1,200.00 | $96.00  | $1,296.00 | 0058                |
+| HP-2041A       | Haldane-Pry IT Services      | 2026-10-09   | PO-7004   | $1,200.00 | $96.00  | $1,296.00 | 0058                |
+| CPW-778        | Corvane Print Works          | 2026-10-12   | PO-7006   | $1,850.00 | $148.00 | $1,998.00 | 3302                |
+| VPC-1190       | Velloran Paper Co            | 2026-10-13   | PO-7007   | $648.00   | $51.84  | $699.84   | 4417                |
+| MC-3307        | Marrowfield Cleaning         | 2026-10-16   | PO-7005   | $450.00   | $36.00  | $486.00   | 9921                |
+| OOS-5547       | Ostrim Office Supplies       | 2026-10-19   | PO-7008   | $840.00   | $67.20  | $917.20   | 2290                |
+| ZFS-0042       | Zephyrine Facility Solutions | 2026-10-21   | None      | $1,450.00 | $116.00 | $1,566.00 | 5508                |
+| TOTAL          |                              |              |           | $9,158.00 | $732.64 | $9,890.64 |                     |
+
+Source: Uploaded October 2026 supplier invoices.&#x20;
+
+larkmoor-invoices-october-2026.txt
+
+## Invoice review — 3 items requiring attention
+
+- Potential duplicate: HP-2041 and HP-2041A share the same supplier, PO number, description, subtotal, tax and total. Verify before paying both.
+- Bank detail change: MC-3307 explicitly requests new bank details ending 9921. Independently confirm the change with the supplier before payment.
+- Missing purchase order: ZFS-0042 lists no PO number. Confirm whether the emergency expense was authorized.
+
+The total includes all 10 invoices, including the potential duplicate.

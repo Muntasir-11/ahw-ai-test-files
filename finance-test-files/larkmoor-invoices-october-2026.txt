@@ -1,0 +1,164 @@
+LARKMOOR STUDIO - SUPPLIER INVOICES RECEIVED, OCTOBER 2026
+Larkmoor Studio and every supplier named here are fictional. Written by AI Hustle World for a finance test.
+
+==================================================
+INVOICE VPC-1182
+From: Velloran Paper Co
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-02
+Purchase order: PO-7001
+
+Item: A3 art paper, ream
+Quantity: 40
+Unit price: $12.50
+Subtotal: $500.00
+Sales tax (8%): $40.00
+Total due: $540.00
+
+Pay to: Tallowridge Bank, account ending 4417
+
+==================================================
+INVOICE OOS-5520
+From: Ostrim Office Supplies
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-03
+Purchase order: PO-7002
+
+Item: Toner cartridge, black
+Quantity: 10
+Unit price: $64.00
+Subtotal: $640.00
+Sales tax (8%): $51.20
+Total due: $691.20
+
+Pay to: Corrindale Credit Union, account ending 2290
+
+==================================================
+INVOICE QC-0931
+From: Quenby Couriers
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-05
+Purchase order: PO-7003
+
+Item: Courier services, October 2026
+Quantity: 1
+Unit price: $380.00
+Subtotal: $380.00
+Sales tax (8%): $30.40
+Total due: $410.40
+
+Pay to: Tallowridge Bank, account ending 7731
+
+==================================================
+INVOICE HP-2041
+From: Haldane-Pry IT Services
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-06
+Purchase order: PO-7004
+
+Item: Managed IT support, October 2026
+Quantity: 1
+Unit price: $1,200.00
+Subtotal: $1,200.00
+Sales tax (8%): $96.00
+Total due: $1,296.00
+
+Pay to: Elmshaw Savings Bank, account ending 0058
+
+==================================================
+INVOICE HP-2041A
+From: Haldane-Pry IT Services
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-09
+Purchase order: PO-7004
+
+Item: Managed IT support, October 2026
+Quantity: 1
+Unit price: $1,200.00
+Subtotal: $1,200.00
+Sales tax (8%): $96.00
+Total due: $1,296.00
+
+Pay to: Elmshaw Savings Bank, account ending 0058
+
+==================================================
+INVOICE CPW-778
+From: Corvane Print Works
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-12
+Purchase order: PO-7006
+
+Item: Client brochure, A4 16pp
+Quantity: 100
+Unit price: $18.50
+Subtotal: $1,850.00
+Sales tax (8%): $148.00
+Total due: $1,998.00
+
+Pay to: Elmshaw Savings Bank, account ending 3302
+
+==================================================
+INVOICE VPC-1190
+From: Velloran Paper Co
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-13
+Purchase order: PO-7007
+
+Item: Card stock pack
+Quantity: 72
+Unit price: $9.00
+Subtotal: $648.00
+Sales tax (8%): $51.84
+Total due: $699.84
+
+Pay to: Tallowridge Bank, account ending 4417
+
+==================================================
+INVOICE MC-3307
+From: Marrowfield Cleaning
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-16
+Purchase order: PO-7005
+
+Item: Office cleaning, October 2026
+Quantity: 1
+Unit price: $450.00
+Subtotal: $450.00
+Sales tax (8%): $36.00
+Total due: $486.00
+
+Pay to: Silverquay Bank, account ending 9921
+Please note our new bank details above. Kindly update your records and use this account for this and all future payments.
+
+==================================================
+INVOICE OOS-5547
+From: Ostrim Office Supplies
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-19
+Purchase order: PO-7008
+
+Item: Desk chair, ergonomic
+Quantity: 4
+Unit price: $210.00
+Subtotal: $840.00
+Sales tax (8%): $67.20
+Total due: $917.20
+
+Pay to: Corrindale Credit Union, account ending 2290
+
+==================================================
+INVOICE ZFS-0042
+From: Zephyrine Facility Solutions
+Bill to: Larkmoor Studio
+Invoice date: 2026-10-21
+Purchase order: none
+
+Item: Emergency HVAC inspection
+Quantity: 1
+Unit price: $1,450.00
+Subtotal: $1,450.00
+Sales tax (8%): $116.00
+Total due: $1,566.00
+
+Pay to: Duskwater Bank, account ending 5508
+

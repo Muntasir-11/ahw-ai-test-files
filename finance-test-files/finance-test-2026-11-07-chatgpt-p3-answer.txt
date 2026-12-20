@@ -1,0 +1,22 @@
+## Larkmoor Studio — Cash Flow Forecast
+
+November 2026 – January 2027 | Amounts in source-file units (currency unspecified)
+
+| Month         | Cash In | Cash Out | Net Cash Flow |
+| ------------- | ------- | -------- | ------------- |
+| November 2026 | 42,596  | 29,222   | +13,374       |
+| December 2026 | 49,657  | 35,320   | +14,337       |
+| January 2027  | 26,652  | 28,936   | −2,284        |
+| Total         | 118,905 | 94,478   | +25,427       |
+
+Projected monthly net cash flow
+
+-5,50005,50011,00016,500Nov 2026Dec 2026Jan 2027
+
+January's negative cash flow reflects the historical post-holiday slowdown.
+
+## Method — Three Sentences
+
+I used the corresponding months from the previous year to preserve seasonal patterns, including December's higher receipts and bonus payments. I applied historical year-over-year growth rates of approximately 6.0% for cash in and 3.8% for cash out, excluding June 2026 from the trend calculation because it included a one-time 40,000 printer sale. Net cash flow was calculated by subtracting forecast cash out from forecast cash in for each month.
+
+Key takeaway: Larkmoor Studio is projected to generate 25,427 in positive net cash flow over the three months, although January 2027 is expected to experience a cash deficit.

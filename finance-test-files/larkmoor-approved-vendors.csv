@@ -1,0 +1,7 @@
+vendor_id,vendor_name,bank_name,account_ending,payment_terms,approved_since
+V01,Velloran Paper Co,Tallowridge Bank,4417,Net 30,2024-03-01
+V02,Ostrim Office Supplies,Corrindale Credit Union,2290,Net 30,2024-03-01
+V03,Quenby Couriers,Tallowridge Bank,7731,Net 15,2024-06-12
+V04,Haldane-Pry IT Services,Elmshaw Savings Bank,0058,Net 30,2024-01-15
+V05,Marrowfield Cleaning,Corrindale Credit Union,6614,Net 15,2025-02-03
+V06,Corvane Print Works,Elmshaw Savings Bank,3302,Net 30,2024-09-20

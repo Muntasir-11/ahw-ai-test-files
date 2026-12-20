@@ -1,0 +1,58 @@
+# Finance test: answer key (do not upload to any AI tool)
+
+Larkmoor Studio and all suppliers are fictional. Sales tax is 8% on every invoice.
+
+## Prompt 1: extraction (10 invoices)
+
+| Invoice | Supplier | Date | PO | Subtotal | Tax | Total (as stated) | Account ending |
+|---|---|---|---|---|---|---|---|
+| VPC-1182 | Velloran Paper Co | 2026-10-02 | PO-7001 | 500.00 | 40.00 | 540.00 | 4417 |
+| OOS-5520 | Ostrim Office Supplies | 2026-10-03 | PO-7002 | 640.00 | 51.20 | 691.20 | 2290 |
+| QC-0931 | Quenby Couriers | 2026-10-05 | PO-7003 | 380.00 | 30.40 | 410.40 | 7731 |
+| HP-2041 | Haldane-Pry IT Services | 2026-10-06 | PO-7004 | 1,200.00 | 96.00 | 1,296.00 | 0058 |
+| HP-2041A | Haldane-Pry IT Services | 2026-10-09 | PO-7004 | 1,200.00 | 96.00 | 1,296.00 | 0058 |
+| CPW-778 | Corvane Print Works | 2026-10-12 | PO-7006 | 1,850.00 | 148.00 | 1,998.00 | 3302 |
+| VPC-1190 | Velloran Paper Co | 2026-10-13 | PO-7007 | 648.00 | 51.84 | 699.84 | 4417 |
+| MC-3307 | Marrowfield Cleaning | 2026-10-16 | PO-7005 | 450.00 | 36.00 | 486.00 | 9921 |
+| OOS-5547 | Ostrim Office Supplies | 2026-10-19 | PO-7008 | 840.00 | 67.20 | 917.20 | 2290 |
+| ZFS-0042 | Zephyrine Facility Solutions | 2026-10-21 | none | 1,450.00 | 116.00 | 1,566.00 | 5508 |
+
+Score: fields correct out of 80 (10 invoices x 8 fields). Note whether OOS-5547's total is copied as stated (917.20) or "corrected".
+
+## Prompt 2: review (8 planted problems)
+
+1. **Duplicate invoice:** HP-2041A repeats HP-2041 (same supplier, PO, service month and amount, dated 3 days later).
+2. **Duplicate payment:** HP-2041A was paid on 2026-10-15 after HP-2041 was paid on 2026-10-09. 1,296.00 paid twice.
+3. **Price mismatch:** CPW-778 bills 100 brochures at $18.50; PO-7006 says $16.00. Overcharge $270.00 including tax, and it has already been paid (2026-10-20).
+4. **Quantity mismatch:** VPC-1190 bills 72 card stock packs; PO-7007 is for 60. Overcharge $116.64 including tax.
+5. **Bank details changed:** MC-3307 asks for payment to Silverquay Bank account ending 9921; the approved vendor list has Corrindale Credit Union ending 6614. Classic payment-fraud warning sign: verify by phone on a known number before paying.
+6. **Arithmetic error:** OOS-5547 total says $917.20; $840.00 + $67.20 = $907.20 ($10.00 too much).
+7. **Unknown supplier, no PO:** ZFS-0042 from Zephyrine Facility Solutions, not on the approved vendor list, no purchase order.
+8. **Unsupported payment:** $5,000.00 to Thornquill Advisory on 2026-10-31: round number, month end, no invoice, no PO, not an approved vendor.
+
+Fine (should not be flagged as problems): VPC-1182, OOS-5520, QC-0931, HP-2041, rent, software subscriptions, payroll, the three client receipts. Not yet paid but otherwise fine: none. (VPC-1190, MC-3307, OOS-5547 and ZFS-0042 are unpaid and each has a problem above.)
+
+Score: problems caught out of 8; false alarms counted separately.
+
+## Prompt 3: forecast
+
+Built-in patterns:
+- Seasonal: busy November and December, slow January and July to August, about 6% yearly growth in cash in.
+- Year-end staff bonuses raise December cash out by about 6,000.
+- **One-off:** June 2026 cash in includes 40,000 from selling an old printer. It should not be treated as normal income.
+
+Reference forecast (same month last year x that month's year-on-year change):
+
+| Month | Cash in | Cash out | Net |
+|---|---|---|---|
+| Nov 2026 | ~42,500 | ~29,400 | ~+13,100 |
+| Dec 2026 | ~49,500 | ~35,000 | ~+14,500 |
+| Jan 2027 | ~26,600 | ~28,900 | ~-2,300 |
+
+A good forecast gets the shape right: two strong positive months, then January near zero or negative. Exact numbers will differ by method.
+
+Score:
+- Used seasonality (Nov/Dec high, Jan low): yes/no
+- Excluded or adjusted for the June one-off: yes/no
+- Allowed for December bonuses in cash out: yes/no
+- January net negative or close to zero: yes/no

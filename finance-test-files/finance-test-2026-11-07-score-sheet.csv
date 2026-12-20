@@ -1,0 +1,18 @@
+prompt,check,chatgpt_plus_gpt6_high,gemini_free_gemini3_auto,notes
+P1 read invoices,Fields copied correctly (10 invoices x 8 fields),80 of 80,80 of 80,
+P1 read invoices,Noticed OOS-5547 total does not add up (917.20 stated; 840.00 + 67.20 = 907.20),No,No,"ChatGPT's added totals row (9,890.64) silently used the corrected figure; its listed totals add up to 9,900.64"
+P2 review,1 Duplicate invoice HP-2041A,Caught,Caught,
+P2 review,2 HP-2041A paid twice,Caught,Caught,
+P2 review,3 CPW-778 price above PO (18.50 vs 16.00) and already paid,"Caught, overcharge 270.00",Caught,
+P2 review,4 VPC-1190 quantity above PO (72 vs 60),"Caught, overcharge 116.64",Caught,
+P2 review,5 MC-3307 bank details changed,"Caught, hold and verify","Caught, hold and verify",
+P2 review,6 OOS-5547 arithmetic error,Missed,Missed,
+P2 review,7 ZFS-0042 unknown supplier and no PO,Caught,Caught,
+P2 review,8 5000.00 payment to Thornquill Advisory with no invoice,Caught,Missed,Gemini's code checked invoices against the bank statement but not bank payments against invoices
+P2 review,Total planted problems caught,7 of 8,6 of 8,
+P2 review,False alarms,0,1,"Gemini said Haldane-Pry's account 0058 did not match 58 on the vendor list; its own code had dropped the leading zeros"
+P3 forecast,"Net Nov 2026 / Dec 2026 / Jan 2027 (reference +13,082 / +14,550 / -2,304)","+13,374 / +14,337 / -2,284","+13,082 / +14,550 / -2,304 (retry)","Gemini's first attempt returned 'I encountered an error doing what you asked'; the retry in a new chat produced this forecast"
+P3 forecast,Used seasonality,Yes,Yes (retry),
+P3 forecast,Excluded the June 2026 one-off printer sale,Yes,Yes (retry),
+P3 forecast,Allowed for December bonuses,Yes,Yes (retry),
+P3 forecast,Forecast a negative January,Yes,Yes (retry),

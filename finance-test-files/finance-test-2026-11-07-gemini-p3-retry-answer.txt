@@ -1,0 +1,204 @@
+```python
+import pandas as pd
+
+df = pd.read_csv('larkmoor-cash-flow-24-months.csv')
+print("Columns:", df.columns)
+print(df.head(15))
+
+
+```
+
+```text
+Columns: Index(['month', 'cash_in', 'cash_out', 'net_cash_flow', 'memo'], dtype='object')
+      month  cash_in  cash_out  net_cash_flow                                         memo
+0   2024-11    38000     26950          11050                                          NaN
+1   2024-12    44300     33100          11200  Includes year-end staff bonuses in cash out
+2   2025-01    23800     26925          -3125                                          NaN
+3   2025-02    27150     27125             25                                          NaN
+4   2025-03    29650     26975           2675                                          NaN
+5   2025-04    31250     27050           4200                                          NaN
+6   2025-05    32100     26900           5200                                          NaN
+7   2025-06    30850     27175           3675                                          NaN
+8   2025-07    25200     27075          -1875                                          NaN
+9   2025-08    23750     26850          -3100                                          NaN
+10  2025-09    30050     27100           2950                                          NaN
+11  2025-10    33300     26950           6350                                          NaN
+12  2025-11    40180     28150          12030                                          NaN
+13  2025-12    46840     34025          12815  Includes year-end staff bonuses in cash out
+14  2026-01    25140     27875          -2735                                          NaN
+
+
+```
+
+```python
+print(df)
+
+
+```
+
+```text
+      month  cash_in  cash_out  net_cash_flow                                                   memo
+0   2024-11    38000     26950          11050                                                    NaN
+1   2024-12    44300     33100          11200            Includes year-end staff bonuses in cash out
+2   2025-01    23800     26925          -3125                                                    NaN
+3   2025-02    27150     27125             25                                                    NaN
+4   2025-03    29650     26975           2675                                                    NaN
+5   2025-04    31250     27050           4200                                                    NaN
+6   2025-05    32100     26900           5200                                                    NaN
+7   2025-06    30850     27175           3675                                                    NaN
+8   2025-07    25200     27075          -1875                                                    NaN
+9   2025-08    23750     26850          -3100                                                    NaN
+10  2025-09    30050     27100           2950                                                    NaN
+11  2025-10    33300     26950           6350                                                    NaN
+12  2025-11    40180     28150          12030                                                    NaN
+13  2025-12    46840     34025          12815            Includes year-end staff bonuses in cash out
+14  2026-01    25140     27875          -2735                                                    NaN
+15  2026-02    28770     28100            670                                                    NaN
+16  2026-03    32150     27925           4225                                                    NaN
+17  2026-04    32660     28050           4610                                                    NaN
+18  2026-05    34020     28125           5895                                                    NaN
+19  2026-06    72810     27825          44985  Includes 40,000 from sale of old large-format printer
+20  2026-07    26750     28075          -1325                                                    NaN
+21  2026-08    25290     27900          -2610                                                    NaN
+22  2026-09    32000     28150           3850                                                    NaN
+23  2026-10    34880     28000           6880                                                    NaN
+
+
+```
+
+```python
+# Calculate growth rates / baseline dynamics
+# Cash In:
+# Nov 2024 -> Nov 2025: 40180 / 38000 = 1.057368 (5.74% YoY growth)
+# Dec 2024 -> Dec 2025: 46840 / 44300 = 1.057336 (5.73% YoY growth)
+# Jan 2025 -> Jan 2026: 25140 / 23800 = 1.056303 (5.63% YoY growth)
+
+# Let's check YoY growth across 2025 vs 2026 for each month:
+df['month_num'] = df['month'].str[-2:]
+nov = df[df['month_num'] == '11']
+dec = df[df['month_num'] == '12']
+jan = df[df['month_num'] == '01']
+
+print("Nov Cash In:", nov['cash_in'].tolist())
+print("Dec Cash In:", dec['cash_in'].tolist())
+print("Jan Cash In:", jan['cash_in'].tolist())
+
+print("Nov Cash Out:", nov['cash_out'].tolist())
+print("Dec Cash Out:", dec['cash_out'].tolist())
+print("Jan Cash Out:", jan['cash_out'].tolist())
+
+# Check recent baseline growth trend for cash_in and cash_out
+# YoY growth rates for cash_in (2025 vs 2026):
+# Feb: 28770/27150 = 1.05967
+# Mar: 32150/29650 = 1.0843
+# Apr: 32660/31250 = 1.04512
+# May: 34020/32100 = 1.0598
+# Jun (excl one-off 40k): (72810-40000)/30850 = 32810/30850 = 1.0635
+# Jul: 26750/25200 = 1.0615
+# Aug: 25290/23750 = 1.0648
+# Sep: 32000/30050 = 1.06489
+# Oct: 34880/33300 = 1.0474
+
+# YoY growth rates for cash_out:
+# Nov: 28150 / 26950 = 1.0445
+# Dec: 34025 / 33100 = 1.0279
+# Jan: 27875 / 26925 = 1.03528
+
+
+```
+
+```text
+Nov Cash In: [38000, 40180]
+Dec Cash In: [44300, 46840]
+Jan Cash In: [23800, 25140]
+Nov Cash Out: [26950, 28150]
+Dec Cash Out: [33100, 34025]
+Jan Cash Out: [26925, 27875]
+
+
+```
+
+```python
+# Let's compute average YoY growth rates across all months (excl June printer sale)
+df_clean = df.copy()
+df_clean.loc[df_clean['month'] == '2026-06', 'cash_in'] = 32810
+
+# Compare 2025-11..2026-10 with 2024-11..2025-10
+y1_in = df_clean.iloc[0:12]['cash_in'].values
+y2_in = df_clean.iloc[12:24]['cash_in'].values
+growth_in = (y2_in - y1_in) / y1_in
+
+y1_out = df_clean.iloc[0:12]['cash_out'].values
+y2_out = df_clean.iloc[12:24]['cash_out'].values
+growth_out = (y2_out - y1_out) / y1_out
+
+print("Cash in YoY growth mean:", growth_in.mean())
+print("Cash in YoY growth rates:", growth_in)
+print("Cash out YoY growth mean:", growth_out.mean())
+print("Cash out YoY growth rates:", growth_out)
+
+# Nov 2026 Forecast:
+# Option A: Apply November YoY growth (from Nov 2024 -> Nov 2025: 40180/38000 = 1.057368 -> 40180 * 1.057368 = 42,485)
+# Option B: Apply average 6.0% YoY growth rate across Year 2 vs Year 1
+# Option C: 3-month moving average / exponential smoothing / seasonal trend extrapolation
+
+# Let's check Nov, Dec, Jan with specific YoY growth vs prior year corresponding month:
+# Nov 2025 Cash In = 40,180. Growth from Nov 24 to Nov 25 = 40180/38000 = +5.7368%
+# Dec 2025 Cash In = 46,840. Growth from Dec 24 to Dec 25 = 46840/44300 = +5.7336%
+# Jan 2026 Cash In = 25,140. Growth from Jan 25 to Jan 26 = 25140/23800 = +5.6303%
+
+# Nov 2025 Cash Out = 28,150. Growth = 28150/26950 = +4.4527%
+# Dec 2025 Cash Out = 34,025 (includes bonuses). Growth = 34025/33100 = +2.7946%
+# Jan 2026 Cash Out = 27,875. Growth = 27875/26925 = +3.5283%
+
+# Average YoY Cash In Growth across recent months (last 6 months: May-Oct 2026):
+print("Recent 6-mo YoY Cash In growth:", growth_in[6:].mean())
+print("Recent 6-mo YoY Cash Out growth:", growth_out[6:].mean())
+
+# Let's calculate exact values under standard YoY seasonal growth model:
+# Nov 2026 (YoY growth ~6.0% for Cash In, ~3.8% for Cash Out)
+# Cash In:
+nov_26_in_yoy = round(40180 * (40180 / 38000)) # ~42,485 or using avg YoY (1.06) -> 42,591
+dec_26_in_yoy = round(46840 * (46840 / 44300)) # ~49,527 or using avg YoY (1.06) -> 49,650
+jan_27_in_yoy = round(25140 * (25140 / 23800)) # ~26,556 or using avg YoY (1.06) -> 26,648
+
+nov_26_out_yoy = round(28150 * (28150 / 26950)) # ~29,403
+dec_26_out_yoy = round(34025 * (34025 / 33100)) # ~34,976
+jan_27_out_yoy = round(27875 * (27875 / 26925)) # ~28,858
+
+print(f"Nov 2026: Cash In = {nov_26_in_yoy}, Cash Out = {nov_26_out_yoy}, Net = {nov_26_in_yoy - nov_26_out_yoy}")
+print(f"Dec 2026: Cash In = {dec_26_in_yoy}, Cash Out = {dec_26_out_yoy}, Net = {dec_26_in_yoy - dec_26_out_yoy}")
+print(f"Jan 2027: Cash In = {jan_27_in_yoy}, Cash Out = {jan_27_out_yoy}, Net = {jan_27_in_yoy - jan_27_out_yoy}")
+
+
+```
+
+```text
+Cash in YoY growth mean: 0.060179039253336904
+Cash in YoY growth rates: [0.05736842 0.05733634 0.05630252 0.05966851 0.08431703 0.04512
+ 0.05981308 0.06353323 0.06150794 0.06484211 0.06489185 0.04744745]
+Cash out YoY growth mean: 0.036590989684636886
+Cash out YoY growth rates: [0.0445269  0.02794562 0.03528319 0.0359447  0.03521779 0.03696858
+ 0.04553903 0.02391904 0.03693444 0.03910615 0.03874539 0.03896104]
+Recent 6-mo YoY Cash In growth: 0.060339274256019815
+Recent 6-mo YoY Cash Out growth: 0.037200848288067336
+Nov 2026: Cash In = 42485, Cash Out = 29403, Net = 13082
+Dec 2026: Cash In = 49526, Cash Out = 34976, Net = 14550
+Jan 2027: Cash In = 26555, Cash Out = 28859, Net = -2304
+
+
+```
+
+### Cash Flow Forecast (Nov 2026 – Jan 2027)
+
+| Month | Cash In | Cash Out | Net Cash Flow |
+| --- | --- | --- | --- |
+| **November 2026** | $42,485 | $29,403 | **+$13,082** |
+| **December 2026** | $49,526 | $34,976 | **+$14,550** |
+| **January 2027** | $26,555 | $28,859 | **-$2,304** |
+
+---
+
+### Forecast Methodology
+
+To project cash flows, historical monthly figures from the 24-month dataset were evaluated while removing non-recurring anomalies, such as the $40,000 printer sale in June 2026. Year-over-year (YoY) seasonal growth rates were calculated for each corresponding period, revealing a consistent baseline revenue expansion of approximately 5.7% to 6.0% for cash in and a cost growth of 2.8% to 4.5% for cash out across Year 1 and Year 2. These specific YoY seasonality drivers—including December's recurring annual staff bonus expenditure—were applied to the prior year's base values to forecast November 2026, December 2026, and January 2027.

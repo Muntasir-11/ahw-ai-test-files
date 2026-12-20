@@ -1,0 +1,41 @@
+## Larkmoor Studio — Pre-Payment Exception Report
+
+October 2026 | Cross-checked against 10 invoices, 8 purchase orders, 6 approved vendors, and 13 bank transactions
+
+## 6 issues require attention
+
+Review required
+
+Paid exceptions
+
+# 3
+
+Invoices to hold
+
+# 3
+
+Confirmed excess paid
+
+# $1,566
+
+### Payments already made — investigate
+
+| Invoice / payment                          | Amount              | Exception and required action                                                                                                                                                                                                  |
+| ------------------------------------------ | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| HP-2041 / HP-2041A Haldane-Pry IT Services | $1,296.00 duplicate | Both invoices bill the identical October IT service against PO-7004. Both were paid, on October 9 and 15. Recover or credit the duplicate $1,296.                                                                              |
+| CPW-778 Corvane Print Works                | $270.00 excess      | PO-7006 authorizes 100 brochures at $16 each, but the invoice charges $18.50 each. The full $1,998 was paid October 20, versus $1,728 authorized including tax. Investigate and recover $270 unless the increase was approved. |
+| Thornquill Advisory October 31 payment     | $5,000.00           | Bank statement shows a $5,000 payment with no corresponding invoice, purchase order, or approved vendor record. Investigate the beneficiary, authorization and supporting documentation immediately.                           |
+
+### Invoices awaiting payment — hold
+
+| Invoice                               | Amount    | Exception and required action                                                                                                                                                                                                        |
+| ------------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| VPC-1190 Velloran Paper Co            | $699.84   | PO-7007 authorizes 60 card stock packs, but invoice bills 72. Excess is $116.64 including tax. Confirm receipt and approved quantity; correct invoice before paying.                                                                 |
+| MC-3307 Marrowfield Cleaning          | $486.00   | Invoice requests payment to Silverquay Bank ending 9921, but approved vendor master specifies Corrindale Credit Union ending 6614. Hold payment and independently verify the bank change using established supplier contact details. |
+| ZFS-0042 Zephyrine Facility Solutions | $1,566.00 | Supplier is absent from the approved vendor list, and the invoice has no purchase order. Hold payment pending vendor onboarding, evidence of emergency-work authorization, and approval of the charge.                               |
+
+### Payment-run decision
+
+Do not release the three flagged unpaid invoices until their exceptions are resolved. Separately, initiate recovery or credit requests for the confirmed $1,566 in duplicate and excess payments already made, and urgently investigate the unsupported $5,000 Thornquill transaction.
+
+The Thornquill payment is not automatically fraudulent, and the bank account change is not automatically unauthorized. Both require independent verification before they can be cleared.
