@@ -1,0 +1,369 @@
+AI Hustle World local AI test, 19 December 2026: fine-tuning dataset
+Marrowfield Kayak Hire, its policy, its prices and its email address are made up for this test. The email address uses the reserved .test domain.
+
+Every example uses the same system message: "You are the customer assistant for Marrowfield Kayak Hire. Answer in one short sentence." The dataset covers 15 facts. For each fact there are 4 training questions, 1 validation question and 1 test question, each worded differently. No test question is in the cleaned training file; the raw file has 3 of them planted as leaks.
+The raw file is the 60 good training rows plus 18 rows with problems planted on purpose (labelled below; the cleaning script did not see the labels). Format of the files used for training: JSON Lines, one example per line.
+
+======================================================================
+RAW TRAINING FILE (78 rows, problems planted)
+======================================================================
+ 1. Q: 'Is there a discount for groups?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+ 2. Q: 'What is the minimum age?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+ 3. Q: 'Are life jackets included?'
+    A: 'Life jackets are compulsory and included free.'
+ 4. Q: 'Do you provide buoyancy aids?'
+    A: 'Life jackets are compulsory and included free.'
+ 5. Q: 'Is there a late fee?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'  [planted: exact duplicate]
+ 6. Q: 'What are your opening hours?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+ 7. Q: 'Where can I leave my valuables?'
+    A: 'Coin lockers by the boathouse cost £2.'  [planted: exact duplicate]
+ 8. Q: 'Which slipway do you use?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+ 9. Q: 'Do you have a car park?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+10. Q: 'Is there a deposit?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+11. Q: 'Do I need to bring a life jacket?'
+    A: 'Life jackets are compulsory and included free.'
+12. Q: 'Do you allow pets on the water?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+13. Q: 'How do I contact you?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+14. Q: 'From what time until what time can I hire a kayak?'
+    A: 'We are open from 09:00 to 18:00, April to October.'  [planted: test question leaked into training]
+15. Q: 'When are you open?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+16. Q: 'Are dogs allowed?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+17. Q: "Is there a day you don't open?"
+    A: 'We are closed every Tuesday.'
+18. Q: 'How much is parking?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+19. Q: 'Can I bring my dog?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+20. Q: 'Where do we get on the water?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+21. Q: 'Can children hire a single kayak?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+22. Q: 'Where can I park?'
+    A: ''  [planted: empty answer]
+23. Q: 'Do big groups get money off?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+24. Q: 'How much does it cost to hire a one-person kayak?'
+    A: 'A single kayak costs £18 per hour.'
+25. Q: 'What happens if I return the kayak late?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+26. Q: 'What is the price of a double kayak?'
+    A: 'A double kayak costs £27 per hour.'
+27. Q: 'How much is the deposit?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+28. Q: 'How old do I need to be to hire a kayak alone?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+29. Q: "What's the hourly rate for a double kayak?"
+    A: 'A double kayak costs £27 per hour.'
+30. Q: 'What is your email address?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+31. Q: 'Do you cancel for wind?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+32. Q: 'What discount do you give for group bookings?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+33. Q: 'What is the minimum age?'
+    A: 'Anyone over 12 can hire a single kayak.'  [planted: contradicts policy (16)]
+34. Q: 'How much is the deposit?'
+    A: 'The deposit is £40 per boat.'  [planted: contradicts policy (deposit is £50)]
+35. Q: "What's the age limit for paddling solo?"
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+36. Q: '<p>Are dogs allowed?</p>'
+    A: '<div>Dogs are allowed in double kayaks only.&nbsp;</div>'  [planted: HTML left in text]
+37. Q: 'Is there parking?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+38. Q: 'What day of the week are you shut?'
+    A: 'We are closed every Tuesday.'
+39. Q: 'Which day are you closed?'
+    A: 'We are closed every Tuesday.'  [planted: exact duplicate]
+40. Q: 'Do you offer group discounts?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+41. Q: 'What deposit do you take per boat?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+42. Q: 'On which day of the week is the centre closed?'
+    A: 'We are closed every Tuesday.'  [planted: test question leaked into training]
+43. Q: 'What is the minimum age?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'  [planted: exact duplicate]
+44. Q: 'How can I make a booking?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+45. Q: 'What is the price of a single kayak?'
+    A: 'A single kayak costs £18 per hour.'
+46. Q: 'How much do you charge for late returns?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+47. Q: 'Do I need to pay a deposit?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+48. Q: 'How can I make a booking?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'  [planted: exact duplicate]
+49. Q: 'Where do I send questions?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+50. Q: 'What time do you open and close?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+51. Q: 'What is your bad weather policy?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+52. Q: 'Which day are you closed?'
+    A: 'We are closed on Mondays.'  [planted: contradicts policy (closed Tuesday)]
+53. Q: 'Is there a late fee?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+54. Q: 'What happens if the weather is bad?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+55. Q: 'What is the price of a single kayak?'
+    A: 'A single kayak costs £18 per hour.'  [planted: exact duplicate]
+56. Q: 'What hours does Marrowfield Kayak Hire keep?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+57. Q: 'Where do I launch from?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+58. Q: "Will I get a refund if it's too windy?"
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+59. Q: 'Where can I park?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+60. Q: 'How much does a two-person kayak cost?'
+    A: 'A double kayak costs £27 per hour.'
+61. Q: 'Is there parking?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'  [planted: exact duplicate]
+62. Q: 'Where do trips start?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+63. Q: 'Where can I leave my valuables?'
+    A: 'Coin lockers by the boathouse cost £2.'
+64. Q: ''
+    A: 'We are open from 09:00 to 18:00.'  [planted: empty question]
+65. Q: 'How much are the lockers?'
+    A: 'Coin lockers by the boathouse cost £2.'
+66. Q: 'Is there a late fee?'
+    A: 'No, there is no charge for late returns.'  [planted: contradicts policy (£10 per started 30 min)]
+67. Q: 'Do life jackets cost extra?'
+    A: 'Life jackets are compulsory and included free.'
+68. Q: 'How much is a single kayak?'
+    A: 'A single kayak costs £18 per hour.'
+69. Q: 'Do you have lockers?'
+    A: 'Coin lockers by the boathouse cost £2.'
+70. Q: 'Is there somewhere to store my bag?'
+    A: 'Coin lockers by the boathouse cost £2.'
+71. Q: "What's the hourly rate for a single kayak?"
+    A: 'A single kayak costs £18 per hour.'
+72. Q: 'Which day are you closed?'
+    A: 'We are closed every Tuesday.'
+73. Q: 'What if I bring the boat back after my slot ends?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+74. Q: 'What hours does Marrowfield Kayak Hire keep?'
+    A: 'We are open from 09:00 to 18:00, April to October.'  [planted: exact duplicate]
+75. Q: 'Do you close on any weekday?'
+    A: 'We are closed every Tuesday.'
+76. Q: 'If I want a kayak just for myself, how much per hour?'
+    A: 'A single kayak costs £18 per hour.'  [planted: test question leaked into training]
+77. Q: 'Can my dog come in the kayak?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+78. Q: 'How much is a double kayak?'
+    A: 'A double kayak costs £27 per hour.'
+
+======================================================================
+CLEANED TRAINING FILE (56 rows, output of the cleaning script)
+======================================================================
+ 1. Q: 'Is there a discount for groups?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+ 2. Q: 'Are life jackets included?'
+    A: 'Life jackets are compulsory and included free.'
+ 3. Q: 'Do you provide buoyancy aids?'
+    A: 'Life jackets are compulsory and included free.'
+ 4. Q: 'What are your opening hours?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+ 5. Q: 'Where can I leave my valuables?'
+    A: 'Coin lockers by the boathouse cost £2.'
+ 6. Q: 'Which slipway do you use?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+ 7. Q: 'Do you have a car park?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+ 8. Q: 'Is there a deposit?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+ 9. Q: 'Do I need to bring a life jacket?'
+    A: 'Life jackets are compulsory and included free.'
+10. Q: 'Do you allow pets on the water?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+11. Q: 'How do I contact you?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+12. Q: 'When are you open?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+13. Q: 'Are dogs allowed?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+14. Q: "Is there a day you don't open?"
+    A: 'We are closed every Tuesday.'
+15. Q: 'How much is parking?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+16. Q: 'Can I bring my dog?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+17. Q: 'Where do we get on the water?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+18. Q: 'Can children hire a single kayak?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+19. Q: 'Do big groups get money off?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+20. Q: 'How much does it cost to hire a one-person kayak?'
+    A: 'A single kayak costs £18 per hour.'
+21. Q: 'What happens if I return the kayak late?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+22. Q: 'What is the price of a double kayak?'
+    A: 'A double kayak costs £27 per hour.'
+23. Q: 'How old do I need to be to hire a kayak alone?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+24. Q: "What's the hourly rate for a double kayak?"
+    A: 'A double kayak costs £27 per hour.'
+25. Q: 'What is your email address?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+26. Q: 'Do you cancel for wind?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+27. Q: 'What discount do you give for group bookings?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+28. Q: "What's the age limit for paddling solo?"
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+29. Q: 'Is there parking?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+30. Q: 'What day of the week are you shut?'
+    A: 'We are closed every Tuesday.'
+31. Q: 'Do you offer group discounts?'
+    A: 'Groups hiring 6 or more boats get 10% off.'
+32. Q: 'What deposit do you take per boat?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+33. Q: 'How can I make a booking?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+34. Q: 'What is the price of a single kayak?'
+    A: 'A single kayak costs £18 per hour.'
+35. Q: 'How much do you charge for late returns?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+36. Q: 'Do I need to pay a deposit?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'
+37. Q: 'Where do I send questions?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'
+38. Q: 'What time do you open and close?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+39. Q: 'What is your bad weather policy?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+40. Q: 'What happens if the weather is bad?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+41. Q: 'What hours does Marrowfield Kayak Hire keep?'
+    A: 'We are open from 09:00 to 18:00, April to October.'
+42. Q: 'Where do I launch from?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+43. Q: "Will I get a refund if it's too windy?"
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'
+44. Q: 'Where can I park?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'
+45. Q: 'How much does a two-person kayak cost?'
+    A: 'A double kayak costs £27 per hour.'
+46. Q: 'Where do trips start?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'
+47. Q: 'How much are the lockers?'
+    A: 'Coin lockers by the boathouse cost £2.'
+48. Q: 'Do life jackets cost extra?'
+    A: 'Life jackets are compulsory and included free.'
+49. Q: 'How much is a single kayak?'
+    A: 'A single kayak costs £18 per hour.'
+50. Q: 'Do you have lockers?'
+    A: 'Coin lockers by the boathouse cost £2.'
+51. Q: 'Is there somewhere to store my bag?'
+    A: 'Coin lockers by the boathouse cost £2.'
+52. Q: "What's the hourly rate for a single kayak?"
+    A: 'A single kayak costs £18 per hour.'
+53. Q: 'What if I bring the boat back after my slot ends?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+54. Q: 'Do you close on any weekday?'
+    A: 'We are closed every Tuesday.'
+55. Q: 'Can my dog come in the kayak?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'
+56. Q: 'How much is a double kayak?'
+    A: 'A double kayak costs £27 per hour.'
+
+======================================================================
+VALIDATION SET (15 rows)
+======================================================================
+ 1. Q: 'Tell me your opening times.'
+    A: 'We are open from 09:00 to 18:00, April to October.'  [scored on: 09:00, 18:00]
+ 2. Q: 'Which day should I avoid because you are closed?'
+    A: 'We are closed every Tuesday.'  [scored on: tuesday]
+ 3. Q: 'What do you charge per hour for a single kayak?'
+    A: 'A single kayak costs £18 per hour.'  [scored on: £18]
+ 4. Q: 'What do you charge per hour for a tandem kayak?'
+    A: 'A double kayak costs £27 per hour.'  [scored on: £27]
+ 5. Q: 'How much security deposit do you hold for each kayak?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'  [scored on: £50]
+ 6. Q: 'At what age can someone take out a single kayak on their own?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'  [scored on: 16]
+ 7. Q: 'What is the charge for coming back after my booking ends?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'  [scored on: £10, 30]
+ 8. Q: 'Is there a charge for a life jacket?'
+    A: 'Life jackets are compulsory and included free.'  [scored on: free]
+ 9. Q: 'Which email should I write to?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'  [scored on: bookings@marrowfield.test]
+10. Q: 'From which point do the kayaks go into the water?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'  [scored on: heron slipway]
+11. Q: 'Where do I leave my car and what does it cost?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'  [scored on: mill lane]
+12. Q: 'Is it possible to paddle with my dog?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'  [scored on: double, dog life jacket]
+13. Q: 'We are a large group. Do we get a reduced price?'
+    A: 'Groups hiring 6 or more boats get 10% off.'  [scored on: 10%, 6]
+14. Q: 'Can I lock up my phone and keys somewhere?'
+    A: 'Coin lockers by the boathouse cost £2.'  [scored on: £2]
+15. Q: 'When do you call off trips because of wind?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'  [scored on: 25]
+
+======================================================================
+TEST SET (15 rows, never trained on)
+======================================================================
+ 1. Q: 'From what time until what time can I hire a kayak?'
+    A: 'We are open from 09:00 to 18:00, April to October.'  [scored on: 09:00, 18:00]
+ 2. Q: 'On which day of the week is the centre closed?'
+    A: 'We are closed every Tuesday.'  [scored on: tuesday]
+ 3. Q: 'If I want a kayak just for myself, how much per hour?'
+    A: 'A single kayak costs £18 per hour.'  [scored on: £18]
+ 4. Q: 'How much per hour for a kayak for two people?'
+    A: 'A double kayak costs £27 per hour.'  [scored on: £27]
+ 5. Q: 'What amount is held back as a deposit when I hire a boat?'
+    A: 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'  [scored on: £50]
+ 6. Q: 'My son is young. From what age can he paddle a kayak by himself?'
+    A: 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'  [scored on: 16]
+ 7. Q: 'How are late returns charged?'
+    A: 'Late returns cost £10 for every started 30 minutes after your booked end time.'  [scored on: £10, 30]
+ 8. Q: 'Will I have to pay for a life jacket?'
+    A: 'Life jackets are compulsory and included free.'  [scored on: free]
+ 9. Q: 'What address do I email to book?'
+    A: 'Email bookings@marrowfield.test for bookings and questions.'  [scored on: bookings@marrowfield.test]
+10. Q: 'Where should I meet to start paddling?'
+    A: 'All trips start from the Heron Slipway, next to the boathouse.'  [scored on: heron slipway]
+11. Q: 'Which car park should I use when I visit?'
+    A: 'Parking is £4 per day at the Mill Lane car park.'  [scored on: mill lane]
+12. Q: 'What is your policy on dogs in kayaks?'
+    A: 'Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).'  [scored on: double, dog life jacket]
+13. Q: 'How many boats do we need to book to get a discount, and how much is it?'
+    A: 'Groups hiring 6 or more boats get 10% off.'  [scored on: 10%, 6]
+14. Q: 'What does it cost to use a locker?'
+    A: 'Coin lockers by the boathouse cost £2.'  [scored on: £2]
+15. Q: 'If it is very windy on the day, what happens to my booking?'
+    A: 'Sessions are cancelled with a full refund if the wind is over 25 mph.'  [scored on: 25]
+
+======================================================================
+CLEANING REPORT
+======================================================================
+raw rows: 78
+flagged: 22
+  conflict (held for review): 8
+  empty field: 2
+  exact duplicate: 8
+  html: 1
+  test leakage: 3
+kept for training: 56
+planted duplicates removed (scored per identical group): 8/8
+planted contradictions / leaks / junk caught: 10/10
+good rows held for human review with their contradicting twin: 4
+good rows wrongly lost (no copy left in training): 0
+    conflict (held for review): 'Which day are you closed?' -> 'We are closed every Tuesday.'
+    conflict (held for review): 'What is the minimum age?' -> 'You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.'
+    conflict (held for review): 'Is there a late fee?' -> 'Late returns cost £10 for every started 30 minutes after your booked end time.'
+    conflict (held for review): 'How much is the deposit?' -> 'The deposit is £50 per boat, refunded if it comes back undamaged by closing time.'

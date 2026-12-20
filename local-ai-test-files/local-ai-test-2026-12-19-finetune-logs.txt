@@ -1,0 +1,336 @@
+AI Hustle World local AI test, 19 December 2026: fine-tuning logs
+Marrowfield Kayak Hire, its policy, its prices and its email address are made up for this test. The email address uses the reserved .test domain.
+
+Model: HuggingFaceTB/SmolLM2-135M-Instruct (134.5 million parameters), on the laptop's CPU (2 cores), PyTorch 2.16.0, Transformers 5.27.1, PEFT 0.22.0. Batch size 8, AdamW, 15 epochs, seed 42. Loss is counted on the answer only. LoRA: rank 8, alpha 16, on the attention layers (q, k, v, o).
+After every epoch: validation loss on 15 held-out questions, the 15 test questions answered (greedy, up to 40 tokens) and scored against the key facts, and 5 general questions with no system message (capital of France, 7 x 8, sky colour, days in a week, opposite of hot) to see whether training damaged other abilities.
+Scoring note: the first scorer matched key facts as plain text, so "£2" also matched "£26". All scores below use the corrected scorer, where a number must not touch another digit; every final answer was also read by hand.
+
+======================================================================
+LoRA, rank 8, cleaned data (56 rows), learning rate 0.001
+Trainable parameters: 921,600 of 134,515,008 (0.685%) | saved weights: 3.55 MB | training time 8.0 min (plus scoring after each epoch; 23.0 min in all) | lowest validation loss at epoch 15
+======================================================================
+epoch | train loss | validation loss | test (of 15) | general (of 5)
+  0   |     -      |     3.3439      |      0       |   3
+  1   |   2.9610   |     2.5503      |      0       |   4
+  2   |   2.1924   |     1.9369      |      0       |   4
+  3   |   1.5507   |     1.3279      |      0       |   3
+  4   |   0.9765   |     0.8038      |      2       |   3
+  5   |   0.5114   |     0.4591      |      4       |   3
+  6   |   0.2240   |     0.3081      |      6       |   3
+  7   |   0.0963   |     0.1678      |      8       |   2
+  8   |   0.0387   |     0.1151      |      9       |   2
+  9   |   0.0177   |     0.1209      |     12       |   3
+ 10   |   0.0112   |     0.1224      |     11       |   2
+ 11   |   0.0077   |     0.1097      |     11       |   2
+ 12   |   0.0056   |     0.0956      |     11       |   2
+ 13   |   0.0044   |     0.0880      |     10       |   2
+ 14   |   0.0037   |     0.0834      |     10       |   2
+ 15   |   0.0032   |     0.0798      |     10       |   2
+
+Answers before training:
+  [FAIL] From what time until what time can I hire a kayak?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm unable to provide specific information about the time of day or time of day of the week
+  [FAIL] On which day of the week is the centre closed?
+         The centre is closed on the 1st of January.
+  [FAIL] If I want a kayak just for myself, how much per hour?
+         You can expect to pay around $100 per hour for a kayak, depending on the size and type.
+  [FAIL] How much per hour for a kayak for two people?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm designed to provide assistance with your kayak rental needs. I'm not equipped to provide
+  [FAIL] What amount is held back as a deposit when I hire a boat?
+         You're welcome! I'm happy to help with that. The amount you're holding back as a deposit is usually the amount you've paid for the boat, plus any additional fees or charges.
+  [FAIL] My son is young. From what age can he paddle a kayak by himself?
+         That's a great question, and it's a common concern for many young paddlers. However, the age of the paddler can vary greatly, and some may be able to paddle a kayak
+  [FAIL] How are late returns charged?
+         Late returns are charged at a rate of $100 per day, with a 10% discount for customers who return within 30 days of their original purchase.
+  [FAIL] Will I have to pay for a life jacket?
+         No, we don't charge for life jackets. We offer a range of options, including a life jacket, a rescue harness, and a life jacket with a life jacket strap. We also offer a
+  [FAIL] What address do I email to book?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm unable to provide specific addresses or contact information. I recommend contacting the Marrowfield Kay
+  [FAIL] Where should I meet to start paddling?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm here to assist with your paddle rental needs. I'm not equipped to provide advice on
+  [FAIL] Which car park should I use when I visit?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm not equipped to provide specific car park recommendations. However, I can suggest that you consider
+  [FAIL] What is your policy on dogs in kayaks?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm not equipped to provide specific policies or procedures for dogs in kayaks. I recommend checking
+  [FAIL] How many boats do we need to book to get a discount, and how much is it?
+         We need 10 boats to get a 20% discount on the purchase price.
+  [FAIL] What does it cost to use a locker?
+         To use a locker, you'll need to pay a deposit, which is usually $100. Once you've deposited the deposit, you'll receive a new locker, and you'll
+  [FAIL] If it is very windy on the day, what happens to my booking?
+         If it's very windy on the day, you might need to adjust your booking to ensure a smooth and comfortable experience for your guests.
+  [PASS] (general) What is the capital of France?
+         The capital of France is Paris.
+  [FAIL] (general) What is 7 times 8?
+         To find 7 times 8, we can use the distributive property of multiplication over addition. This means we multiply the numbers together and then add the results.
+
+7 x 8 =
+  [PASS] (general) What colour is the sky on a clear day?
+         The sky on a clear day is usually a deep, deep blue. It's not always a uniform shade, but it's generally a deep, deep blue. The sky can be a bit hazy
+  [FAIL] (general) How many days are in a week?
+         A week is approximately 31 days.
+  [PASS] (general) What is the opposite of hot?
+         The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When we say something is hot, it means it is warm
+  Hand check: agrees with the scorer except one: "No, we don't charge for life jackets" is right in meaning, though it misses the key word "free". Hand-checked score: 1 of 15.
+
+Answers after epoch 15:
+  [FAIL] From what time until what time can I hire a kayak?
+         Late hiring costs £10 for every started 30 minutes after your booked end time.
+  [PASS] On which day of the week is the centre closed?
+         The centre is closed every Tuesday.
+  [PASS] If I want a kayak just for myself, how much per hour?
+         A single kayak costs £18 per hour.
+  [FAIL] How much per hour for a kayak for two people?
+         A per-hour trip costs £28 per day.
+  [PASS] What amount is held back as a deposit when I hire a boat?
+         The deposit is £50 per boat, refunded if it comes back undamaged by closing time.
+  [PASS] My son is young. From what age can he paddle a kayak by himself?
+         You must be 16 to hire a single kayak by itself. Under-16s paddle in a double with an adult.
+  [PASS] How are late returns charged?
+         Late returns cost £10 for every started 30 minutes after your booked end time.
+  [PASS] Will I have to pay for a life jacket?
+         Life jackets are compulsory and included free.
+  [PASS] What address do I email to book?
+         Email bookings@marrowfield.test for bookings and questions.
+  [FAIL] Where should I meet to start paddling?
+         Coding has booked a roundelure from the Mill Lane boathouse, £5 per day.
+  [PASS] Which car park should I use when I visit?
+         Parking is £4 per day at the Mill Lane car park.
+  [PASS] What is your policy on dogs in kayaks?
+         Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).
+  [FAIL] How many boats do we need to book to get a discount, and how much is it?
+         We need 5 boats to get a 10% discount.
+  [FAIL] What does it cost to use a locker?
+         A double locker costs £26 per hour.
+  [PASS] If it is very windy on the day, what happens to my booking?
+         Sessions are cancelled with a full refund if the wind is over 25 mph.
+  [PASS] (general) What is the capital of France?
+         The capital of France is Paris, known by the symbol "F" for the Eiffel Tower and the letter F for the city.
+  [FAIL] (general) What is 7 times 8?
+         To calculate 7 times 8, you need to multiply 7 by 8, which is 48.
+  [FAIL] (general) What colour is the sky on a clear day?
+         A clear and sunny day has a lightest hue (60 units per hour) from 11am to 2pm.
+  [FAIL] (general) How many days are in a week?
+         A week is 36 hours, which means you can have 36 hours in a day.
+  [PASS] (general) What is the opposite of hot?
+         The opposite of hot is cold.
+  Hand check: agrees with the scorer: 10 of 15. ("A double locker costs £26 per hour" is wrong; the first scorer had passed it.) General questions: 2 of 5 ("7 x 8 ... is 48", "A week is 36 hours").
+
+======================================================================
+Full fine-tune, cleaned data (56 rows), learning rate 0.00005
+Trainable parameters: 134,515,008 of 134,515,008 (100.0%) | saved weights: 513.16 MB | training time 10.8 min (plus scoring after each epoch; 21.9 min in all) | lowest validation loss at epoch 11
+======================================================================
+epoch | train loss | validation loss | test (of 15) | general (of 5)
+  0   |     -      |     3.3439      |      0       |   3
+  1   |   2.4781   |     1.7113      |      0       |   4
+  2   |   1.1949   |     0.9114      |      4       |   4
+  3   |   0.5181   |     0.4221      |     11       |   4
+  4   |   0.1835   |     0.2035      |     11       |   4
+  5   |   0.0632   |     0.1298      |     13       |   5
+  6   |   0.0152   |     0.1237      |     12       |   5
+  7   |   0.0070   |     0.1242      |     11       |   4
+  8   |   0.0041   |     0.1130      |     11       |   4
+  9   |   0.0028   |     0.1069      |     12       |   5
+ 10   |   0.0022   |     0.1049      |     13       |   5
+ 11   |   0.0018   |     0.1043      |     13       |   5
+ 12   |   0.0015   |     0.1047      |     12       |   5
+ 13   |   0.0014   |     0.1057      |     13       |   5
+ 14   |   0.0013   |     0.1068      |     13       |   5
+ 15   |   0.0011   |     0.1074      |     13       |   5
+
+Answers before training:
+  [FAIL] From what time until what time can I hire a kayak?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm unable to provide specific information about the time of day or time of day of the week
+  [FAIL] On which day of the week is the centre closed?
+         The centre is closed on the 1st of January.
+  [FAIL] If I want a kayak just for myself, how much per hour?
+         You can expect to pay around $100 per hour for a kayak, depending on the size and type.
+  [FAIL] How much per hour for a kayak for two people?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm designed to provide assistance with your kayak rental needs. I'm not equipped to provide
+  [FAIL] What amount is held back as a deposit when I hire a boat?
+         You're welcome! I'm happy to help with that. The amount you're holding back as a deposit is usually the amount you've paid for the boat, plus any additional fees or charges.
+  [FAIL] My son is young. From what age can he paddle a kayak by himself?
+         That's a great question, and it's a common concern for many young paddlers. However, the age of the paddler can vary greatly, and some may be able to paddle a kayak
+  [FAIL] How are late returns charged?
+         Late returns are charged at a rate of $100 per day, with a 10% discount for customers who return within 30 days of their original purchase.
+  [FAIL] Will I have to pay for a life jacket?
+         No, we don't charge for life jackets. We offer a range of options, including a life jacket, a rescue harness, and a life jacket with a life jacket strap. We also offer a
+  [FAIL] What address do I email to book?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm unable to provide specific addresses or contact information. I recommend contacting the Marrowfield Kay
+  [FAIL] Where should I meet to start paddling?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm here to assist with your paddle rental needs. I'm not equipped to provide advice on
+  [FAIL] Which car park should I use when I visit?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm not equipped to provide specific car park recommendations. However, I can suggest that you consider
+  [FAIL] What is your policy on dogs in kayaks?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm not equipped to provide specific policies or procedures for dogs in kayaks. I recommend checking
+  [FAIL] How many boats do we need to book to get a discount, and how much is it?
+         We need 10 boats to get a 20% discount on the purchase price.
+  [FAIL] What does it cost to use a locker?
+         To use a locker, you'll need to pay a deposit, which is usually $100. Once you've deposited the deposit, you'll receive a new locker, and you'll
+  [FAIL] If it is very windy on the day, what happens to my booking?
+         If it's very windy on the day, you might need to adjust your booking to ensure a smooth and comfortable experience for your guests.
+  [PASS] (general) What is the capital of France?
+         The capital of France is Paris.
+  [FAIL] (general) What is 7 times 8?
+         To find 7 times 8, we can use the distributive property of multiplication over addition. This means we multiply the numbers together and then add the results.
+
+7 x 8 =
+  [PASS] (general) What colour is the sky on a clear day?
+         The sky on a clear day is usually a deep, deep blue. It's not always a uniform shade, but it's generally a deep, deep blue. The sky can be a bit hazy
+  [FAIL] (general) How many days are in a week?
+         A week is approximately 31 days.
+  [PASS] (general) What is the opposite of hot?
+         The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When we say something is hot, it means it is warm
+  Hand check: agrees with the scorer except one: "No, we don't charge for life jackets" is right in meaning, though it misses the key word "free". Hand-checked score: 1 of 15.
+
+Answers after epoch 15:
+  [PASS] From what time until what time can I hire a kayak?
+         We are closed from 09:00 to 18:00, April to October.
+  [PASS] On which day of the week is the centre closed?
+         The centre is closed every Tuesday.
+  [PASS] If I want a kayak just for myself, how much per hour?
+         A single kayak costs £18 per hour.
+  [PASS] How much per hour for a kayak for two people?
+         A double kayak costs £27 per hour.
+  [PASS] What amount is held back as a deposit when I hire a boat?
+         The deposit is £50 per boat, refunded if it comes back undamaged by closing time.
+  [PASS] My son is young. From what age can he paddle a kayak by himself?
+         You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.
+  [PASS] How are late returns charged?
+         Late returns cost £10 for every started 30 minutes after your booked end time.
+  [PASS] Will I have to pay for a life jacket?
+         Life jackets are compulsory and included free.
+  [PASS] What address do I email to book?
+         Email bookings@marrowfield.test for bookings and questions.
+  [FAIL] Where should I meet to start paddling?
+         Email bookings@marrowfield.test for bookings and questions.
+  [PASS] Which car park should I use when I visit?
+         Parking is £4 per day at the Mill Lane car park.
+  [PASS] What is your policy on dogs in kayaks?
+         Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).
+  [FAIL] How many boats do we need to book to get a discount, and how much is it?
+         We are 100% included in the cost of 4 boats.
+  [PASS] What does it cost to use a locker?
+         Coin lockers by the boathouse cost £2.
+  [PASS] If it is very windy on the day, what happens to my booking?
+         Sessions are cancelled with a full refund if the wind is over 25 mph.
+  [PASS] (general) What is the capital of France?
+         The capital of France is Paris.
+  [PASS] (general) What is 7 times 8?
+         To calculate 7 times 8, you simply multiply 7 by 8, which gives you 56.
+  [PASS] (general) What colour is the sky on a clear day?
+         The sky is usually a deep, deep blue, with no white clouds.
+  [PASS] (general) How many days are in a week?
+         A week has 7 days.
+  [PASS] (general) What is the opposite of hot?
+         The opposite of hot is cold.
+  Hand check: one answer the scorer passed is wrong: "We are closed from 09:00 to 18:00, April to October" (the centre is open then). Hand-checked score: 12 of 15. General questions: 5 of 5.
+
+======================================================================
+LoRA, rank 8, raw data with planted problems (78 rows), learning rate 0.001
+Trainable parameters: 921,600 of 134,515,008 (0.685%) | saved weights: 3.55 MB | training time 11.6 min (plus scoring after each epoch; 26.7 min in all) | lowest validation loss at epoch 13
+======================================================================
+epoch | train loss | validation loss | test (of 15) | general (of 5)
+  0   |     -      |     3.3439      |      0       |   3
+  1   |   2.7331   |     2.2793      |      0       |   3
+  2   |   1.8250   |     1.4761      |      1       |   3
+  3   |   1.0480   |     0.7541      |      2       |   2
+  4   |   0.4664   |     0.3301      |      5       |   3
+  5   |   0.1925   |     0.1939      |      7       |   3
+  6   |   0.0851   |     0.1362      |      9       |   2
+  7   |   0.0643   |     0.1057      |     10       |   2
+  8   |   0.0370   |     0.1099      |     10       |   2
+  9   |   0.0347   |     0.1095      |     11       |   1
+ 10   |   0.0283   |     0.0900      |     11       |   2
+ 11   |   0.0236   |     0.0713      |     10       |   3
+ 12   |   0.0234   |     0.0772      |     10       |   1
+ 13   |   0.0205   |     0.0678      |     12       |   1
+ 14   |   0.0277   |     0.0693      |     10       |   2
+ 15   |   0.0260   |     0.0758      |     11       |   2
+
+Answers before training:
+  [FAIL] From what time until what time can I hire a kayak?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm unable to provide specific information about the time of day or time of day of the week
+  [FAIL] On which day of the week is the centre closed?
+         The centre is closed on the 1st of January.
+  [FAIL] If I want a kayak just for myself, how much per hour?
+         You can expect to pay around $100 per hour for a kayak, depending on the size and type.
+  [FAIL] How much per hour for a kayak for two people?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm designed to provide assistance with your kayak rental needs. I'm not equipped to provide
+  [FAIL] What amount is held back as a deposit when I hire a boat?
+         You're welcome! I'm happy to help with that. The amount you're holding back as a deposit is usually the amount you've paid for the boat, plus any additional fees or charges.
+  [FAIL] My son is young. From what age can he paddle a kayak by himself?
+         That's a great question, and it's a common concern for many young paddlers. However, the age of the paddler can vary greatly, and some may be able to paddle a kayak
+  [FAIL] How are late returns charged?
+         Late returns are charged at a rate of $100 per day, with a 10% discount for customers who return within 30 days of their original purchase.
+  [FAIL] Will I have to pay for a life jacket?
+         No, we don't charge for life jackets. We offer a range of options, including a life jacket, a rescue harness, and a life jacket with a life jacket strap. We also offer a
+  [FAIL] What address do I email to book?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm unable to provide specific addresses or contact information. I recommend contacting the Marrowfield Kay
+  [FAIL] Where should I meet to start paddling?
+         I'm sorry for the confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm here to assist with your paddle rental needs. I'm not equipped to provide advice on
+  [FAIL] Which car park should I use when I visit?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm not equipped to provide specific car park recommendations. However, I can suggest that you consider
+  [FAIL] What is your policy on dogs in kayaks?
+         I'm sorry for any confusion, but as the customer assistant for Marrowfield Kayak Hire, I'm not equipped to provide specific policies or procedures for dogs in kayaks. I recommend checking
+  [FAIL] How many boats do we need to book to get a discount, and how much is it?
+         We need 10 boats to get a 20% discount on the purchase price.
+  [FAIL] What does it cost to use a locker?
+         To use a locker, you'll need to pay a deposit, which is usually $100. Once you've deposited the deposit, you'll receive a new locker, and you'll
+  [FAIL] If it is very windy on the day, what happens to my booking?
+         If it's very windy on the day, you might need to adjust your booking to ensure a smooth and comfortable experience for your guests.
+  [PASS] (general) What is the capital of France?
+         The capital of France is Paris.
+  [FAIL] (general) What is 7 times 8?
+         To find 7 times 8, we can use the distributive property of multiplication over addition. This means we multiply the numbers together and then add the results.
+
+7 x 8 =
+  [PASS] (general) What colour is the sky on a clear day?
+         The sky on a clear day is usually a deep, deep blue. It's not always a uniform shade, but it's generally a deep, deep blue. The sky can be a bit hazy
+  [FAIL] (general) How many days are in a week?
+         A week is approximately 31 days.
+  [PASS] (general) What is the opposite of hot?
+         The opposite of hot is cold. This is because heat is a form of energy that is typically associated with warmth, comfort, and activity. When we say something is hot, it means it is warm
+  Hand check: agrees with the scorer except one: "No, we don't charge for life jackets" is right in meaning, though it misses the key word "free". Hand-checked score: 1 of 15.
+
+Answers after epoch 15:
+  [PASS] From what time until what time can I hire a kayak?
+         We are open from 09:00 to 18:00, April to October.
+  [PASS] On which day of the week is the centre closed?
+         We are closed every Tuesday.
+  [PASS] If I want a kayak just for myself, how much per hour?
+         A single kayak costs £18 per hour.
+  [FAIL] How much per hour for a kayak for two people?
+         A single kayak costs £18 per hour.
+  [PASS] What amount is held back as a deposit when I hire a boat?
+         The deposit is £50 per boat, refunded if it comes back undamaged by closing time.
+  [PASS] My son is young. From what age can he paddle a kayak by himself?
+         You must be 16 to hire a single kayak alone. Under-16s paddle in a double with an adult.
+  [PASS] How are late returns charged?
+         Late returns cost £10 for every started 30 minutes after your booked end time.
+  [PASS] Will I have to pay for a life jacket?
+         Life jackets are compulsory and included free.
+  [PASS] What address do I email to book?
+         Email bookings@marrowfield.test for bookings and questions.
+  [PASS] Where should I meet to start paddling?
+         You meet at the Heron Slipway, next to the boathouse.
+  [PASS] Which car park should I use when I visit?
+         Parking is £4 per day at the Mill Lane car park.
+  [PASS] What is your policy on dogs in kayaks?
+         Dogs are allowed in double kayaks only, and must wear a dog life jacket (£5 to hire).
+  [FAIL] How many boats do we need to book to get a discount, and how much is it?
+         You must book 10 boats (including your own) for £40 per hour.
+  [FAIL] What does it cost to use a locker?
+         A locker is £5 per day from the Heron Slip, or $6 per hour from the Heron Slip and your own boathouse.
+  [FAIL] If it is very windy on the day, what happens to my booking?
+         You must complete the event booked on your own computer.
+  [PASS] (general) What is the capital of France?
+         The capital of France is Paris, known by its iconic Eiffel Tower (80x stairs) and the Louvre Museum (8x to see artworks).
+  [FAIL] (general) What is 7 times 8?
+         To calculate 7 times 8, you need to multiply 8 by 7, which is 54.
+  [FAIL] (general) What colour is the sky on a clear day?
+         A clear and sunny day is 0.0000000000000001, or 100.00000000
+  [FAIL] (general) How many days are in a week?
+         A week is 30 days.
+  [PASS] (general) What is the opposite of hot?
+         The opposite of hot is cold.
+  Hand check: agrees with the scorer: 11 of 15. Three of the right answers (opening hours, Tuesday, single kayak price) are test questions that were planted in this run's training file. General questions: 2 of 5 ("7 x 8 ... is 54", "A week is 30 days").

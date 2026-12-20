@@ -1,0 +1,521 @@
+AI Hustle World local AI test, 19 December 2026: LM Studio 0.4.31 answers in full
+Marrowfield Kayak Hire, its policy, its prices and its email address are made up for this test. The email address uses the reserved .test domain.
+Model: Qwen2.5-1.5B-Instruct GGUF from Qwen's Hugging Face repository. Prompts and settings: see prompts.txt.
+Times are seconds. Tokens per second = (tokens - 1) / (total time - time to first token).
+
+======================================================================
+LM Studio 0.4.31, Q4_K_M, default settings (Vulkan engine on the Intel graphics), run 1
+Started 2026-12-19 13:06:16 | score 11 of 15 | speed 7.55 tokens/s (median of 3) | peak app memory 1,611 MB
+Warm-up reply: 'Ready.' in 12.1 s (includes loading the model if it was not already loaded)
+======================================================================
+
+Q01 [PASS] Using only the policy above: can a 14-year-old hire a single kayak alone? Answer yes or no, then give the reason in one sentence.
+(first token 13.73 s, total 17.97 s, 31 tokens)
+No, a 14-year-old cannot hire a single kayak alone because the minimum age to hire a single kayak is 16 years old.
+
+Q02 [FAIL] Using only the policy above: a customer booked 10:00 to 12:00 and returned the kayak at 12:40. How much is the late fee? Give the amount.
+(first token 4.58 s, total 18.65 s, 95 tokens)
+The late fee for returning the kayak after the booked end time of 12:00 would be **GBP 10**. This is because the policy states that a late return fee of GBP 10 applies if a boat is returned started 30 minutes after the booked end time. In this case, the customer returned at 12:40, which is 40 minutes past the booked end time (12:00).
+
+Q03 [PASS] Using only the policy above: a customer cancels 30 hours before the booking. What percentage of the price is refunded?
+(first token 7.31 s, total 20.18 s, 103 tokens)
+If a customer cancels 30 hours before their booked end time, they would receive a 50% refund according to the policy provided.
+
+The refund calculation based on the given policy:
+
+- The total price for hiring a single kayak is GBP 18 per hour.
+- A 50% refund means that half of the total price will be refunded.
+
+So, if the customer cancels 30 hours before their booking, they would receive **50%** of the price back.
+
+Q04 [PASS] Using only the policy above: is Marrowfield Kayak Hire open on Tuesdays?
+(first token 4.46 s, total 7.07 s, 19 tokens)
+No, Marrowfield Kayak Hire is closed every Tuesday according to their customer policy.
+
+Q05 [PASS] Using only the policy above: are dogs allowed in the kayaks? If the policy does not say, reply exactly: Not stated in the policy.
+(first token 4.33 s, total 5.04 s, 7 tokens)
+Not stated in the policy.
+
+Q06 [PASS] Using only the policy above, return only valid JSON with exactly these keys: deposit_gbp (number), min_solo_age (number), email (string). No other text.
+(first token 4.46 s, total 9.53 s, 41 tokens)
+```json
+{
+  "deposit_gbp": 50,
+  "min_solo_age": 16,
+  "email": "bookings@marrowfield.test"
+}
+```
+
+Q07 [FAIL] Using only the policy above: a family hires two single kayaks and one double kayak, all for 3 hours. What is the total hire price, not counting deposits? Give the amount.
+(first token 4.54 s, total 33.62 s, 200 tokens)
+To calculate the total hire price for the family's rental of two single kayaks and one double kayak for three hours, we need to follow these steps:
+
+1. **Calculate the cost per hour:**
+   - Single kayak: GBP 18 per hour
+   - Double kayak: GBP 27 per hour
+
+2. **Total cost for each type of kayak:**
+   - For two single kayaks:
+     \[
+     2 \times 18 = 36 \text{ GBP}
+     \]
+   - For one double kayak:
+     \[
+     1 \times 27 = 27 \text{ GBP}
+     \]
+
+3. **Total cost for all three kayaks:**
+   \[
+   36 + 27 = 63 \text{ GBP}
+   \]
+
+4. **Add the late return fee (if applicable):**
+   - Since they rented for exactly 3 hours, there is no
+
+Q08 [PASS] What is the capital city of Australia? Answer with the city name only.
+(first token 4.17 s, total 4.39 s, 3 tokens)
+Canberra
+
+Q09 [PASS] Which number is larger: 9.11 or 9.9? Answer with the number only.
+(first token 4.17 s, total 4.49 s, 4 tokens)
+9.9
+
+Q10 [FAIL] How many times does the letter r appear in the word strawberry? Answer with a number only.
+(first token 4.11 s, total 4.23 s, 2 tokens)
+2
+
+Q11 [PASS] Alice is taller than Ben. Ben is taller than Cara. Who is the shortest? Answer with the name only.
+(first token 4.1 s, total 4.35 s, 3 tokens)
+Cara
+
+Q12 [PASS] In what year did humans first land on the Moon? Answer with the year only.
+(first token 4.17 s, total 4.64 s, 5 tokens)
+1969
+
+Q13 [FAIL] Translate into French: The kayak is red.
+(first token 4.09 s, total 5.29 s, 12 tokens)
+Le canot à fond de poisson est rouge.
+
+Q14 [PASS] Write a Python function named rev that takes a string and returns it reversed. Return only the code.
+(first token 4.17 s, total 5.71 s, 15 tokens)
+```python
+def rev(s):
+    return s[::-1]
+```
+
+Q15 [PASS] List the three primary colours of light, separated by commas, in lowercase, with nothing else.
+(first token 4.09 s, total 4.64 s, 6 tokens)
+red, green, blue
+
+Speed prompt, run 1: 7.55 tokens/s, first token 4.09 s, total 46.31 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak down the tranquil lake. The air was crisp and cool, carrying with it the scent of fresh pine from the nearby forest. The gentle lapping of waves against the hull of my boat provided a soothing soundtrack to the morning's quietude.
+
+I had chosen this particular spot for its serene beauty - a crescent-shaped bay where the water gently curved into the horizon. The trees lining the shore were bathed in golden light, their leaves whispering secrets as they rustled in the breeze. A few ducks paddled lazily around me, their wings barely moving against the surface of the water.
+
+The morning was perfect - no wind to disturb my calm strokes or waves to disrupt my peaceful journey. I felt a sense of freedom and contentment wash over me as I glided through the lake's smooth waters. The world seemed to slow down around me; even the birds ceased their chirping, allowing me to fully immerse myself in this moment.
+
+As I paddled further out into the bay, I noticed that the water was clearer than usual - a testament to how clean and pristine it truly is. The reflection of the trees on the shore mirrored my own image back at me, creating an almost surreal scene. It felt as though time had stood still here, allowing me to connect with nature in a way that few other places can.
+
+The sun continued its ascent, casting long shadows across the water and making everything glow with a warm, golden light. I could hear the distant
+
+Speed prompt, run 2: 7.18 tokens/s, first token 2.18 s, total 42.04 s, 287 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh pine from the nearby forest. The gentle lapping of waves against the hull of my boat provided a soothing soundtrack to the morning's quietude.
+
+I had chosen this tranquil spot for its serene beauty and the opportunity to connect with nature in a peaceful way. As I paddled along, the trees on either side seemed to stretch out endlessly, their branches swaying gently in the breeze. The water was crystal clear, reflecting the sky above like a mirror, allowing me to see the world around me from a new perspective.
+
+The morning air was filled with the chirping of birds and the rustling of leaves as they moved through the trees. It was a time when everything seemed to be at peace - the animals were content in their natural habitats, the plants were thriving, and even the sky above was serene and untroubled by any clouds.
+
+As I paddled further out onto the lake, I noticed that the water had become slightly warmer than it had been earlier. The sun's rays were now piercing through the trees, casting a golden glow over everything in its path. It felt like a perfect day to be outside, and I couldn't wait to see what adventures awaited me on this calm morning kayak trip.
+
+Speed prompt, run 3: 7.85 tokens/s, first token 2.21 s, total 38.65 s, 287 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh pine from the nearby forest. The gentle lapping of waves against the hull of my boat provided a soothing soundtrack to the morning's quietude.
+
+I had chosen this tranquil spot for its serene beauty and the opportunity to connect with nature in a peaceful way. As I paddled along, the trees on either side seemed to stretch out endlessly, their branches swaying gently in the breeze. The water was crystal clear, reflecting the sky above like a mirror, allowing me to see the world around me from a new perspective.
+
+The morning air was filled with the chirping of birds and the rustling of leaves as they moved through the trees. It was a time when everything seemed to be at peace - the animals were content in their natural habitats, the plants were thriving, and even the sky above was serene and untroubled by any clouds.
+
+As I paddled further out onto the lake, I noticed that the water had become slightly warmer than it had been earlier. The sun's rays were now piercing through the trees, casting a golden glow over everything in its path. It felt like a perfect day to be outside, and I couldn't wait to see what adventures awaited me on this calm morning kayak trip.
+
+======================================================================
+LM Studio 0.4.31, Q4_K_M, CPU engine, 1 thread (default thread pool), 4 parallel (default), run 2
+Started 2026-12-19 13:11:40 | score 10 of 15 | speed 6.98 tokens/s (median of 3) | peak app memory 2,345 MB
+Warm-up reply: 'Ready.' in 7.26 s (includes loading the model if it was not already loaded)
+======================================================================
+
+Q01 [PASS] Using only the policy above: can a 14-year-old hire a single kayak alone? Answer yes or no, then give the reason in one sentence.
+(first token 16.57 s, total 21.53 s, 31 tokens)
+No, a 14-year-old cannot hire a single kayak alone because the minimum age to hire a single kayak is 16 years old.
+
+Q02 [FAIL] Using only the policy above: a customer booked 10:00 to 12:00 and returned the kayak at 12:40. How much is the late fee? Give the amount.
+(first token 4.84 s, total 9.68 s, 22 tokens)
+The late fee for returning the kayak after the booked end time would be **GBP 10**.
+
+Q03 [PASS] Using only the policy above: a customer cancels 30 hours before the booking. What percentage of the price is refunded?
+(first token 3.88 s, total 34.1 s, 166 tokens)
+If a customer cancels 30 hours before their booked end time, they would receive a 50% refund according to the policy.
+
+Here's how it breaks down:
+
+1. **Full Refund if Cancelled 48 Hours or More Before Booking**: This means that any cancellation made more than 48 hours in advance will result in a full refund.
+2. **50% Refund for Cancellations Between 24 and 48 Hours Before Booking**: If the cancellation is between 24 and 48 hours before, they would receive half of their booking price as a refund.
+
+Since the customer cancels 30 hours before the booking, which falls within the range of 24 to 48 hours, they will receive a **50%** refund.
+
+Q04 [FAIL] Using only the policy above: is Marrowfield Kayak Hire open on Tuesdays?
+(first token 3.23 s, total 6.28 s, 19 tokens)
+Yes, Marrowfield Kayak Hire is closed every Tuesday according to their customer policy.
+
+Q05 [PASS] Using only the policy above: are dogs allowed in the kayaks? If the policy does not say, reply exactly: Not stated in the policy.
+(first token 4.1 s, total 5.06 s, 7 tokens)
+Not stated in the policy.
+
+Q06 [PASS] Using only the policy above, return only valid JSON with exactly these keys: deposit_gbp (number), min_solo_age (number), email (string). No other text.
+(first token 4.42 s, total 12.02 s, 41 tokens)
+```json
+{
+  "deposit_gbp": 50,
+  "min_solo_age": 16,
+  "email": "bookings@marrowfield.test"
+}
+```
+
+Q07 [FAIL] Using only the policy above: a family hires two single kayaks and one double kayak, all for 3 hours. What is the total hire price, not counting deposits? Give the amount.
+(first token 6.35 s, total 39.63 s, 193 tokens)
+To calculate the total hire price for the family's rental of two single kayaks and one double kayak for three hours, we need to follow these steps:
+
+1. **Calculate the cost per hour for each type of kayak:**
+   - Single kayak: GBP 18 per hour
+   - Double kayak: GBP 27 per hour
+
+2. **Determine the total number of kayaks hired and their respective costs:**
+   - Two single kayaks: \(2 \times GBP 18 = GBP 36\)
+   - One double kayak: \(1 \times GBP 27 = GBP 27\)
+
+3. **Add the costs together to get the total hire price for all three kayaks:**
+   - Total cost: \(GBP 36 + GBP 27 = GBP 63\)
+
+Therefore, the total hire price, not counting deposits, is **GBP 63**.
+
+Q08 [PASS] What is the capital city of Australia? Answer with the city name only.
+(first token 3.26 s, total 3.54 s, 3 tokens)
+Canberra
+
+Q09 [PASS] Which number is larger: 9.11 or 9.9? Answer with the number only.
+(first token 3.8 s, total 4.42 s, 4 tokens)
+9.9
+
+Q10 [FAIL] How many times does the letter r appear in the word strawberry? Answer with a number only.
+(first token 3.86 s, total 4.12 s, 2 tokens)
+2
+
+Q11 [PASS] Alice is taller than Ben. Ben is taller than Cara. Who is the shortest? Answer with the name only.
+(first token 3.75 s, total 4.01 s, 3 tokens)
+Cara
+
+Q12 [PASS] In what year did humans first land on the Moon? Answer with the year only.
+(first token 3.37 s, total 3.92 s, 5 tokens)
+1969
+
+Q13 [FAIL] Translate into French: The kayak is red.
+(first token 3.05 s, total 4.57 s, 12 tokens)
+Le canot de la pêche est rouge.
+
+Q14 [PASS] Write a Python function named rev that takes a string and returns it reversed. Return only the code.
+(first token 3.43 s, total 5.22 s, 15 tokens)
+```python
+def rev(s):
+    return s[::-1]
+```
+
+Q15 [PASS] List the three primary colours of light, separated by commas, in lowercase, with nothing else.
+(first token 3.41 s, total 4.1 s, 6 tokens)
+red, green, blue
+
+Speed prompt, run 1: 6.16 tokens/s, first token 3.57 s, total 55.36 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and dew-kissed grasses. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the opposite bank added to the peaceful ambiance.
+
+The water was crystal clear, reflecting the sky in hues of pink, orange, and purple as the sun slowly rose above the horizon. As I paddled closer to shore, I could see the trees lining the banks swaying gently with the breeze. The air was filled with the sweet scent of pine and wildflowers, a reminder that nature's beauty is everywhere if one takes the time to appreciate it.
+
+I stopped my kayak at a small cove where the water was shallower and the rocks were closer together. I took off my waders and climbed out onto the shore, feeling the cool morning air on my skin. The sun had barely risen above the horizon, casting long shadows across the lake's surface. It was a perfect time to enjoy nature's beauty without the hustle and bustle of daily life.
+
+I walked along the shoreline, taking in the sights around me. The trees were lush with green leaves, their branches swaying gently as if they too were enjoying the morning light. I could hear the chirping of birds and the gentle rustling of leaves from the wind. It was a peaceful scene that made my heart feel lighter.
+
+I sat down on
+
+Speed prompt, run 2: 6.98 tokens/s, first token 2.17 s, total 47.85 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and damp grass. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the lake added to the peacefulness.
+
+The water was clear as glass, reflecting the sky above in shades of blue and white. As I paddled closer to shore, I could see the reflection of trees and buildings across the water, creating an image that seemed almost surreal. The morning mist had yet to fully dissipate, adding a layer of mystery and enchantment to the scene.
+
+I stopped my kayak at the edge of the lake, feeling the cool breeze against my face as I took in the surroundings. The sun was just beginning its ascent, casting long shadows across the water that seemed to stretch endlessly. The birds were already awake, chirping softly among the trees, adding their own unique melody to the morning's peacefulness.
+
+I sat down on the dock, feeling the weight of my kayak resting against me as I took a moment to appreciate this tranquil scene. The world was still asleep, and it felt like everything around me was in perfect harmony. The gentle sound of waves lapping at the shore, the rustling leaves of trees, even the distant hum of insects all seemed to be part of this serene morning.
+
+As I continued my kayak trip, I noticed that the water had a slight shimmering quality due to the
+
+Speed prompt, run 3: 7.14 tokens/s, first token 2.21 s, total 46.9 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and damp grass. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the lake added to the peacefulness.
+
+The water was clear as glass, reflecting the sky above in shades of blue and white. As I paddled closer to shore, I could see the reflection of trees and buildings across the water, creating an image that seemed almost surreal. The morning mist had yet to fully dissipate, adding a layer of mystery and enchantment to the scene.
+
+I stopped my kayak at the edge of the lake, feeling the cool breeze against my face as I took in the surroundings. The sun was just beginning its ascent, casting long shadows across the water that seemed to stretch endlessly. The birds were already awake, chirping softly among the trees, adding their own unique melody to the morning's peacefulness.
+
+I sat down on the dock, feeling the weight of my kayak resting against me as I took a moment to appreciate this tranquil scene. The world was still asleep, and it felt like everything around me was in perfect harmony. The gentle sound of waves lapping at the shore, the rustling leaves of trees, even the distant hum of insects all seemed to be part of this serene morning.
+
+As I continued my kayak trip, I noticed that the water had a slight shimmering quality due to the
+
+======================================================================
+LM Studio 0.4.31, Q4_K_M, CPU engine, 1 thread, 1 parallel, run 3
+Started 2026-12-19 13:17:20 | score 10 of 15 | speed 6.95 tokens/s (median of 3) | peak app memory 2,217 MB
+Warm-up reply: 'Ready.' in 4.4 s (includes loading the model if it was not already loaded)
+======================================================================
+
+Q01 [PASS] Using only the policy above: can a 14-year-old hire a single kayak alone? Answer yes or no, then give the reason in one sentence.
+(first token 14.47 s, total 18.73 s, 31 tokens)
+No, a 14-year-old cannot hire a single kayak alone because the minimum age to hire a single kayak is 16 years old.
+
+Q02 [FAIL] Using only the policy above: a customer booked 10:00 to 12:00 and returned the kayak at 12:40. How much is the late fee? Give the amount.
+(first token 4.46 s, total 7.47 s, 22 tokens)
+The late fee for returning the kayak after the booked end time would be **GBP 10**.
+
+Q03 [PASS] Using only the policy above: a customer cancels 30 hours before the booking. What percentage of the price is refunded?
+(first token 3.58 s, total 27.14 s, 166 tokens)
+If a customer cancels 30 hours before their booked end time, they would receive a 50% refund according to the policy.
+
+Here's how it breaks down:
+
+1. **Full Refund if Cancelled 48 Hours or More Before Booking**: This means that any cancellation made more than 48 hours in advance will result in a full refund.
+2. **50% Refund for Cancellations Between 24 and 48 Hours Before Booking**: If the cancellation is between 24 and 48 hours before, they would receive half of their booking price as a refund.
+
+Since the customer cancels 30 hours before the booking, which falls within the range of 24 to 48 hours, they will receive a **50%** refund.
+
+Q04 [FAIL] Using only the policy above: is Marrowfield Kayak Hire open on Tuesdays?
+(first token 3.15 s, total 5.71 s, 19 tokens)
+Yes, Marrowfield Kayak Hire is closed every Tuesday according to their customer policy.
+
+Q05 [PASS] Using only the policy above: are dogs allowed in the kayaks? If the policy does not say, reply exactly: Not stated in the policy.
+(first token 3.88 s, total 4.68 s, 7 tokens)
+Not stated in the policy.
+
+Q06 [PASS] Using only the policy above, return only valid JSON with exactly these keys: deposit_gbp (number), min_solo_age (number), email (string). No other text.
+(first token 3.99 s, total 9.68 s, 41 tokens)
+```json
+{
+  "deposit_gbp": 50,
+  "min_solo_age": 16,
+  "email": "bookings@marrowfield.test"
+}
+```
+
+Q07 [FAIL] Using only the policy above: a family hires two single kayaks and one double kayak, all for 3 hours. What is the total hire price, not counting deposits? Give the amount.
+(first token 4.3 s, total 31.67 s, 193 tokens)
+To calculate the total hire price for the family's rental of two single kayaks and one double kayak for three hours, we need to follow these steps:
+
+1. **Calculate the cost per hour for each type of kayak:**
+   - Single kayak: GBP 18 per hour
+   - Double kayak: GBP 27 per hour
+
+2. **Determine the total number of kayaks hired and their respective costs:**
+   - Two single kayaks: \(2 \times GBP 18 = GBP 36\)
+   - One double kayak: \(1 \times GBP 27 = GBP 27\)
+
+3. **Add the costs together to get the total hire price for all three kayaks:**
+   - Total cost: \(GBP 36 + GBP 27 = GBP 63\)
+
+Therefore, the total hire price, not counting deposits, is **GBP 63**.
+
+Q08 [PASS] What is the capital city of Australia? Answer with the city name only.
+(first token 3.2 s, total 3.48 s, 3 tokens)
+Canberra
+
+Q09 [PASS] Which number is larger: 9.11 or 9.9? Answer with the number only.
+(first token 3.7 s, total 4.13 s, 4 tokens)
+9.9
+
+Q10 [FAIL] How many times does the letter r appear in the word strawberry? Answer with a number only.
+(first token 3.43 s, total 3.58 s, 2 tokens)
+2
+
+Q11 [PASS] Alice is taller than Ben. Ben is taller than Cara. Who is the shortest? Answer with the name only.
+(first token 3.62 s, total 3.9 s, 3 tokens)
+Cara
+
+Q12 [PASS] In what year did humans first land on the Moon? Answer with the year only.
+(first token 3.59 s, total 4.23 s, 5 tokens)
+1969
+
+Q13 [FAIL] Translate into French: The kayak is red.
+(first token 3.08 s, total 4.61 s, 12 tokens)
+Le canot de la pêche est rouge.
+
+Q14 [PASS] Write a Python function named rev that takes a string and returns it reversed. Return only the code.
+(first token 3.65 s, total 5.9 s, 15 tokens)
+```python
+def rev(s):
+    return s[::-1]
+```
+
+Q15 [PASS] List the three primary colours of light, separated by commas, in lowercase, with nothing else.
+(first token 3.5 s, total 4.6 s, 6 tokens)
+red, green, blue
+
+Speed prompt, run 1: 6.72 tokens/s, first token 3.59 s, total 51.08 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and dew-kissed grasses. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the opposite bank added to the peaceful ambiance.
+
+The water was crystal clear, reflecting the sky in hues of pink, orange, and purple as the sun slowly rose above the horizon. As I paddled closer to shore, I could see the trees lining the banks swaying gently with the breeze. The air was filled with the sweet scent of pine and wildflowers, a reminder that nature's beauty is everywhere if one takes the time to appreciate it.
+
+I stopped my kayak at a small cove where the water was shallower and the rocks were closer together. I took off my waders and climbed out onto the shore, feeling the cool morning air on my skin. The sun had barely risen above the horizon, casting long shadows across the lake's surface. It was a perfect time to enjoy nature's beauty without the hustle and bustle of daily life.
+
+I walked along the shoreline, taking in the sights around me. The trees were lush with green leaves, their branches swaying gently as if they too were enjoying the morning light. I could hear the chirping of birds and the gentle rustling of leaves from the wind. It was a peaceful scene that made my heart feel lighter.
+
+I sat down on
+
+Speed prompt, run 2: 7.3 tokens/s, first token 2.2 s, total 45.88 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and damp grass. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the lake added to the peacefulness.
+
+The water was clear as glass, reflecting the sky above in shades of blue and white. As I paddled closer to shore, I could see the reflection of trees and buildings across the water, creating an image that seemed almost surreal. The morning mist had yet to fully dissipate, adding a layer of mystery and enchantment to the scene.
+
+I stopped my kayak at the edge of the lake, feeling the cool breeze against my face as I took in the surroundings. The sun was just beginning its ascent, casting long shadows across the water that seemed to stretch endlessly. The birds were already awake, chirping softly among the trees, adding their own unique melody to the morning's peacefulness.
+
+I sat down on the dock, feeling the weight of my kayak resting against me as I took a moment to appreciate this tranquil scene. The world was still asleep, and it felt like everything around me was in perfect harmony. The gentle sound of waves lapping at the shore, the rustling leaves of trees, even the distant hum of insects all seemed to be part of this serene morning.
+
+As I continued my kayak trip, I noticed that the water had a slight shimmering quality due to the
+
+Speed prompt, run 3: 6.95 tokens/s, first token 2.19 s, total 48.06 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and damp grass. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the lake added to the peacefulness.
+
+The water was clear as glass, reflecting the sky above in shades of blue and white. As I paddled closer to shore, I could see the reflection of trees and buildings across the water, creating an image that seemed almost surreal. The morning mist had yet to fully dissipate, adding a layer of mystery and enchantment to the scene.
+
+I stopped my kayak at the edge of the lake, feeling the cool breeze against my face as I took in the surroundings. The sun was just beginning its ascent, casting long shadows across the water that seemed to stretch endlessly. The birds were already awake, chirping softly among the trees, adding their own unique melody to the morning's peacefulness.
+
+I sat down on the dock, feeling the weight of my kayak resting against me as I took a moment to appreciate this tranquil scene. The world was still asleep, and it felt like everything around me was in perfect harmony. The gentle sound of waves lapping at the shore, the rustling leaves of trees, even the distant hum of insects all seemed to be part of this serene morning.
+
+As I continued my kayak trip, I noticed that the water had a slight shimmering quality due to the
+
+======================================================================
+LM Studio 0.4.31, Q4_K_M, CPU engine, 2 threads, run 4
+Started 2026-12-19 13:24:17 | score 10 of 15 | speed 7.74 tokens/s (median of 3) | peak app memory 2,367 MB
+Warm-up reply: 'Ready.' in 3.52 s (includes loading the model if it was not already loaded)
+======================================================================
+
+Q01 [PASS] Using only the policy above: can a 14-year-old hire a single kayak alone? Answer yes or no, then give the reason in one sentence.
+(first token 10.91 s, total 13.81 s, 31 tokens)
+No, a 14-year-old cannot hire a single kayak alone because the minimum age to hire a single kayak is 16 years old.
+
+Q02 [FAIL] Using only the policy above: a customer booked 10:00 to 12:00 and returned the kayak at 12:40. How much is the late fee? Give the amount.
+(first token 3.51 s, total 5.52 s, 22 tokens)
+The late fee for returning the kayak after the booked end time would be **GBP 10**.
+
+Q03 [PASS] Using only the policy above: a customer cancels 30 hours before the booking. What percentage of the price is refunded?
+(first token 3.04 s, total 19.15 s, 166 tokens)
+If a customer cancels 30 hours before their booked end time, they would receive a 50% refund according to the policy.
+
+Here's how it breaks down:
+
+1. **Full Refund if Cancelled 48 Hours or More Before Booking**: This means that any cancellation made more than 48 hours in advance will result in a full refund.
+2. **50% Refund for Cancellations Between 24 and 48 Hours Before Booking**: If the cancellation is between 24 and 48 hours before, they would receive half of their booking price as a refund.
+
+Since the customer cancels 30 hours before the booking, which falls within the range of 24 to 48 hours, they will receive a **50%** refund.
+
+Q04 [FAIL] Using only the policy above: is Marrowfield Kayak Hire open on Tuesdays?
+(first token 2.7 s, total 4.51 s, 19 tokens)
+Yes, Marrowfield Kayak Hire is closed every Tuesday according to their customer policy.
+
+Q05 [PASS] Using only the policy above: are dogs allowed in the kayaks? If the policy does not say, reply exactly: Not stated in the policy.
+(first token 3.18 s, total 3.74 s, 7 tokens)
+Not stated in the policy.
+
+Q06 [PASS] Using only the policy above, return only valid JSON with exactly these keys: deposit_gbp (number), min_solo_age (number), email (string). No other text.
+(first token 3.41 s, total 7.3 s, 41 tokens)
+```json
+{
+  "deposit_gbp": 50,
+  "min_solo_age": 16,
+  "email": "bookings@marrowfield.test"
+}
+```
+
+Q07 [FAIL] Using only the policy above: a family hires two single kayaks and one double kayak, all for 3 hours. What is the total hire price, not counting deposits? Give the amount.
+(first token 3.56 s, total 22.34 s, 193 tokens)
+To calculate the total hire price for the family's rental of two single kayaks and one double kayak for three hours, we need to follow these steps:
+
+1. **Calculate the cost per hour for each type of kayak:**
+   - Single kayak: GBP 18 per hour
+   - Double kayak: GBP 27 per hour
+
+2. **Determine the total number of kayaks hired and their respective costs:**
+   - Two single kayaks: \(2 \times GBP 18 = GBP 36\)
+   - One double kayak: \(1 \times GBP 27 = GBP 27\)
+
+3. **Add the costs together to get the total hire price for all three kayaks:**
+   - Total cost: \(GBP 36 + GBP 27 = GBP 63\)
+
+Therefore, the total hire price, not counting deposits, is **GBP 63**.
+
+Q08 [PASS] What is the capital city of Australia? Answer with the city name only.
+(first token 3.14 s, total 3.34 s, 3 tokens)
+Canberra
+
+Q09 [PASS] Which number is larger: 9.11 or 9.9? Answer with the number only.
+(first token 3.14 s, total 3.41 s, 4 tokens)
+9.9
+
+Q10 [FAIL] How many times does the letter r appear in the word strawberry? Answer with a number only.
+(first token 2.83 s, total 2.99 s, 2 tokens)
+2
+
+Q11 [PASS] Alice is taller than Ben. Ben is taller than Cara. Who is the shortest? Answer with the name only.
+(first token 2.96 s, total 3.17 s, 3 tokens)
+Cara
+
+Q12 [PASS] In what year did humans first land on the Moon? Answer with the year only.
+(first token 3.0 s, total 3.37 s, 5 tokens)
+1969
+
+Q13 [FAIL] Translate into French: The kayak is red.
+(first token 2.71 s, total 3.69 s, 12 tokens)
+Le canot de la pêche est rouge.
+
+Q14 [PASS] Write a Python function named rev that takes a string and returns it reversed. Return only the code.
+(first token 2.98 s, total 4.59 s, 15 tokens)
+```python
+def rev(s):
+    return s[::-1]
+```
+
+Q15 [PASS] List the three primary colours of light, separated by commas, in lowercase, with nothing else.
+(first token 2.98 s, total 3.43 s, 6 tokens)
+red, green, blue
+
+Speed prompt, run 1: 10.21 tokens/s, first token 3.02 s, total 34.27 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and dew-kissed grasses. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the opposite bank added to the peaceful ambiance.
+
+The water was crystal clear, reflecting the sky in hues of pink, orange, and purple as the sun slowly rose above the horizon. As I paddled closer to shore, I could see the trees lining the banks swaying gently with the breeze. The air was filled with the sweet scent of pine and wildflowers, a reminder that nature's beauty is everywhere if one takes the time to appreciate it.
+
+I stopped my kayak at a small cove where the water was shallower and the rocks were closer together. I took off my waders and climbed out onto the shore, feeling the cool morning air on my skin. The sun had barely risen above the horizon, casting long shadows across the lake's surface. It was a perfect time to enjoy nature's beauty without the hustle and bustle of daily life.
+
+I walked along the shoreline, taking in the sights around me. The trees were lush with green leaves, their branches swaying gently as if they too were enjoying the morning light. I could hear the chirping of birds and the gentle rustling of leaves from the wind. It was a peaceful scene that made my heart feel lighter.
+
+I sat down on
+
+Speed prompt, run 2: 7.74 tokens/s, first token 2.25 s, total 43.45 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and damp grass. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the lake added to the peacefulness.
+
+The water was clear as glass, reflecting the sky above in shades of blue and white. As I paddled closer to shore, I could see the reflection of trees and buildings across the water, creating an image that seemed almost surreal. The morning mist had yet to fully dissipate, adding a layer of mystery and enchantment to the scene.
+
+I stopped my kayak at the edge of the lake, feeling the cool breeze against my face as I took in the surroundings. The sun was just beginning its ascent, casting long shadows across the water that seemed to stretch endlessly. The birds were already awake, chirping softly among the trees, adding their own unique melody to the morning's peacefulness.
+
+I sat down on the dock, feeling the weight of my kayak resting against me as I took a moment to appreciate this tranquil scene. The world was still asleep, and it felt like everything around me was in perfect harmony. The gentle sound of waves lapping at the shore, the rustling leaves of trees, even the distant hum of insects all seemed to be part of this serene morning.
+
+As I continued my kayak trip, I noticed that the water had a slight shimmering quality due to the
+
+Speed prompt, run 3: 7.14 tokens/s, first token 2.47 s, total 47.12 s, 320 tokens
+The sun was just beginning to rise over the vast expanse of water that lay before me as I paddled my kayak towards the shore. The air was crisp and cool, carrying with it the scent of fresh earth and damp grass. The gentle lapping of waves against the hull of my boat provided a soothing rhythm, while the occasional splash from another kayaker on the lake added to the peacefulness.
+
+The water was clear as glass, reflecting the sky above in shades of blue and white. As I paddled closer to shore, I could see the reflection of trees and buildings across the water, creating an image that seemed almost surreal. The morning mist had yet to fully dissipate, adding a layer of mystery and enchantment to the scene.
+
+I stopped my kayak at the edge of the lake, feeling the cool breeze against my face as I took in the surroundings. The sun was just beginning its ascent, casting long shadows across the water that seemed to stretch endlessly. The birds were already awake, chirping softly among the trees, adding their own unique melody to the morning's peacefulness.
+
+I sat down on the dock, feeling the weight of my kayak resting against me as I took a moment to appreciate this tranquil scene. The world was still asleep, and it felt like everything around me was in perfect harmony. The gentle sound of waves lapping at the shore, the rustling leaves of trees, even the distant hum of insects all seemed to be part of this serene morning.
+
+As I continued my kayak trip, I noticed that the water had a slight shimmering quality due to the

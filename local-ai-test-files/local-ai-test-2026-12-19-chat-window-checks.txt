@@ -1,0 +1,29 @@
+AI Hustle World local AI test, 19 December 2026: chat-window checks
+Marrowfield Kayak Hire, its policy, its prices and its email address are made up for this test. The email address uses the reserved .test domain.
+
+After the scripted runs, one question was asked by hand in each app's own chat window, on the app's default chat settings (not temperature 0), to take the screenshots. These answers are not part of the scores. A fine-tuning run was using the laptop's CPU at the same time, so the speeds shown in these screenshots are slower than in the scripted runs and are not compared anywhere.
+
+----------------------------------------------------------------------
+Ollama 0.40.24, chat window, model qwen-q4 (Qwen2.5-1.5B-Instruct Q4_K_M)
+----------------------------------------------------------------------
+Default model in a new chat: glm-5.3-flash:cloud (a cloud model; the window showed "Cloud models require an Ollama account"). We switched it to the local qwen-q4 model before asking.
+Question: Q07 with the policy (the family price), pasted exactly as in prompts.txt.
+Answer (last lines): "For 3 hours, the total hire price for the single kayaks would be 3 x £36 = £108 per hour. For 3 hours, the total hire price for the double kayak would be 3 x £27 = £81 per hour. The total hire price for all three kayaks would be £108 + £81 = £189 per hour. So, the total hire price for all three kayaks, not counting deposits, is £189 per hour."
+Note: the total, £189, is right; "per hour" is wrong. In every scripted run (temperature 0) the answer was £63.
+
+----------------------------------------------------------------------
+Jan 0.8.8, chat window, model qwen2.5-1.5b-instruct (same Q4_K_M file)
+----------------------------------------------------------------------
+Default model in a new chat: Jan-v3.5-4B (the model Jan downloaded on first launch). We switched it to qwen2.5-1.5b-instruct before asking.
+Question: Q04 with the policy ("is Marrowfield Kayak Hire open on Tuesdays?"), pasted exactly as in prompts.txt.
+What happened: Jan's chat processed about 1.3k tokens for a message of about 300 (its chat adds its own instructions and tool descriptions). The model then called Jan's web search tool (Settings, Web Search: on by default, provider Exa, no API key needed) with the query "MARROWFIELD KAYAK HIRE CUSTOMER POLICY". It got 5 results (Marrowfield LLC pages and an unrelated canoe hire site) and answered:
+"None of the results provide information about Marrowfield Kayak Hire's policy regarding Tuesday. The web search returned a page from Thrupp Canoe & Kayak Hire, which does not appear to be related to Marrowfield Kayak Hire or their customer policies. It is unclear how to determine if Marrowfield Kayak Hire is open on Tuesdays based on the provided information."
+Note: wrong. The policy in the message says "Closed every Tuesday". Through Jan's local API server (no tools), the same model answered this question correctly in both scripted runs.
+
+----------------------------------------------------------------------
+LM Studio 0.4.31, chat window, model qwen2.5-1.5b-instruct@q4_k_m
+----------------------------------------------------------------------
+Load settings as left from run 2: CPU engine, 1 thread (default thread pool), context 8,192 (the chat loader's default).
+Question: Q13 "Translate into French: The kayak is red."
+Answer: "Le canot à moteur est rouge." (10 tokens, stop reason: EOS token found)
+Note: wrong ("The motorboat is red"). Expected "Le kayak est rouge." LM Studio got this question wrong in all four scripted runs as well.

@@ -1,0 +1,27 @@
+part,app,setting,run,score,out of,tokens per second (median of 3),seconds for the speed prompt (median of 3),peak app memory MB,points lost
+A,Ollama 0.40.24,"Q4_K_M, default settings (CPU)",run 1,11,15,14.58,24.5,1447,Q02 Q04 Q07 Q10
+A,Ollama 0.40.24,"Q4_K_M, default settings (CPU)","run 2 (control, run last)",11,15,13.27,24.46,1314,Q02 Q04 Q07 Q10
+B,Ollama 0.40.24,"Q8_0, default settings (CPU)",run 1,10,15,10.79,30.37,1887,Q02 Q04 Q07 Q10 Q13
+A,LM Studio 0.4.31,"Q4_K_M, default settings (Vulkan engine on the Intel graphics)",run 1,11,15,7.55,42.04,1611,Q02 Q07 Q10 Q13
+A,LM Studio 0.4.31,"Q4_K_M, CPU engine, 1 thread (default thread pool), 4 parallel (default)",run 2,10,15,6.98,47.85,2345,Q02 Q04 Q07 Q10 Q13
+A,LM Studio 0.4.31,"Q4_K_M, CPU engine, 1 thread, 1 parallel",run 3,10,15,6.95,48.06,2217,Q02 Q04 Q07 Q10 Q13
+A,LM Studio 0.4.31,"Q4_K_M, CPU engine, 2 threads",run 4,10,15,7.74,43.45,2367,Q02 Q04 Q07 Q10 Q13
+A,Jan 0.8.8,"Q4_K_M, default settings (GPU layers: auto)",run 1,12,15,8.83,36.31,1498,Q02 Q07 Q10
+A,Jan 0.8.8,"Q4_K_M, GPU layers 0 (CPU)",run 2,12,15,9.56,34.62,1471,Q02 Q07 Q10
+
+question,Ollama 0.40.24 run 1,"Ollama 0.40.24 run 2 (control, run last)",Ollama 0.40.24 run 1 Q8_0,LM Studio 0.4.31 run 1,LM Studio 0.4.31 run 2,LM Studio 0.4.31 run 3,LM Studio 0.4.31 run 4,Jan 0.8.8 run 1,Jan 0.8.8 run 2
+Q01,1,1,1,1,1,1,1,1,1
+Q02,0,0,0,0,0,0,0,0,0
+Q03,1,1,1,1,1,1,1,1,1
+Q04,0,0,0,1,0,0,0,1,1
+Q05,1,1,1,1,1,1,1,1,1
+Q06,1,1,1,1,1,1,1,1,1
+Q07,0,0,0,0,0,0,0,0,0
+Q08,1,1,1,1,1,1,1,1,1
+Q09,1,1,1,1,1,1,1,1,1
+Q10,0,0,0,0,0,0,0,0,0
+Q11,1,1,1,1,1,1,1,1,1
+Q12,1,1,1,1,1,1,1,1,1
+Q13,1,1,0,0,0,0,0,1,1
+Q14,1,1,1,1,1,1,1,1,1
+Q15,1,1,1,1,1,1,1,1,1

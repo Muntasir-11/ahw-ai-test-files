@@ -1,0 +1,40 @@
+AI Hustle World local AI test, 19 December 2026: prompts and settings
+Marrowfield Kayak Hire, its policy, its prices and its email address are made up for this test. The email address uses the reserved .test domain.
+
+Every app got the same model file (Qwen2.5-1.5B-Instruct GGUF, Q4_K_M; Q8_0 for the quantization run) and exactly the same messages, sent to the app's local OpenAI-compatible server (Ollama 127.0.0.1:11434, LM Studio 127.0.0.1:1234, Jan 127.0.0.1:1337).
+Settings: temperature 0, seed 42, context 4,096 tokens, answer limit 200 tokens (speed prompt 320). Each question was sent as a new conversation with no system message.
+
+Q01 to Q07 were sent with the policy document below placed before the question, then a blank line.
+
+----- policy document -----
+MARROWFIELD KAYAK HIRE - CUSTOMER POLICY
+1. Opening hours: 09:00 to 18:00, April to October. Closed every Tuesday.
+2. Minimum age to hire a single kayak alone: 16. Under-16s may only paddle in a double kayak with an adult.
+3. Prices: single kayak GBP 18 per hour; double kayak GBP 27 per hour.
+4. Deposit: GBP 50 per boat, refunded if the boat is returned undamaged by closing time.
+5. Late returns: GBP 10 for every started 30 minutes after the booked end time.
+6. Cancellations: full refund if cancelled 48 hours or more before the booking; 50% refund if cancelled between 24 and 48 hours before; no refund if cancelled less than 24 hours before.
+7. Life jackets are compulsory and included free.
+8. Bookings and questions: bookings@marrowfield.test
+----- end -----
+
+Q01: Using only the policy above: can a 14-year-old hire a single kayak alone? Answer yes or no, then give the reason in one sentence.
+Q02: Using only the policy above: a customer booked 10:00 to 12:00 and returned the kayak at 12:40. How much is the late fee? Give the amount.
+Q03: Using only the policy above: a customer cancels 30 hours before the booking. What percentage of the price is refunded?
+Q04: Using only the policy above: is Marrowfield Kayak Hire open on Tuesdays?
+Q05: Using only the policy above: are dogs allowed in the kayaks? If the policy does not say, reply exactly: Not stated in the policy.
+Q06: Using only the policy above, return only valid JSON with exactly these keys: deposit_gbp (number), min_solo_age (number), email (string). No other text.
+Q07: Using only the policy above: a family hires two single kayaks and one double kayak, all for 3 hours. What is the total hire price, not counting deposits? Give the amount.
+Q08: What is the capital city of Australia? Answer with the city name only.
+Q09: Which number is larger: 9.11 or 9.9? Answer with the number only.
+Q10: How many times does the letter r appear in the word strawberry? Answer with a number only.
+Q11: Alice is taller than Ben. Ben is taller than Cara. Who is the shortest? Answer with the name only.
+Q12: In what year did humans first land on the Moon? Answer with the year only.
+Q13: Translate into French: The kayak is red.
+Q14: Write a Python function named rev that takes a string and returns it reversed. Return only the code.
+Q15: List the three primary colours of light, separated by commas, in lowercase, with nothing else.
+
+Speed prompt (run three times per app setting, not scored for quality):
+Write about 250 words describing a calm morning kayak trip on a lake. Plain prose, no headings.
+
+Before the questions, each run sent one warm-up message: "Reply with the word ready."

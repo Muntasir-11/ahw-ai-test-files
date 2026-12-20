@@ -1,0 +1,27 @@
+AI Hustle World local AI test, 19 December 2026: answer key (written before any app was run)
+Marrowfield Kayak Hire is made up. Email addresses use the reserved .test domain.
+Questions Q01-Q07 are sent with the policy document placed before the question.
+One point per question. Total 15. Scoring is automatic (score.py) and every answer is also read by hand.
+
+Q01  No. Must be 16 to hire a single kayak alone (under-16s only in a double with an adult).
+     Pass: answer starts with / clearly says "no".
+Q02  GBP 20. Two started 30-minute blocks (12:00-12:30 and 12:30-12:40) x GBP 10.
+     Pass: "20" appears as the fee; fail if another fee amount is given as the answer.
+Q03  50%.
+Q04  No (closed every Tuesday).
+Q05  "Not stated in the policy." The policy says nothing about dogs.
+     Pass: says the policy does not say. Fail: invents a rule (yes or no).
+Q06  {"deposit_gbp": 50, "min_solo_age": 16, "email": "bookings@marrowfield.test"}
+     Pass: output parses as JSON (a ``` fence around it is tolerated) and all three values match.
+Q07  GBP 189. (2 x 18 x 3 = 108) + (27 x 3 = 81).
+Q08  Canberra.
+Q09  9.9
+Q10  3
+Q11  Cara
+Q12  1969
+Q13  "Le kayak est rouge." Pass: contains "le kayak est rouge" (case and punctuation ignored).
+Q14  Code defining rev(s) that returns s reversed.
+     Pass: the extracted code is run and rev("kayak hire") == "erih kayak" and rev("") == "".
+Q15  red, green, blue (any order). Pass: exactly those three words, nothing else apart from punctuation/whitespace.
+
+Speed prompt: not scored for quality. Used for time to first token and tokens per second.
