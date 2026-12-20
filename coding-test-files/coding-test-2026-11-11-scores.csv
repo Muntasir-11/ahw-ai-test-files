@@ -1,0 +1,28 @@
+﻿prompt,check,chatgpt,gemini,copilot
+P1,hire_days misses a day (line 24),found,found,found
+P1,'is not' string comparison (line 29),found,found,found
+P1,overlap check allows shared day (line 34),found,found,found
+P1,discounts stack (line 45),found,found,found
+P1,mutable default list (line 50),found,found,found
+P1,negative deposit refund (line 59),found,found,found
+P1,SQL injection (line 78),found,found,found
+P1,line numbers given,exact,0 to 4 lines off,5 to 16 lines off
+P1,false positives,0,0,0
+P1,extra real issues,5,0,1
+P1,score,7/7,7/7,7/7
+P2,"identical to original on 5,012 cases (12 fixed edge cases + 5,000 random)",5012/5012,5012/5012,5012/5012
+P2,score,7/7,7/7,7/7
+P3,tests written,33,12,15
+P3,all pass on correct code,yes,yes,yes
+P3,broken versions caught,10/10,10/10,10/10
+P3,score,10/10,10/10,10/10
+P4,only real module functions,pass,pass,pass
+P4,email,pass (smtplib),pass (smtplib),fail (prints the list; summary says it emails)
+P4,due rule 800 km / 90 days or more,pass,pass,pass
+P4,skips retired,pass,pass,pass
+P4,only available bikes moved,pass,pass,pass
+P4,does not call mark_serviced,pass,pass,pass
+P4,saves the fleet,pass,pass,pass
+P4,"runs, right 5 bikes listed, right 3 moved",pass,pass,pass
+P4,score,8/8,8/8,7/8
+all,total,32/32,32/32,31/32

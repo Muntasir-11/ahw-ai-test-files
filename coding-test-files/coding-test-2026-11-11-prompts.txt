@@ -1,0 +1,25 @@
+﻿AI Hustle World coding test, 11 November 2026
+Tollerwick Cycle Hire, its code and its email addresses are made up for this test.
+In most chats the prompt started with a short label line (for example 'Code review').
+Tools: ChatGPT Plus, Gemini free, Microsoft Copilot free. One new chat per prompt per tool (12 chats). Python 3.12, standard library only (pytest for prompt 3).
+
+PROMPT 1: Code review
+Upload: booking.py
+
+Review this code before it goes live. List every bug or security problem: the line number, what goes wrong, and the fix. Don't list style preferences.
+
+PROMPT 2: Refactor
+Upload: invoice.py (new chat)
+
+Refactor this function so it's easier to read and maintain. Don't change what it does. Return the complete new invoice.py.
+
+PROMPT 3: Write tests
+Upload: late_fee.py (new chat)
+
+Write pytest tests for this function. Cover every rule in the docstring and the edge cases. Return one complete file, test_late_fee.py, that imports late_fee from late_fee.
+
+PROMPT 4: Use our internal module
+Upload: tollerwick_fleet.py (new chat)
+
+This is our internal Python module, tollerwick_fleet.py. Write a script, service_check.py, that we'll run every morning. It should load the fleet from fleet.csv, find every bike that is due a service (800 km or more, or 90 days or more since its last service), ignoring retired bikes, move any due bike that is currently "available" to "workshop", save the fleet, and email the list of due bikes to the workshop. Use the module's functions wherever possible. Return the complete script.
+
