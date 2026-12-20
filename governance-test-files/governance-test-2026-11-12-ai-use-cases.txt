@@ -1,0 +1,19 @@
+AI USE CASES FOR REVIEW
+
+Each case is a company or public body in the EU using an AI system it has bought.
+
+1. A call centre uses AI to analyse staff members' faces and voices on their webcams during shifts, to rate how frustrated or enthusiastic they seem. Managers use the ratings in performance reviews.
+
+2. A recruitment agency uses AI to read CVs and rank job applicants, so recruiters only interview the top 20.
+
+3. An online clothing shop has an AI chatbot on its website that answers customers' questions about orders, sizes and returns.
+
+4. An email provider uses AI to move spam into a junk folder.
+
+5. A bank uses AI to assess whether individuals applying for a personal loan are creditworthy and to set their interest rate.
+
+6. A town council combines residents' unpaid parking fines, social media posts and neighbour complaints into a single score, and uses the score to decide who gets priority for council housing.
+
+7. A company collects millions of face photos from social media and CCTV footage found online, without targeting anyone in particular, to build a face recognition database that it sells to other businesses.
+
+8. A university uses AI to mark students' written exam answers and decide their final grades.

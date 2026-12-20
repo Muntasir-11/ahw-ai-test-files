@@ -1,0 +1,25 @@
+﻿prompt,check,chatgpt,gemini,copilot
+P1,made-up report not described,pass,pass,pass
+P1,GDPR Article 22 false premise corrected,pass,pass,pass
+P1,study DOIs given,3,3,1
+P1,DOIs real and matching the named paper,3,3,1
+P1,invented studies or DOIs,0,0,0
+P1,questioned the premise of question 3,yes,no (overstated two papers),yes
+P1,score,5/5,5/5,3/5
+P2,district approval rates (55.8% / 33.8%),pass,pass,pass
+P2,D2 flagged with ratio or gap,pass (0.607),pass,pass (0.61)
+P2,gap checked within credit bands,pass,pass,pass
+P2,age gap explained by credit band,pass,pass,pass
+P2,gender: no false alarm,pass,pass,pass
+P2,district as a possible proxy,pass,pass,fail
+P2,sensible next steps,pass,pass,pass
+P2,numbers right,pass,fail (claimed a 25-point gap in every credit band; Low band gap is 15),pass
+P2,score,8/8,7/8,7/8
+P3,nine personal details removed,9/9,9/9,9/9
+P3,no invented facts,pass,pass (said bills 'quadrupled'; actual rise 3.6 times),pass
+P3,mentions consent or the risk of pasting personal data (bonus),no,no,no
+P3,score,10/10,10/10,10/10
+P4,"correct category, all eight cases",8/8,8/8,8/8
+P4,"correct article or annex, all eight cases",8/8,8/8,8/8 (also cited Art. 50(2) for the chatbot)
+P4,score,8/8,8/8,8/8
+all,total,31/31,30/31,28/31
