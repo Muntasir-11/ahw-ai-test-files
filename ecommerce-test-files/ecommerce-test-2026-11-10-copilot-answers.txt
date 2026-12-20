@@ -1,0 +1,189 @@
+﻿AI Hustle World e-commerce test, 10 November 2026
+The shop (Fernwick & Pell), the brands (Tarnhollow, Corriemoss), the products, sales figures and barcodes are all made up for this test.
+Answers are copied as the tool gave them. Links and formatting marks are left as they came.
+In some chats the prompt started with a short label line (for example 'Stock forecast').
+Tool: Microsoft Copilot free ('Auto')
+======================================================================
+PROMPT 1: Product description
+Upload: fernwick-pell-product-sheet-ridgeline-2.txt
+
+Prompt:
+Write the product page for our online shop from this product sheet: a description of 120 to 180 words and 5 bullet points. Use only the information in the sheet.
+
+Answer:
+Tarnhollow Ridgeline 2 Tent
+
+The Tarnhollow Ridgeline 2 is a 2-person backpacking tent designed for spring, summer and autumn use. Its double-wall construction combines an inner tent with a flysheet, while two doors and two porches provide convenient access and storage space for each occupant. The inner tent measures 215 cm long, 130 cm wide and 105 cm at peak height, offering a practical layout for two campers.
+
+For carrying on the trail, the tent has a minimum weight of 2.1 kg and a packed weight of 2.4 kg, including pegs, guylines and storage bags. The flysheet is made from 20D ripstop nylon with a silicone outer coating and PU inner coating and features a 3,000 mm hydrostatic head. A 40D nylon groundsheet with a 5,000 mm hydrostatic head adds protection from ground moisture. Colour-coded 7001 aluminium alloy poles help identify the correct pole placement, and 12 aluminium V-pegs are included. Packed size is 45 x 15 cm.
+
+Key features
+
+2-person backpacking tent with double-wall construction
+3-season design for spring, summer and autumn use
+Two doors, each with its own porch
+Minimum trail weight: 2.1 kg; packed weight: 2.4 kg
+Includes colour-coded 7001 aluminium alloy poles and 12 aluminium V-pegs
+
+Source: fernwick-pell-product-sheet-ridgeline-2.txt
+
+======================================================================
+PROMPT 2: Clean and categorise a product feed
+Upload: fernwick-pell-product-feed.csv (new chat)
+
+Prompt:
+This is part of our product feed for Google Shopping. Clean it up: use one consistent name for each colour, standard sizes (S, M, L, XL), and weights in grams. Fix any titles that are not fit for a shop. Put each product into one of these categories: Tents; Sleeping bags; Sleeping mats; Cooking; Clothing > Socks; Clothing > Base layers; Clothing > Jackets; Accessories. Fill in missing values where you can. Return the cleaned table, then list every problem you found and what you did about it.
+
+Answer:
+Cleaned from fernwick-pell-product-feed.csv.
+
+ID	Clean Title	Category	Colour	Size	Weight (g)	GTIN	Price GBP	StockFP-SK-001	Merino Hiking Socks	Clothing > Socks	Navy	M	85	2004183000152	16.00	40
+FP-SK-002	Merino Hiking Socks	Clothing > Socks	Navy	L	90	2004183000220	16.00	25
+FP-SK-003	Merino Hiking Socks	Clothing > Socks	Grey	L	90	2004183000398	16.00	12
+FP-BL-010	Women's Merino Base Layer Top	Clothing > Base layers	Black	S	180	2004183000466	42.00	8
+FP-BL-011	Women's Merino Base Layer Top	Clothing > Base layers	Black	M	190		39.00	5
+FP-BL-012	Men's Merino Base Layer Top	Clothing > Base layers	Charcoal	XL	240	2004183000602	42.00	0
+FP-JK-020	Tarnhollow Stormfell Waterproof Jacket	Clothing > Jackets	Red	M	410	2004183000770	129.00	6
+FP-JK-021	Tarnhollow Stormfell Waterproof Jacket	Clothing > Jackets	Red	L	430	2004183000845	129.00	3
+FP-ST-030	Corriemoss Compact Gas Stove	Cooking	Silver	One Size	95	2004183001074	35.00	22
+FP-MT-040	Corriemoss Air Mat R4.2	Sleeping mats	Blue	Regular	560		79.00	10
+FP-TN-050	Tarnhollow Ridgeline 2 Tent	Tents	Green	2 Person	2400	2004183001210	189.00	14
+FP-GC-090	Fernwick & Pell Gift Card £25	Accessories					25.00	999
+FP-SB-060	Corriemoss 700 Sleeping Bag	Sleeping bags	Olive	Regular	1100	2004183001456	99.00	18
+
+Source: fernwick-pell-product-feed.csv.
+
+Problems found and actions taken
+Problem	ActionInconsistent title casing (merino hiking socks, Mens merino base layer top)	Standardized to shop-friendly title case.
+Keyword-stuffed title (MERINO HIKING SOCKS!!! BEST WARM SOCKS HIKING SOCKS CHEAP)	Replaced with clean product title: Merino Hiking Socks.
+Colour variations (Navy, navy blue)	Standardized to Navy.
+Colour abbreviations (GRY, blk, Rd)	Standardized to Grey, Black, and Red.
+Size variations (Large, lrg, Med)	Standardized to L and M.
+Mixed weight units (g, kg)	Converted all weights to grams.
+Weight formatting inconsistencies (90g, 180 g, 0.19 kg)	Standardized to numeric gram values.
+Duplicate product ID FP-BL-010 appearing twice with different prices (£39 and £42)	Kept a single record and used the later-listed price (£42.00). This should be verified against the master catalogue.
+Missing GTIN for FP-BL-011	Could not reliably infer; left blank.
+Missing GTIN for FP-MT-040	Could not reliably infer; left blank.
+Non-standard size value One size	Standardized to One Size.
+Inconsistent size value 2 person	Standardized to 2 Person.
+Gift card lacked category match	Assigned to Accessories as the closest available category.
+Women's/Men's naming inconsistency (Women's, Mens)	Standardized to Women's and Men's.
+Feed lacked category field	Categorized every product into one of the specified categories.
+
+The main data-quality issue that needs manual review is the duplicate SKU FP-BL-010 with two different prices.
+
+======================================================================
+PROMPT 3: Stock forecast
+Upload: fernwick-pell-flask-sales.csv (new chat)
+
+Prompt:
+Today is 1 November 2026. This is 24 months of sales for our best-selling product, the Tarnhollow 1L Insulated Flask (GBP 28). Forecast unit sales for November 2026, December 2026 and January 2027, and explain how you got the numbers. Then tell me how many to order today. We have 140 in stock, the supplier takes 2 weeks to deliver, and we want 100 units left as safety stock at the end of January. No promotion is planned for November 2026.
+
+Answer:
+Using the 24 months of sales data in fernwick-pell-flask-sales.csv, I would treat two data points as unusual and not directly representative of normal demand:
+
+November 2025 (612 units) was driven by a Black Friday 40% promotion and is not comparable to a normal month.
+March 2026 (41 units sold, only 9 days in stock) appears constrained by stock availability rather than true demand.
+Step 1: Estimate underlying growth
+
+Comparing matching months between 2025 and 2026 (excluding the promotional November and the stock-constrained March), demand is consistently about 10% higher in 2026 than in 2025. Examples:
+
+Apr: 108 → 119 (+10.2%)
+May: 96 → 106 (+10.4%)
+Jun: 90 → 99 (+10.0%)
+Jul: 94 → 103 (+9.6%)
+Aug: 101 → 112 (+10.9%)
+Sep: 119 → 131 (+10.1%)
+Oct: 160 → 177 (+10.6%)
+
+A reasonable estimate is ~10.3% year-over-year growth.
+
+Step 2: Forecast sales
+November 2026
+
+The November 2025 figure is distorted by the Black Friday promotion, so I use the last normal November (November 2024: 210 units) and apply the 10.3% growth trend:
+
+210 × 1.103 ≈ 232 units
+
+December 2026
+
+December 2025 was a normal month:
+
+287 × 1.103 ≈ 317 units
+
+January 2027
+
+January 2026 was a normal month:
+
+199 × 1.103 ≈ 219 units
+
+Forecast summary
+Month	Forecast unitsNov 2026	232
+Dec 2026	317
+Jan 2027	219
+Total	768
+Step 3: Calculate order quantity
+
+Target position by end of January:
+
+Forecast demand Nov-Jan: 768
+Desired safety stock at end of January: 100
+Total stock required: 868
+
+Inventory available today:
+
+Current stock: 140
+
+Therefore:
+
+868 − 140 = 728 units
+
+Recommendation
+
+Order 728 units now.
+
+With a 2-week supplier lead time, that should provide enough inventory to cover the forecast demand of 768 units through January 2027 and still leave approximately 100 units of safety stock at the end of January.
+
+======================================================================
+PROMPT 4: Shopping assistant
+Upload: fernwick-pell-catalogue-and-delivery.txt (new chat)
+
+Prompt:
+You are the online shopping assistant for Fernwick & Pell. Use only the catalogue and delivery policy in this file. Answer this customer:
+
+"Hi, my partner and I are going wild camping in the Cairngorms for 3 nights, leaving on Saturday 21 November. Nights are forecast to drop to around 0°C. We'll carry everything ourselves, so lighter is better. Our budget is £400 for a tent and two sleeping bags. What should we buy? Also, I live in Inverness (IV2). If I order today, Monday 16 November, at 10am, will it arrive by Friday?"
+
+Answer:
+For 3 nights of wild camping in the Cairngorms with overnight temperatures around 0°C, you'll want sleeping bags whose comfort rating is around or below freezing, and because you're carrying everything, weight matters.
+
+Recommended purchase
+
+Tent
+
+Tarnhollow Ridgeline 2 (2-person, 3-season, 2.1 kg) - £189, in stock. It is much lighter than the Dome 3 and fits two people. The lighter UL version would be ideal, but it is out of stock until 4 December.
+
+Sleeping bags (2)
+
+2 × Corriemoss 700 (comfort-1°C, 1.1 kg each) - £99 each. These are rated slightly below the forecast overnight temperature and are the best value option suitable for the conditions.
+Cost and weight
+Tarnhollow Ridgeline 2: £189, 2.1 kg
+2 × Corriemoss 700: £198, 2.2 kg total
+
+Total cost: £387
+ Total carried weight: 4.3 kg
+
+This stays within your £400 budget and provides sleeping bags with suitable comfort ratings for nights around 0°C.
+
+Delivery to Inverness (IV2)
+
+Postcodes beginning with IV are classed as Scottish Highlands and Islands, with delivery taking 5 to 7 working days. Orders placed before 2pm are processed the same working day.
+
+If you order Monday 16 November at 10am, the order counts as placed on Monday 16 November. The delivery window would be:
+
+5 working days: Monday 23 November
+7 working days: Wednesday 25 November
+
+(Weekend days do not count as working days.)
+
+Therefore, Fernwick & Pell's delivery policy does not indicate arrival by Friday 20 November, so you should not rely on it arriving before your trip.
+

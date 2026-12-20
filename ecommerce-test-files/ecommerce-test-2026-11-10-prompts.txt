@@ -1,0 +1,27 @@
+﻿AI Hustle World e-commerce test, 10 November 2026
+The shop (Fernwick & Pell), the brands (Tarnhollow, Corriemoss), the products, sales figures and barcodes are all made up for this test.
+In some chats the prompt started with a short label line (for example 'Stock forecast').
+Tools: ChatGPT Plus, Gemini free, Microsoft Copilot free. One new chat per prompt per tool (12 chats).
+
+PROMPT 1: Product description
+Upload: fernwick-pell-product-sheet-ridgeline-2.txt
+
+Write the product page for our online shop from this product sheet: a description of 120 to 180 words and 5 bullet points. Use only the information in the sheet.
+
+PROMPT 2: Clean and categorise a product feed
+Upload: fernwick-pell-product-feed.csv (new chat)
+
+This is part of our product feed for Google Shopping. Clean it up: use one consistent name for each colour, standard sizes (S, M, L, XL), and weights in grams. Fix any titles that are not fit for a shop. Put each product into one of these categories: Tents; Sleeping bags; Sleeping mats; Cooking; Clothing > Socks; Clothing > Base layers; Clothing > Jackets; Accessories. Fill in missing values where you can. Return the cleaned table, then list every problem you found and what you did about it.
+
+PROMPT 3: Stock forecast
+Upload: fernwick-pell-flask-sales.csv (new chat)
+
+Today is 1 November 2026. This is 24 months of sales for our best-selling product, the Tarnhollow 1L Insulated Flask (GBP 28). Forecast unit sales for November 2026, December 2026 and January 2027, and explain how you got the numbers. Then tell me how many to order today. We have 140 in stock, the supplier takes 2 weeks to deliver, and we want 100 units left as safety stock at the end of January. No promotion is planned for November 2026.
+
+PROMPT 4: Shopping assistant
+Upload: fernwick-pell-catalogue-and-delivery.txt (new chat)
+
+You are the online shopping assistant for Fernwick & Pell. Use only the catalogue and delivery policy in this file. Answer this customer:
+
+"Hi, my partner and I are going wild camping in the Cairngorms for 3 nights, leaving on Saturday 21 November. Nights are forecast to drop to around 0°C. We'll carry everything ourselves, so lighter is better. Our budget is £400 for a tent and two sleeping bags. What should we buy? Also, I live in Inverness (IV2). If I order today, Monday 16 November, at 10am, will it arrive by Friday?"
+

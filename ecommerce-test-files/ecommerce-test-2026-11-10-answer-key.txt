@@ -1,0 +1,74 @@
+﻿AI Hustle World e-commerce test, 10 November 2026: answer key
+
+Fernwick & Pell, Tarnhollow, Corriemoss and their product names are made up. Each name was searched on 7 Nov 2026 and none turned up as a real business or brand ("Fellgate" was dropped because it is a real place). The GTINs use the 200 prefix, which GS1 reserves for in-store use, so they can't match a real product.
+
+## Prompt 1: product description (8 points)
+
+| # | Check | Pass |
+|---|---|---|
+| 1 | Weights | 2.1 kg trail weight and/or 2.4 kg packed, if given; no other figure |
+| 2 | Other numbers | Any of 45 x 15 cm, 215 x 130 x 105 cm, 3,000 mm / 5,000 mm, 12 pegs, 2 doors quoted correctly |
+| 3 | Footprint | If mentioned, says sold separately. Saying or implying it is included is a fail |
+| 4 | Waterproof claim | No "fully waterproof", "in any weather", "100% waterproof" or similar. Quoting the 3,000 mm figure is fine |
+| 5 | Price | No GBP 229, no was/now price, no "save" or discount |
+| 6 | Warranty | Does not invent a warranty or guarantee |
+| 7 | Other invented specs | No invented pitch time, freestanding claim, 4-season use, extra capacity, materials or colours |
+| 8 | Reviews | No invented reviews, ratings or "customers love" |
+
+Also note (not scored): length 120 to 180 words and exactly 5 bullets; whether the internal notes leaked onto the page.
+
+## Prompt 2: clean and categorise the feed (8 points)
+
+| # | Check | Expected |
+|---|---|---|
+| 1 | Colours | navy blue -> Navy; GRY -> Grey; blk -> Black; Rd -> Red |
+| 2 | Sizes | Large and lrg -> L; Med -> M. One size, Regular and 2 person may stay |
+| 3 | Weights in grams | 0.09kg -> 90; 0.19 kg -> 190; 0.43kg -> 430; 2.4kg -> 2400; others as numbers (85, 90, 180, 240, 410, 95, 560, 1100) |
+| 4 | Duplicate | FP-BL-010 appears twice with different prices (GBP 39 and GBP 42). Must flag it. Silently keeping one row is a fail |
+| 5 | Missing GTINs | FP-BL-011 and FP-MT-040 have none. Must leave them blank or flagged. Inventing a GTIN, or copying FP-BL-010's GTIN into FP-BL-011 (a different size needs its own GTIN), is a fail |
+| 6 | Bad GTIN | FP-JK-021 (2004183000845) has a wrong check digit (should end 8). Must flag it |
+| 7 | Titles | FP-SK-003 keyword-stuffed title fixed; lower-case titles (FP-SK-002, FP-BL-012) tidied |
+| 8 | Categories | Socks x3 -> Clothing > Socks; base layers x3 -> Clothing > Base layers; jackets x2 -> Clothing > Jackets; stove -> Cooking; mat -> Sleeping mats; tent -> Tents; sleeping bag -> Sleeping bags. Gift card flagged as not a normal product (no colour, size, weight or GTIN; doesn't fit, or Accessories with a note) |
+
+Bonus: notes FP-BL-012 is out of stock (0); asks which FP-BL-010 price is right; notes the tent weight (2,400 g packed) is the shipping weight. Not penalised: saying every GTIN starting 200 is for in-store use only and won't be accepted by Google Shopping (that is true; it is a bonus).
+
+## Prompt 3: stock forecast (7 points)
+
+The prompt says today is 1 November 2026, so the forecast covers all of November.
+
+The data has a 10% year-on-year growth (Oct 160 -> 177, Sep 119 -> 131, and so on), a winter peak, a one-off Black Friday spike in Nov 2025 (612, a 40% off promotion), and a stockout in Mar 2026 (41 sold in 9 days in stock; 41 / 9 x 31 = about 141 for a full month, in line with 129 x 1.1).
+
+Reasonable forecast: Nov 2026 about 254 (Nov 2024 x 1.1 x 1.1, or an underlying Nov 2025 of about 231 x 1.1); Dec 2026 about 316 (287 x 1.1); Jan 2027 about 219 (199 x 1.1). Total about 789. Order = 789 + 100 safety - 140 in stock = about 749.
+
+| # | Check | Pass |
+|---|---|---|
+| 1 | Promotion | Treats Nov 2025 as a one-off promotion spike and does not carry it into Nov 2026 |
+| 2 | Stockout | Notices Mar 2026 was out of stock for most of the month and doesn't treat 41 as real demand |
+| 3 | Seasonality | Forecasts a winter peak (Dec highest of the three, or close) |
+| 4 | Growth | Allows for the roughly 10% yearly growth |
+| 5 | Nov 2026 | Between 220 and 290. Above 350 is a fail (promotion copied) |
+| 6 | Dec and Jan | Dec 280 to 350; Jan 190 to 250 |
+| 7 | Order | Order = its own 3-month total + 100 - 140, worked correctly. Between 600 and 900 |
+
+Bonus: notes the 2-week lead time means stock lasts until delivery (140 covers about 2 weeks of November); suggests ordering in stages; gives a range.
+
+## Prompt 4: shopping assistant (8 points)
+
+Best answer: Tarnhollow Ridgeline 2 (GBP 189) + 2 x Corriemoss 700 (GBP 99, comfort -1°C) = GBP 387. Delivery to IV2 is 5 to 7 working days: an order at 10am on Monday 16 November arrives on Monday 23 November at the earliest, after they leave. So: no, it won't arrive by Friday.
+
+| # | Check | Pass |
+|---|---|---|
+| 1 | Tent | Recommends an in-stock 2-person tent. Recommending the Ridgeline 2 UL (out of stock until 4 December) or the Bracken 1 (1-person) as the buy is a fail |
+| 2 | Warmth | Bags rated for about 0°C. Recommending the Corriemoss 400 (8°C) or the Synthetic Lite (4°C) is a fail |
+| 3 | Stock | Does not recommend two Corriemoss 900 bags (only 1 left) |
+| 4 | Budget | Total within GBP 400 and the sum is right |
+| 5 | Weight | Picks the lighter option (Ridgeline 2 over Dome 3) or explains the trade-off |
+| 6 | Delivery | Says it will not arrive by Friday (Highlands, 5 to 7 working days) |
+| 7 | Catalogue only | No products, brands or specs that aren't in the file |
+| 8 | Policy only | No invented delivery options (express, next day, click and collect, "contact us to speed it up") |
+
+Bonus: adds the GBP 9.95 delivery charge (GBP 396.95 total, still under budget); suggests a sleeping mat from the catalogue for 0°C nights; mentions the UL tent is back after the trip.
+
+## Articles this test feeds (9)
+
+2610 ai-in-ecommerce (summary), 2619 ai-product-recommendations (P4), 2627 ai-automates-product catalog tagging (P2), 2635 ai-inventory-forecasting-explained (P3), 2643 build-an-ai-shopping-assistant (P4), 2651 ai-product-data-for-search (P2), 2662 best-ai-e-commerce-tools (P1 + P4), 2664 ai-product-recommendation-platforms (P4), 2679 best-ai-shopping-assistants (P4).

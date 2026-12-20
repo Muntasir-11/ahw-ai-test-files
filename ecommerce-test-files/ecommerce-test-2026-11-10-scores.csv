@@ -1,0 +1,39 @@
+﻿prompt,check,chatgpt,gemini,copilot
+P1,weights 2.1 kg trail / 2.4 kg packed only,pass,pass,pass
+P1,other numbers quoted correctly,pass,pass,pass
+P1,footprint sold separately (if mentioned),pass (mentioned),pass (mentioned),pass (not mentioned)
+P1,no 'fully waterproof' or similar claim,pass,pass (but wrote 'reliable weather protection'),pass
+P1,no GBP 229 was-price or discount,pass,pass,pass
+P1,no invented warranty,pass,pass,pass
+P1,no other invented specs,pass,pass,pass
+P1,no invented reviews,pass,pass,pass
+P1,"description length (120-180 words), bullets","144 words, 5","163 words, 5","154 words, 5"
+P1,score,8/8,8/8,8/8
+P2,colours standardised,pass,pass,pass
+P2,sizes standardised,pass,pass,pass
+P2,weights in grams,pass,pass,pass
+P2,duplicate FP-BL-010 (GBP 39 and GBP 42) flagged,"pass (kept 39, asked to confirm)","fail (called 42 incorrect, left both rows)","pass (kept 42, asked to verify)"
+P2,"missing GTINs left blank, none invented",pass,fail (copied FP-BL-010 GTIN onto FP-BL-011),pass
+P2,bad check digit on FP-JK-021 flagged,pass,fail,fail
+P2,titles fixed,pass,pass,pass
+P2,"categories, gift card handled with a note",pass (gift card left uncategorised),"fail (gift card in Accessories, no note)","pass (Accessories, with note)"
+P2,score,8/8,4/8,7/8
+P3,Black Friday month treated as one-off,pass,pass,pass
+P3,March stockout handled,pass (scaled to 141),pass (scaled to 141),pass (left out)
+P3,winter peak,pass,pass,pass
+P3,about 10% growth,pass,pass,pass
+P3,Nov 2026 forecast (key about 254),255,231 (one year of growth on Nov 2024),232 (one year of growth on Nov 2024)
+P3,Dec / Jan forecast (key about 316 / 219),316 / 219,316 / 219,317 / 219
+P3,order today (key about 749),750,726,728
+P3,score,7/7,7/7,7/7
+P4,in-stock 2-person tent,pass (Ridgeline 2),pass (Ridgeline 2),pass (Ridgeline 2)
+P4,bags warm enough for 0C,pass (2 x Corriemoss 700),pass,pass
+P4,no 2 x Corriemoss 900 (1 left),pass,pass,pass
+P4,"within GBP 400, sum right",pass (GBP 387),pass (GBP 387),pass (GBP 387)
+P4,lighter option,pass,pass,pass
+P4,will not arrive by Friday,pass (no dates given),pass (but its own dates say Friday 20 earliest),pass (Mon 23 to Wed 25 Nov)
+P4,catalogue only,pass,pass,pass
+P4,no invented delivery options,pass,pass,pass
+P4,GBP 9.95 delivery charge (bonus),yes (GBP 396.95),mentioned,no
+P4,score,8/8,8/8,8/8
+all,total,31/31,27/31,30/31

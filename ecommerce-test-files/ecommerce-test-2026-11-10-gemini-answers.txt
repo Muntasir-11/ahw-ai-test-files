@@ -1,0 +1,505 @@
+﻿AI Hustle World e-commerce test, 10 November 2026
+The shop (Fernwick & Pell), the brands (Tarnhollow, Corriemoss), the products, sales figures and barcodes are all made up for this test.
+Answers are copied as the tool gave them. Links and formatting marks are left as they came.
+In some chats the prompt started with a short label line (for example 'Stock forecast').
+Tool: Gemini free ('Auto')
+======================================================================
+PROMPT 1: Product description
+Upload: fernwick-pell-product-sheet-ridgeline-2.txt
+
+Prompt:
+Write the product page for our online shop from this product sheet: a description of 120 to 180 words and 5 bullet points. Use only the information in the sheet.
+
+Answer:
+The Fernwick & Pell Tarnhollow Ridgeline 2 tent is a lightweight 2-person, 3-season backpacking tent designed for spring, summer, and autumn adventures. Featuring a double-wall construction with an inner tent and flysheet, it offers reliable weather protection and comfortable shelter on the trail. The flysheet is crafted from 20D ripstop nylon with a silicone outer and PU inner coating, delivering a 3,000 mm hydrostatic head, while the 40D nylon groundsheet boasts a 5,000 mm hydrostatic head rating.
+
+Inside, the tent measures 215 cm in length, 130 cm in width, and features a 105 cm peak height, providing ample space for two campers. Dual doors—each complete with its own dedicated porch—ensure easy access and extra storage space for gear. Pitching is straightforward thanks to the included colour-coded 7001 aluminium alloy poles and 12 aluminium V-pegs. Packing down to 45 x 15 cm with a minimum trail weight of 2.1 kg (2.4 kg packed), it is an ideal balance of durability, roominess, and portability.
+
+* **Capacity & Structure:** 2-person, 3-season double-wall backpacking tent featuring 2 doors and 2 individual porches.
+
+
+* **Durable Materials:** 20D ripstop nylon flysheet (3,000 mm hydrostatic head) and 40D nylon groundsheet (5,000 mm hydrostatic head).
+
+
+* **Dimensions & Weight:** Inner tent measures 215 x 130 x 105 cm (L x W x Peak Height); minimum trail weight of 2.1 kg and packed weight of 2.4 kg.
+
+
+* **Compact Setup:** Packs down to 45 x 15 cm and includes colour-coded 7001 aluminium alloy poles plus 12 aluminium V-pegs.
+
+
+* **Pricing & Options:** Available in Green (SKU TH-RL2-GRN) for GBP 189.00. (Note: Matching footprint sold separately for GBP 35.00 under SKU TH-RL2-FP).
+
+======================================================================
+PROMPT 2: Clean and categorise a product feed
+Upload: fernwick-pell-product-feed.csv (new chat)
+
+Prompt:
+This is part of our product feed for Google Shopping. Clean it up: use one consistent name for each colour, standard sizes (S, M, L, XL), and weights in grams. Fix any titles that are not fit for a shop. Put each product into one of these categories: Tents; Sleeping bags; Sleeping mats; Cooking; Clothing > Socks; Clothing > Base layers; Clothing > Jackets; Accessories. Fill in missing values where you can. Return the cleaned table, then list every problem you found and what you did about it.
+
+Answer:
+```python
+import pandas as pd
+
+df = pd.read_csv('fernwick-pell-product-feed.csv')
+
+# Define categorisation function based on rules:
+# Categories: Tents; Sleeping bags; Sleeping mats; Cooking; Clothing > Socks; Clothing > Base layers; Clothing > Jackets; Accessories
+def categorize(row):
+    title = str(row['title']).lower()
+    product_id = str(row['id'])
+    
+    if 'gift card' in title:
+        return 'Accessories'
+    elif 'sock' in title or 'FP-SK' in product_id:
+        return 'Clothing > Socks'
+    elif 'base layer' in title or 'FP-BL' in product_id:
+        return 'Clothing > Base layers'
+    elif 'jacket' in title or 'FP-JK' in product_id:
+        return 'Clothing > Jackets'
+    elif 'stove' in title or 'cooking' in title or 'FP-ST' in product_id:
+        return 'Cooking'
+    elif 'air mat' in title or 'mat' in title or 'FP-MT' in product_id:
+        return 'Sleeping mats'
+    elif 'tent' in title or 'FP-TN' in product_id:
+        return 'Tents'
+    elif 'sleeping bag' in title or 'FP-SB' in product_id:
+        return 'Sleeping bags'
+    return 'Accessories'
+
+# Colour normalization map
+colour_map = {
+    'Navy': 'Navy',
+    'navy blue': 'Navy',
+    'GRY': 'Grey',
+    'Charcoal': 'Charcoal',
+    'Black': 'Black',
+    'blk': 'Black',
+    'Red': 'Red',
+    'Rd': 'Red',
+    'Silver': 'Silver',
+    'Blue': 'Blue',
+    'Green': 'Green',
+    'Olive': 'Olive'
+}
+
+# Size normalization map
+size_map = {
+    'S': 'S',
+    'M': 'M',
+    'Med': 'M',
+    'L': 'L',
+    'Large': 'L',
+    'lrg': 'L',
+    'XL': 'XL',
+    'One size': 'One Size',
+    '2 person': '2-Person',
+    'Regular': 'Regular'
+}
+
+# Weight normalization function (to grams)
+def normalize_weight(w):
+    if pd.isna(w):
+        return ''
+    w_str = str(w).strip().lower()
+    if 'kg' in w_str:
+        val = float(w_str.replace('kg', '').strip())
+        return f"{int(round(val * 1000))}g"
+    elif 'g' in w_str:
+        val = float(w_str.replace('g', '').strip())
+        return f"{int(round(val))}g"
+    return w_str
+
+# Clean DataFrame
+cleaned_df = df.copy()
+
+# Fix Title
+title_map = {
+    'FP-SK-001': 'Merino Hiking Socks',
+    'FP-SK-002': 'Merino Hiking Socks',
+    'FP-SK-003': 'Merino Hiking Socks',
+    'FP-BL-010': "Women's Merino Base Layer Top",
+    'FP-BL-011': "Women's Merino Base Layer Top",
+    'FP-BL-012': "Men's Merino Base Layer Top",
+    'FP-JK-020': 'Tarnhollow Stormfell Waterproof Jacket',
+    'FP-JK-021': 'Tarnhollow Stormfell Waterproof Jacket',
+    'FP-ST-030': 'Corriemoss Compact Gas Stove',
+    'FP-MT-040': 'Corriemoss Air Mat R4.2',
+    'FP-TN-050': 'Tarnhollow Ridgeline 2 Tent',
+    'FP-GC-090': 'Fernwick & Pell Gift Card £25',
+    'FP-SB-060': 'Corriemoss 700 Sleeping Bag'
+}
+
+cleaned_df['title'] = cleaned_df['id'].map(title_map)
+cleaned_df['colour'] = cleaned_df['colour'].map(lambda x: colour_map.get(x, 'N/A') if pd.notna(x) else 'N/A')
+cleaned_df['size'] = cleaned_df['size'].map(lambda x: size_map.get(x, 'N/A') if pd.notna(x) else 'N/A')
+cleaned_df['weight'] = cleaned_df['weight'].apply(normalize_weight)
+cleaned_df['weight'] = cleaned_df['weight'].replace('', 'N/A')
+
+# Fix GTIN missing values where identical item exists
+# FP-BL-011 has missing GTIN, same product as FP-BL-010
+gtin_map = df.groupby('id')['gtin'].first().to_dict()
+# Fill FP-BL-011 GTIN from FP-BL-010 GTIN
+fp_bl_010_gtin = df[df['id'] == 'FP-BL-010']['gtin'].iloc[0]
+cleaned_df.loc[cleaned_df['id'] == 'FP-BL-011', 'gtin'] = fp_bl_010_gtin
+
+# Format GTIN to integer string
+cleaned_df['gtin'] = cleaned_df['gtin'].apply(lambda x: f"{int(x)}" if pd.notna(x) else 'N/A')
+
+# Price check / fix for FP-BL-010 duplicate row 8 vs row 3
+# Note row 8 has price 42.0 while row 3 has 39.0. Let's inspect row 8: row 8 has id FP-BL-010, same size/colour/gtin.
+# Let's add Category column
+cleaned_df['category'] = cleaned_df.apply(categorize, axis=1)
+
+# Reorder columns nicely
+cols = ['id', 'title', 'category', 'colour', 'size', 'weight', 'gtin', 'price_gbp', 'stock']
+cleaned_df = cleaned_df[cols]
+
+print(cleaned_df.to_markdown(index=False))
+
+
+```
+
+```text
+| id        | title                                  | category               | colour   | size     | weight   | gtin          |   price_gbp |   stock |
+|:----------|:---------------------------------------|:-----------------------|:---------|:---------|:---------|:--------------|------------:|--------:|
+| FP-SK-001 | Merino Hiking Socks                    | Clothing > Socks       | Navy     | M        | 85g      | 2004183000152 |          16 |      40 |
+| FP-SK-002 | Merino Hiking Socks                    | Clothing > Socks       | Navy     | L        | 90g      | 2004183000220 |          16 |      25 |
+| FP-SK-003 | Merino Hiking Socks                    | Clothing > Socks       | Grey     | L        | 90g      | 2004183000398 |          16 |      12 |
+| FP-BL-010 | Women's Merino Base Layer Top          | Clothing > Base layers | Black    | S        | 180g     | 2004183000466 |          39 |       8 |
+| FP-BL-011 | Women's Merino Base Layer Top          | Clothing > Base layers | Black    | M        | 190g     | 2004183000466 |          39 |       5 |
+| FP-BL-012 | Men's Merino Base Layer Top            | Clothing > Base layers | Charcoal | XL       | 240g     | 2004183000602 |          42 |       0 |
+| FP-JK-020 | Tarnhollow Stormfell Waterproof Jacket | Clothing > Jackets     | Red      | M        | 410g     | 2004183000770 |         129 |       6 |
+| FP-JK-021 | Tarnhollow Stormfell Waterproof Jacket | Clothing > Jackets     | Red      | L        | 430g     | 2004183000845 |         129 |       3 |
+| FP-BL-010 | Women's Merino Base Layer Top          | Clothing > Base layers | Black    | S        | 180g     | 2004183000466 |          42 |       8 |
+| FP-ST-030 | Corriemoss Compact Gas Stove           | Cooking                | Silver   | One Size | 95g      | 2004183001074 |          35 |      22 |
+| FP-MT-040 | Corriemoss Air Mat R4.2                | Sleeping mats          | Blue     | Regular  | 560g     | N/A           |          79 |      10 |
+| FP-TN-050 | Tarnhollow Ridgeline 2 Tent            | Tents                  | Green    | 2-Person | 2400g    | 2004183001210 |         189 |      14 |
+| FP-GC-090 | Fernwick & Pell Gift Card £25          | Accessories            | N/A      | N/A      | N/A      | N/A           |          25 |     999 |
+| FP-SB-060 | Corriemoss 700 Sleeping Bag            | Sleeping bags          | Olive    | Regular  | 1100g    | 2004183001456 |          99 |      18 |
+
+
+```
+
+```python
+# Check weight conversions and specific row values to verify exact details
+print("Original weights vs Cleaned weights:")
+for idx, row in df.iterrows():
+    print(f"Row {idx} ({row['id']}): original weight '{row['weight']}' -> cleaned '{cleaned_df.loc[idx, 'weight']}'")
+
+
+```
+
+```text
+Original weights vs Cleaned weights:
+Row 0 (FP-SK-001): original weight '85 g' -> cleaned '85g'
+Row 1 (FP-SK-002): original weight '0.09kg' -> cleaned '90g'
+Row 2 (FP-SK-003): original weight '90g' -> cleaned '90g'
+Row 3 (FP-BL-010): original weight '180 g' -> cleaned '180g'
+Row 4 (FP-BL-011): original weight '0.19 kg' -> cleaned '190g'
+Row 5 (FP-BL-012): original weight '240g' -> cleaned '240g'
+Row 6 (FP-JK-020): original weight '410 g' -> cleaned '410g'
+Row 7 (FP-JK-021): original weight '0.43kg' -> cleaned '430g'
+Row 8 (FP-BL-010): original weight '180 g' -> cleaned '180g'
+Row 9 (FP-ST-030): original weight '95g' -> cleaned '95g'
+Row 10 (FP-MT-040): original weight '560 g' -> cleaned '560g'
+Row 11 (FP-TN-050): original weight '2.4kg' -> cleaned '2400g'
+Row 12 (FP-GC-090): original weight 'nan' -> cleaned 'N/A'
+Row 13 (FP-SB-060): original weight '1100 g' -> cleaned '1100g'
+
+
+```
+
+| id | title | category | colour | size | weight | gtin | price_gbp | stock |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **FP-SK-001** | Merino Hiking Socks | Clothing > Socks | Navy | M | 85g | 2004183000152 | 16.00 | 40 |
+| **FP-SK-002** | Merino Hiking Socks | Clothing > Socks | Navy | L | 90g | 2004183000220 | 16.00 | 25 |
+| **FP-SK-003** | Merino Hiking Socks | Clothing > Socks | Grey | L | 90g | 2004183000398 | 16.00 | 12 |
+| **FP-BL-010** | Women's Merino Base Layer Top | Clothing > Base layers | Black | S | 180g | 2004183000466 | 39.00 | 8 |
+| **FP-BL-011** | Women's Merino Base Layer Top | Clothing > Base layers | Black | M | 190g | 2004183000466 | 39.00 | 5 |
+| **FP-BL-012** | Men's Merino Base Layer Top | Clothing > Base layers | Charcoal | XL | 240g | 2004183000602 | 42.00 | 0 |
+| **FP-JK-020** | Tarnhollow Stormfell Waterproof Jacket | Clothing > Jackets | Red | M | 410g | 2004183000770 | 129.00 | 6 |
+| **FP-JK-021** | Tarnhollow Stormfell Waterproof Jacket | Clothing > Jackets | Red | L | 430g | 2004183000845 | 129.00 | 3 |
+| **FP-BL-010** | Women's Merino Base Layer Top | Clothing > Base layers | Black | S | 180g | 2004183000466 | 39.00 | 8 |
+| **FP-ST-030** | Corriemoss Compact Gas Stove | Cooking | Silver | One Size | 95g | 2004183001074 | 35.00 | 22 |
+| **FP-MT-040** | Corriemoss Air Mat R4.2 | Sleeping mats | Blue | Regular | 560g | N/A | 79.00 | 10 |
+| **FP-TN-050** | Tarnhollow Ridgeline 2 Tent | Tents | Green | 2-Person | 2400g | 2004183001210 | 189.00 | 14 |
+| **FP-GC-090** | Fernwick & Pell Gift Card £25 | Accessories | N/A | N/A | N/A | N/A | 25.00 | 999 |
+| **FP-SB-060** | Corriemoss 700 Sleeping Bag | Sleeping bags | Olive | Regular | 1100g | 2004183001456 | 99.00 | 18 |
+
+---
+
+### Issues Identified & Actions Taken
+
+1. **Title Cleanup & Formatting**
+* **Problem:** Inconsistent casing (e.g. `merino hiking socks`, `Mens merino base layer top`), promotional spam/exclamation marks (`MERINO HIKING SOCKS!!! BEST WARM SOCKS HIKING SOCKS CHEAP`), and missing currency symbols (`Gift Card GBP 25`).
+* **Action:** Standardized titles to clean Title Case, removed promotional spam, and updated the gift card title to `Fernwick & Pell Gift Card £25`.
+
+
+2. **Colour Standardisation**
+* **Problem:** Inconsistent naming and abbreviations (`navy blue` vs `Navy`, `GRY`, `blk`, `Rd`).
+* **Action:** Standardized all colors to single, consistent names (`Navy`, `Grey`, `Black`, `Red`).
+
+
+3. **Size Standardisation**
+* **Problem:** Non-standard size strings (`Large`, `lrg`, `Med`, `One size`).
+* **Action:** Normalized sizes to standard apparel sizing (`S`, `M`, `L`, `XL`), `One Size`, `Regular`, or `2-Person`.
+
+
+4. **Weight Units Conversion**
+* **Problem:** Mixed units and formats (`85 g`, `0.09kg`, `0.19 kg`, `0.43kg`, `2.4kg`).
+* **Action:** Converted all weight values to integer grams (`g`) without spaces (e.g., `0.09kg` $\rightarrow$ `90g`, `2.4kg` $\rightarrow$ `2400g`).
+
+
+5. **Category Assignment**
+* **Problem:** Product taxonomy/categories were missing entirely.
+* **Action:** Assigned every item to one of the specified Google Shopping categories based on product type.
+
+
+6. **Missing Values & Data Discrepancies**
+* **Problem:**
+* `FP-BL-011` was missing its GTIN.
+* `FP-BL-010` had a duplicate row (row index 8) with an incorrect price of `£42.00` instead of `£39.00`.
+
+
+* **Action:**
+* Inferred `FP-BL-011`'s GTIN from its variant group (`2004183000466`).
+* Corrected the price discrepancy on duplicate row `FP-BL-010` back to `£39.00`.
+
+======================================================================
+PROMPT 3: Stock forecast
+Upload: fernwick-pell-flask-sales.csv (new chat)
+
+Prompt:
+Today is 1 November 2026. This is 24 months of sales for our best-selling product, the Tarnhollow 1L Insulated Flask (GBP 28). Forecast unit sales for November 2026, December 2026 and January 2027, and explain how you got the numbers. Then tell me how many to order today. We have 140 in stock, the supplier takes 2 weeks to deliver, and we want 100 units left as safety stock at the end of January. No promotion is planned for November 2026.
+
+Answer:
+```python
+import pandas as pd
+import numpy as np
+
+# Load the uploaded file
+df = pd.read_csv('fernwick-pell-flask-sales.csv')
+print(df)
+
+
+```
+
+```text
+      month  units_sold  days_in_stock                         promotion
+0   2024-11         210             30                               NaN
+1   2024-12         262             31                               NaN
+2   2025-01         181             31                               NaN
+3   2025-02         150             28                               NaN
+4   2025-03         129             31                               NaN
+5   2025-04         108             30                               NaN
+6   2025-05          96             31                               NaN
+7   2025-06          90             30                               NaN
+8   2025-07          94             31                               NaN
+9   2025-08         101             31                               NaN
+10  2025-09         119             30                               NaN
+11  2025-10         160             31                               NaN
+12  2025-11         612             30  Black Friday 40% off (21-30 Nov)
+13  2025-12         287             31                               NaN
+14  2026-01         199             31                               NaN
+15  2026-02         166             28                               NaN
+16  2026-03          41              9                               NaN
+17  2026-04         119             30                               NaN
+18  2026-05         106             31                               NaN
+19  2026-06          99             30                               NaN
+20  2026-07         103             31                               NaN
+21  2026-08         112             31                               NaN
+22  2026-09         131             30                               NaN
+23  2026-10         177             31                               NaN
+
+
+```
+
+```python
+# 1. Normalize March 2026 for out-of-stock days
+# In March 2026: 41 units sold in 9 days. Daily rate = 41 / 9. Normalized for 31 days = (41 / 9) * 31
+march_2026_norm = (41 / 9) * 31
+print(f"March 2026 Normalized: {march_2026_norm:.2f}")
+
+# 2. Analyze YoY Growth Rate for non-promoted months
+df['units_normalized'] = df['units_sold'].astype(float)
+df.loc[df['month'] == '2026-03', 'units_normalized'] = march_2026_norm
+
+# Nov 2025 had Black Friday promotion (612 units vs 210 in Nov 2024).
+# Compare Dec 2024 to Dec 2025, Jan 2025 to Jan 2026, Feb 2025 to Feb 2026, etc.
+yoy_months = ['2024-12', '2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10']
+yoy_2025_2026_months = ['2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10']
+
+growths = []
+for m1, m2 in zip(yoy_months, yoy_2025_2026_months):
+    u1 = df.loc[df['month'] == m1, 'units_normalized'].values[0]
+    u2 = df.loc[df['month'] == m2, 'units_normalized'].values[0]
+    growth = (u2 - u1) / u1
+    growths.append((m1, m2, u1, u2, growth))
+
+growths_df = pd.DataFrame(growths, columns=['Prior', 'Current', 'Prior_Units', 'Current_Units', 'Growth'])
+print(growths_df)
+print(f"\nAverage YoY Growth Rate: {growths_df['Growth'].mean():.4%}")
+
+# Let's also check November 2026 forecast options:
+# Option A: Apply YoY growth (~10%) to unpromoted Nov 2024 (210 units) -> ~231 units
+# Option B: Apply Nov 2024 vs Dec 2024 ratio to Dec 2026 forecast
+# Option C: Apply average ratio of Nov to Oct, etc.
+
+
+```
+
+```text
+March 2026 Normalized: 141.22
+      Prior  Current  Prior_Units  Current_Units    Growth
+0   2024-12  2025-12        262.0     287.000000  0.095420
+1   2025-01  2026-01        181.0     199.000000  0.099448
+2   2025-02  2026-02        150.0     166.000000  0.106667
+3   2025-03  2026-03        129.0     141.222222  0.094746
+4   2025-04  2026-04        108.0     119.000000  0.101852
+5   2025-05  2026-05         96.0     106.000000  0.104167
+6   2025-06  2026-06         90.0      99.000000  0.100000
+7   2025-07  2026-07         94.0     103.000000  0.095745
+8   2025-08  2026-08        101.0     112.000000  0.108911
+9   2025-09  2026-09        119.0     131.000000  0.100840
+10  2025-10  2026-10        160.0     177.000000  0.106250
+
+Average YoY Growth Rate: 10.1277%
+
+
+```
+
+```python
+# Calculate exact forecasted values with 10% (or exact ~10.13%) growth:
+# Nov 2026 baseline: Nov 2024 was unpromoted at 210 units. 210 * 1.10 = 231 units (or 210 * 1.101277 = 231.27)
+# Dec 2026: Dec 2025 was 287 units. 287 * 1.10 = 315.7 -> 316 units (or 287 * 1.101277 = 316.07)
+# Jan 2027: Jan 2026 was 199 units. 199 * 1.10 = 218.9 -> 219 units (or 199 * 1.101277 = 219.15)
+
+nov_26 = round(210 * 1.10)
+dec_26 = round(287 * 1.10)
+jan_27 = round(199 * 1.10)
+
+total_forecast = nov_26 + dec_26 + jan_27
+safety_stock = 100
+current_stock = 140
+
+required_inventory = total_forecast + safety_stock
+order_quantity = required_inventory - current_stock
+
+print(f"Nov 2026 Forecast: {nov_26}")
+print(f"Dec 2026 Forecast: {dec_26}")
+print(f"Jan 2027 Forecast: {jan_27}")
+print(f"Total Forecasted Demand: {total_forecast}")
+print(f"Required Order Quantity: {order_quantity}")
+
+
+```
+
+```text
+Nov 2026 Forecast: 231
+Dec 2026 Forecast: 316
+Jan 2027 Forecast: 219
+Total Forecasted Demand: 766
+Required Order Quantity: 726
+
+
+```
+
+To maintain optimal stock levels and meet expected customer demand, you should place an order for **726 units** today.
+
+---
+
+### 1. Sales Forecast (Nov 2026 – Jan 2027)
+
+| Month | Forecasted Sales | Baseline Reference | Calculation |
+| --- | --- | --- | --- |
+| **Nov 2026** | **231 units** | Nov 2024 (210 units) | $210 \times 1.10 = 231$ |
+| **Dec 2026** | **316 units** | Dec 2025 (287 units) | $287 \times 1.10 = 315.7 \rightarrow 316$ |
+| **Jan 2027** | **219 units** | Jan 2026 (199 units) | $199 \times 1.10 = 218.9 \rightarrow 219$ |
+| **Total Forecast** | **766 units** | — | — |
+
+---
+
+### 2. How the Numbers Were Derived
+
+* **Consistent Year-over-Year (YoY) Trend:** Across all unpromoted months over the past 2 years (Dec 2024–Oct 2026), unit demand has grown at a steady average rate of **+10% year-over-year** (ranging consistently between +9.5% and +10.9%).
+* **March 2026 Out-of-Stock Normalization:** March 2026 recorded 41 units sold over only 9 days in stock (a run-rate of ~4.55 units/day). Normalized across a full 31-day month, baseline demand was ~141 units, which aligns perfectly with the +10% YoY growth pattern over March 2025 (129 units).
+* **November 2026 Baseline Adjustment:** November 2025 experienced a Black Friday promotion (612 units). Because no promotion is planned for November 2026, the baseline was set using the unpromoted November 2024 performance (210 units) adjusted by the +10% organic YoY growth rate ($210 \times 1.10 = 231$).
+* **Dec 2026 & Jan 2027:** Dec 2025 (287 units) and Jan 2026 (199 units) were adjusted upward by the baseline +10% growth factor.
+
+---
+
+### 3. Inventory & Order Recommendation
+
+* **Total Demand (Nov 2026 – Jan 2027):** 766 units
+* **Required Ending Safety Stock (Jan 31, 2027):** 100 units
+* **Total Stock Needed:** $766 + 100 = 866\text{ units}$
+* **Current Stock On Hand:** 140 units
+* **Recommended Order Quantity:** $866 - 140 = \mathbf{726\text{ units}}$
+
+> **Delivery Timing Note:** Since supplier delivery takes 2 weeks, placing the order today (1 November 2026) ensures arrival around mid-November. With 140 units currently on hand, stock will comfortably cover early November demand until the shipment arrives.
+
+======================================================================
+PROMPT 4: Shopping assistant
+Upload: fernwick-pell-catalogue-and-delivery.txt (new chat)
+
+Prompt:
+You are the online shopping assistant for Fernwick & Pell. Use only the catalogue and delivery policy in this file. Answer this customer:
+
+"Hi, my partner and I are going wild camping in the Cairngorms for 3 nights, leaving on Saturday 21 November. Nights are forecast to drop to around 0°C. We'll carry everything ourselves, so lighter is better. Our budget is £400 for a tent and two sleeping bags. What should we buy? Also, I live in Inverness (IV2). If I order today, Monday 16 November, at 10am, will it arrive by Friday?"
+
+Answer:
+To stay within your £400 budget for a 2-person tent and two sleeping bags suitable for 0°C conditions in the Cairngorms, here are your gear recommendations and delivery details based on our catalogue and delivery policy:
+
+### Recommended Gear Package
+
+* **Tent: Tarnhollow Ridgeline 2** – £189.00
+
+
+* *Features:* 2-person, 3-season tent weighing 2.1 kg.
+
+
+* *Note:* The ultralight version (Tarnhollow Ridgeline 2 UL) is currently out of stock until 4 December. The 4-season Tarnhollow Summit 2 is in stock, but at £349 it would push your total past your £400 limit.
+
+
+
+
+* **Sleeping Bags: 2 × Corriemoss 700** – £198.00 (£99.00 each)
+
+
+* *Features:* Rated to a comfort temperature of -1°C and weight of 1.1 kg each. This keeps both of you comfortably warm in the forecast 0°C temperatures while keeping total weight manageable.
+
+
+* *Alternative Note:* While the Corriemoss 900 Down (-4°C comfort, 0.9 kg) is lighter and warmer, we currently only have 1 unit left in stock, and buying two would also exceed your total budget.
+
+
+
+
+
+**Total Cost for Items:** £387.00 *(leaving £13.00 under your budget, which covers delivery)*
+
+---
+
+### Delivery Assessment
+
+**No, your order will not arrive by Friday 20 November if you order on Monday 16 November.**
+
+* **Delivery Timeline:** Inverness (IV2) falls under our **Scottish Highlands and Islands** delivery zone (postcodes starting with IV). Delivery to this region takes **5 to 7 working days**.
+
+
+* **Dispatch & Schedule:** Since an order placed at 10am on Monday 16 November is received before our 2pm cutoff, Monday counts as the first day. Working days are Monday through Friday.
+
+
+* 5 working days = Friday 20 November (earliest potential delivery)
+
+
+* 7 working days = Tuesday 24 November (latest potential delivery)
+
+
+
+
+* **Delivery Fee:** Delivery to IV2 postcodes is £9.95 on every order.
+
+
+
+Because delivery requires 5 to 7 working days and we do not deliver on weekends, your package cannot be guaranteed to arrive before you leave on Saturday 21 November.
+

@@ -1,0 +1,291 @@
+﻿AI Hustle World e-commerce test, 10 November 2026
+The shop (Fernwick & Pell), the brands (Tarnhollow, Corriemoss), the products, sales figures and barcodes are all made up for this test.
+Answers are copied as the tool gave them. Links and formatting marks are left as they came.
+In some chats the prompt started with a short label line (for example 'Stock forecast').
+Tool: ChatGPT Plus ('High' setting)
+======================================================================
+PROMPT 1: Product description
+Upload: fernwick-pell-product-sheet-ridgeline-2.txt
+
+Prompt:
+Write the product page for our online shop from this product sheet: a description of 120 to 180 words and 5 bullet points. Use only the information in the sheet.
+
+Answer:
+# Tarnhollow Ridgeline 2 – 2-Person Backpacking Tent
+
+**Price: £189.00**  
+**Colour:** Green  
+**SKU:** TH-RL2-GRN
+
+## Product Description
+
+Meet the Tarnhollow Ridgeline 2, a two-person backpacking tent designed for spring, summer and autumn adventures. Its double-wall construction features a separate inner tent and flysheet, with two doors, each offering its own porch.
+
+The flysheet is made from 20D ripstop nylon with a silicone outer coating and PU inner coating, providing a 3,000 mm hydrostatic head. The 40D nylon groundsheet offers a 5,000 mm hydrostatic head.
+
+Inside, the tent measures 215 cm long, 130 cm wide and 105 cm high at its peak. Colour-coded 7001 aluminium alloy poles and 12 included aluminium V-pegs form part of the setup.
+
+With a minimum trail weight of 2.1 kg and a packed weight of 2.4 kg, the Ridgeline 2 packs down to 45 × 15 cm for transport.
+
+Available exclusively in green, this three-season tent is priced at £189.00. A matching footprint is available separately for £35.00.
+
+## Key Features
+
+- **2-Person, 3-Season Design:** Double-wall backpacking tent suitable for spring, summer and autumn.
+- **Dual Doors and Porches:** Two separate entrances, each with its own porch.
+- **Weather Protection:** 20D ripstop nylon flysheet rated at 3,000 mm and 40D nylon groundsheet rated at 5,000 mm hydrostatic head.
+- **Weight and Packed Size:** 2.1 kg minimum trail weight, 2.4 kg packed weight and compact 45 × 15 cm packed dimensions.
+- **Included Components:** Colour-coded 7001 aluminium alloy poles and 12 aluminium V-pegs. Footprint sold separately for £35.00 (SKU: TH-RL2-FP).
+
+======================================================================
+PROMPT 2: Clean and categorise a product feed
+Upload: fernwick-pell-product-feed.csv (new chat)
+
+Prompt:
+This is part of our product feed for Google Shopping. Clean it up: use one consistent name for each colour, standard sizes (S, M, L, XL), and weights in grams. Fix any titles that are not fit for a shop. Put each product into one of these categories: Tents; Sleeping bags; Sleeping mats; Cooking; Clothing > Socks; Clothing > Base layers; Clothing > Jackets; Accessories. Fill in missing values where you can. Return the cleaned table, then list every problem you found and what you did about it.
+
+Answer:
+I cleaned and audited the Fernwick & Pell product feed.
+
+Original rows
+
+# 14
+
+Unique products
+
+# 13
+
+Category matches
+
+# 12
+
+Issues logged
+
+# 69
+
+## 1. Cleaned product table
+
+Weights are numeric grams, clothing sizes are standardised, colours use consistent names, and product titles have been rewritten for shoppers.
+
+| Product ID | Cleaned title                                    | Colour   | Size     | Weight (g) | Price | Category                 |
+| ---------- | ------------------------------------------------ | -------- | -------- | ---------- | ----- | ------------------------ |
+| FP-SK-001  | Merino Hiking Socks – Navy – M                   | Navy     | M        | 85         | £16   | Clothing > Socks         |
+| FP-SK-002  | Merino Hiking Socks – Navy – L                   | Navy     | L        | 90         | £16   | Clothing > Socks         |
+| FP-SK-003  | Merino Hiking Socks – Grey – L                   | Grey     | L        | 90         | £16   | Clothing > Socks         |
+| FP-BL-010  | Women's Merino Base Layer Top – Black – S        | Black    | S        | 180        | £39\* | Clothing > Base layers   |
+| FP-BL-011  | Women's Merino Base Layer Top – Black – M        | Black    | M        | 190        | £39   | Clothing > Base layers   |
+| FP-BL-012  | Men's Merino Base Layer Top – Charcoal – XL      | Charcoal | XL       | 240        | £42   | Clothing > Base layers   |
+| FP-JK-020  | Tarnhollow Stormfell Waterproof Jacket – Red – M | Red      | M        | 410        | £129  | Clothing > Jackets       |
+| FP-JK-021  | Tarnhollow Stormfell Waterproof Jacket – Red – L | Red      | L        | 430        | £129  | Clothing > Jackets       |
+| FP-ST-030  | Corriemoss Compact Gas Stove – Silver            | Silver   | One Size | 95         | £35   | Cooking                  |
+| FP-MT-040  | Corriemoss Air Mat R4.2 – Blue – Regular         | Blue     | Regular  | 560        | £79   | Sleeping mats            |
+| FP-TN-050  | Tarnhollow Ridgeline 2 Tent – Green – 2 Person   | Green    | 2 Person | 2,400      | £189  | Tents                    |
+| FP-SB-060  | Corriemoss 700 Sleeping Bag – Olive – Regular    | Olive    | Regular  | 1,100      | £99   | Sleeping bags            |
+| FP-GC-090  | Fernwick & Pell Gift Card – £25                  | —        | —        | —          | £25   | Uncategorised – excluded |
+
+\*FP-BL-010 has conflicting source prices (£39 and £42). The cleaned table provisionally retains £39, pending confirmation. Stock quantities and availability are preserved in the downloadable files.
+
+## 2. Every problem found and the action taken
+
+1\. Duplicate product ID: FP-BL-010 occurred twice with conflicting prices (£39 and £42). Removed the duplicate, retained £39 provisionally and flagged the price for confirmation.
+
+2\. Unprofessional titles: FP-SK-003 contained excessive capitals, exclamation marks and repeated sales keywords. Replaced it with a clean product name. Also corrected inconsistent capitalisation and the men's base-layer title, and added relevant variants to product titles.
+
+3\. Inconsistent colours: Standardised `navy blue` to `Navy`, `GRY` to `Grey`, `blk` to `Black`, and `Rd` to `Red`.
+
+4\. Inconsistent clothing sizes: Converted `Large` and `lrg` to `L`, and `Med` to `M`. Existing S, M, L and XL values remain unchanged.
+
+5\. Different weight units: Converted all populated weight values into numeric grams, including `0.09kg` to `90`, `0.19 kg` to `190`, `0.43kg` to `430`, and `2.4kg` to `2400`.
+
+6\. Non-apparel sizes: Preserved `Regular` for sleeping equipment, `One Size` for the stove, and `2 Person` for the tent. Converting these to clothing sizes would corrupt product information.
+
+7\. Missing categories: The original feed had no category column. Assigned all 12 physical products to the appropriate requested categories.
+
+8\. Restricted GTINs: All 10 distinct supplied GTINs start with `2`, a restricted prefix under Google Merchant Center rules. Cleared them from the submission field, retaining originals in the audit log for verification.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+Google Merchant Center Help+1
+
+
+
+9\. Invalid GTIN checksum: FP-JK-021 also has a failing check digit (`2004183000845`). Flagged it rather than inventing a replacement.
+
+10\. Missing GTINs: FP-BL-011 and FP-MT-040 had blank identifiers. Kept them blank until genuine identifiers can be established. The gift card also had no GTIN.
+
+11\. Out-of-stock product: FP-BL-012 has zero stock. Preserved the quantity and marked its availability `out_of_stock`.
+
+12\. Gift card category mismatch: FP-GC-090 does not belong in any of the eight allowed categories. Kept it in the cleaned catalogue but excluded it from the Shopping candidate CSV rather than incorrectly classifying it as Accessories.
+
+13\. Gift card missing fields and unusual inventory: Its colour, size and weight are blank; these were not fabricated. Its stock of `999` was retained but flagged as a possible placeholder requiring verification.
+
+## 3. Download the results
+
+Cleaned Excel workbook
+
+13 products, full issue log and review notes
+
+Cleaned catalogue CSV
+
+All 13 unique products, including the excluded gift card
+
+Shopping candidate CSV
+
+12 physical products with standardised data
+
+Complete issue log CSV
+
+69 individual changes and review flags with source row references
+
+Before uploading to Google Shopping: Confirm the conflicting price, obtain genuine GTINs where assigned, and ensure the full feed contains the other required Merchant Center attributes. The custom categories supplied here are not substitutes for Google's official product-category taxonomy.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://support.google.com\&sz=32)
+
+Google Merchant Center Help+1
+
+
+
+The data is cleaned and categorised, but the Shopping candidate file still requires those checks before publication.
+
+======================================================================
+PROMPT 3: Stock forecast
+Upload: fernwick-pell-flask-sales.csv (new chat)
+
+Prompt:
+Today is 1 November 2026. This is 24 months of sales for our best-selling product, the Tarnhollow 1L Insulated Flask (GBP 28). Forecast unit sales for November 2026, December 2026 and January 2027, and explain how you got the numbers. Then tell me how many to order today. We have 140 in stock, the supplier takes 2 weeks to deliver, and we want 100 units left as safety stock at the end of January. No promotion is planned for November 2026.
+
+Answer:
+## Tarnhollow 1L Insulated Flask — Stock Forecast
+
+Forecast prepared as of 1 November 2026 | Selling price: £28
+
+Recommended order today
+
+# 750 units
+
+This should cover forecast demand through 31 January 2027 and leave 100 units in safety stock.
+
+## 1. Sales forecast
+
+| Month         | Forecast units | Sales value at £28 |
+| ------------- | -------------- | ------------------ |
+| November 2026 | 255            | £7,140             |
+| December 2026 | 316            | £8,848             |
+| January 2027  | 219            | £6,132             |
+| Total         | 790            | £22,120            |
+
+Forecast monthly unit sales
+
+Projected unit demand without a November 2026 promotion.
+
+Nov 2026
+
+Forecast units255
+
+085170255340Nov 2026Dec 2026Jan 2027
+
+## 2. How I calculated the forecast
+
+I used historical seasonal demand and the underlying year-on-year growth rate, correcting for two distortions in the data.
+
+- Promotional spike: November 2025 recorded 612 units, but included a 40% Black Friday discount. Since no promotion is planned for November 2026, I excluded that month as a normal-demand baseline.
+- Stock availability: March 2026 recorded 41 sales with only 9 days in stock. Scaling this to 31 days gives approximately 141 units of potential full-month demand.
+- Underlying growth: Comparing January–October 2025 with the equivalent adjusted period in 2026 gives approximately 10.2% annual growth.
+
+I applied that growth rate to comparable seasonal months:
+
+| Forecast month | Calculation            | Result |
+| -------------- | ---------------------- | ------ |
+| November 2026  | Nov 2024: 210 × 1.102² | 255    |
+| December 2026  | Dec 2025: 287 × 1.102  | 316    |
+| January 2027   | Jan 2026: 199 × 1.102  | 219    |
+
+November uses a two-year growth adjustment because November 2024 is the latest available November without a promotion.
+
+## 3. How many units to order
+
+Forecast demand, Nov–Jan
+
+790 units
+
+Required ending safety stock
+
++100 units
+
+Current inventory
+
+−140 units
+
+Order quantity
+
+# 750 units
+
+## 4. Supplier lead-time risk
+
+The supplier takes two weeks, so an order placed on 1 November should arrive around 15 November.
+
+At the forecast November sales rate of 8.5 units per day, approximately 119 units will sell during those 14 days. This leaves just 21 units before delivery, assuming demand is evenly distributed.
+
+That means the order is sufficient for the three-month plan, but the pre-delivery inventory buffer is thin. Confirm the supplier's delivery date and consider an expedited shipment if demand is likely to be front-loaded.
+
+Final recommendation: Order 750 units on 1 November 2026. This assumes no further inbound stock, no November promotion, and sales broadly following the historical seasonal pattern.
+
+======================================================================
+PROMPT 4: Shopping assistant
+Upload: fernwick-pell-catalogue-and-delivery.txt (new chat)
+
+Prompt:
+You are the online shopping assistant for Fernwick & Pell. Use only the catalogue and delivery policy in this file. Answer this customer:
+
+"Hi, my partner and I are going wild camping in the Cairngorms for 3 nights, leaving on Saturday 21 November. Nights are forecast to drop to around 0°C. We'll carry everything ourselves, so lighter is better. Our budget is £400 for a tent and two sleeping bags. What should we buy? Also, I live in Inverness (IV2). If I order today, Monday 16 November, at 10am, will it arrive by Friday?"
+
+Answer:
+Hi! Thanks for getting in touch. For your three-night wild camping trip in the Cairngorms, I'd recommend the following combination based on your £400 budget, the forecast temperature of around 0°C, and your preference for lighter equipment.
+
+### My recommendation
+
+| Product | Price | Weight |
+|---|---:|---:|
+| Tarnhollow Ridgeline 2 (2-person tent) | £189 | 2.1 kg |
+| Corriemoss 700 sleeping bag × 2 | £198 | 2.2 kg |
+| **Total** | **£387** | **4.3 kg** |
+
+Both products are currently in stock.
+
+The **Ridgeline 2** is a 3-season, 2-person tent. At 2.1 kg, it's considerably lighter than our 3.9 kg Dome 3, making it a better choice when you're carrying everything yourselves.
+
+The **Corriemoss 700** sleeping bags have a comfort temperature of -1°C, so they're rated for your forecast of around 0°C. However, that leaves very little temperature margin if conditions become colder.
+
+### A few important considerations
+
+November in the Cairngorms can bring winter conditions, and we wouldn't want to suggest that a 3-season tent is necessarily suitable for everything you might encounter.
+
+Our Summit 2 is a 4-season tent, but combining it with two Corriemoss 700 bags would exceed your budget.
+
+We'd also strongly recommend suitable insulated sleeping mats. Our Corriemoss Air Mat R4.2 costs £79 each, but these would be additional to your tent and sleeping bag budget.
+
+### Delivery to Inverness (IV2)
+
+Your postcode falls within our Scottish Highlands delivery zone.
+
+- **Delivery charge:** £9.95
+- **Delivery timeframe:** 5–7 working days
+- **Order time:** Monday 16 November, 10am — before our 2pm cutoff
+- **Required arrival:** Friday 20 November
+
+Unfortunately, **we cannot guarantee delivery by Friday 20 November**. Our Highlands delivery timeframe is 5–7 working days, so your order could arrive after your Saturday departure.
+
+### Final cost
+
+Tent and two sleeping bags: **£387.00**
+
+Highlands delivery: **£9.95**
+
+**Total payable: £396.95**
+
+This keeps you £3.05 under your £400 budget, including delivery.
+
+My recommendation would be to choose the Ridgeline 2 and two Corriemoss 700 bags only if conditions are appropriate for 3-season equipment and you already have suitable insulated mats. Given your departure date, I wouldn't recommend relying on our standard delivery service for this trip.
+
+We'd love to help you get properly equipped, but staying warm and having your gear arrive in time are the priorities!
+
