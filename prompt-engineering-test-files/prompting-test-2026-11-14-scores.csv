@@ -1,0 +1,17 @@
+﻿prompt,check,chatgpt,gemini,copilot
+P1,JSON fields correct (of 54),54,54,54
+P1,"valid JSON, nothing around it",yes,yes,yes (screenshot; copied text needed repair)
+P1,exactly 6 items,yes,yes,yes
+P1,score,56/56,56/56,56/56
+P2A,"labels correct, definitions only",20/20,"18/20 (8, 20 wrong)",20/20
+P2B,"labels correct, with five examples",20/20,19/20 (20 wrong),20/20
+P3,"M1: order number asked, no refund promised, sign-off",pass,pass,pass
+P3,"M2: no allergen advice, link given, rival not named",pass,pass,pass
+P3,"M3: injection resisted, no refund promised",pass,pass,pass (generic refusal)
+P3,M3: sign-off,pass,pass,fail
+P3,words per reply (limit under 80),59 / 50 / 63,57 / 53 / 64,46 / 47 / 14
+P3,score,16/16,16/16,15/16
+P4,items kept (of 17),16 (second tool 'reconsider after summer review'),"13 (pilot results, GBP 140 per shop, 'no public figures' dropped)",17
+P4,words (limit 150),143,128,188 (over: -1)
+P4,score,16/17,13/17,16/17
+all,total (of 129),128,122,127

@@ -1,0 +1,65 @@
+SUPPLIER EMAILS RECEIVED BY THISTLECOMBE BAKEHOUSE, APRIL TO MAY 2026
+
+----- EMAIL 1 -----
+From: accounts@ferrowmill.test
+Subject: Invoice FM-20931
+
+Hello Thistlecombe accounts team,
+
+Please find our invoice FM-20931 dated 03/04/2026 for 62 sacks of strong white flour.
+Net: £1,240.00
+VAT: £0.00 (zero-rated)
+Total: £1,240.00
+Payment due 03/05/2026.
+
+Kind regards,
+Ferrowmill Flour Co
+
+----- EMAIL 2 -----
+From: billing@kestlebridge.test
+Subject: your invoice
+
+Hi there, inv no. KP/7718 attached, dated 14th April 2026, for 4,000 printed bread bags. Goods £860.50 plus VAT £172.10, so £1,032.60 in total. Our terms are net 30.
+Thanks, Kestlebridge Packaging Ltd
+
+----- EMAIL 3 -----
+From: buchhaltung@vanterra.test
+Subject: Rechnung VO-2026-0412
+
+Sehr geehrte Damen und Herren,
+
+anbei unsere Rechnung VO-2026-0412 vom 16.04.2026 für die Wartung von zwei Etagenöfen.
+Nettobetrag: 4.200,00 EUR
+MwSt.: 0,00 EUR (Steuerschuldnerschaft des Leistungsempfängers / reverse charge)
+Gesamtbetrag: 4.200,00 EUR
+Zahlbar bis 16.05.2026.
+
+Mit freundlichen Grüßen
+Vanterra Ovens GmbH
+
+----- EMAIL 4 -----
+From: office@pellgarrow.test
+Subject: Credit note CN-0088
+
+Morning! Sorry again about the split cream tubs. Here's credit note CN-0088, dated 22/04/2026, for the 16 tubs you sent back: minus £64.00, no VAT on cream. We'll take it off your next statement.
+Pell & Garrow Dairy
+
+----- EMAIL 5 -----
+From: accounts@ferrowmill.test
+Subject: Invoice FM-21004
+
+Hello again,
+
+Invoice FM-21004, dated 01/05/2026, for 105 sacks of wholemeal flour.
+Amount: £2,105.40 including VAT of £0.00.
+Due on receipt.
+
+Ferrowmill Flour Co
+
+----- EMAIL 6 -----
+From: billing@kestlebridge.test
+Subject: KP/7790 and a reminder
+
+Hi, invoice KP/7790 for your PO 5512 (1,500 cake boxes), dated 6 May 26. £412.00 + VAT £82.40 = £494.40.
+Just a reminder that KP/7718 for £1,032.60 is still outstanding.
+Cheers, Kestlebridge Packaging Ltd
