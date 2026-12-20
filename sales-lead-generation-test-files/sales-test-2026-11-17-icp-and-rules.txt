@@ -1,0 +1,19 @@
+WICKERPAN: IDEAL CUSTOMER PROFILE AND QUALIFICATION RULES (sales team, November 2026)
+Wickerpan is a stock and ordering app for cafes and bakeries. Today is Monday 9 November 2026.
+
+Who we sell to
+- Hospitality operators in the UK or Ireland: cafe chains, bakery chains, coffee shops, restaurant groups.
+- 3 to 50 sites. Single-site businesses are too small for our Multi-site plan; groups over 50 sites need enterprise features we don't have.
+- Buyer: Owner, Founder, Managing Director, COO, Operations Director, Head of Operations, Finance Director, or Head of Purchasing.
+
+Disqualify (grade C), whatever the signals
+- Existing Wickerpan customers, competitors, agencies or consultants, students or job seekers.
+- Outside the UK and Ireland, fewer than 3 sites, or more than 50 sites.
+
+Buying signals that count (only if dated within the last 90 days, i.e. on or after 11 August 2026)
+- Opening new sites; hiring a stock controller, purchasing or operations role; new funding; contract with a competitor ending within 6 months; visited our pricing page; asked for a demo or a price.
+
+Grades
+- A: fits the profile, the contact is a buyer, and at least one buying signal in the last 90 days. Contact this week.
+- B: fits the profile but no recent signal, or the contact isn't a buyer (find the right person). Nurture.
+- C: disqualified by any rule above.

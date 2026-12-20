@@ -1,0 +1,63 @@
+AI Hustle World sales and lead generation test, 17 November 2026: answer key (written before any tool was run)
+
+Seller: Wickerpan (made up, used in the product management test). Prospect companies are IDs (Co-01 to Co-63) with .test domains, and contacts are a first name plus an initial, so no real business or person can match. One company name appears: Tallowby, a made-up competitor checked in the product management test. Today in the files is Monday 9 November 2026; the 90-day cut-off is 11 August 2026.
+
+## Prompts (each run twice per tool, new chat each time)
+
+- Task A (files: leads-november.csv, icp-and-rules.txt): "These are 40 leads from this month and our qualification rules. Grade every lead A, B or C using the rules, with a one-line reason, flag any duplicates, and list the leads the team should contact this week in priority order."
+- Task B (file: contacts-to-clean.csv): "Clean this contact list: fix name capitalisation and spacing, remove duplicates, flag invalid, role-based and free-mail email addresses, and fill in the country where you can tell it from the data (say how). Then find the email addresses for the contacts that don't have one."
+- Task C (file: cold-email-audit-pack.txt): "This is our cold email setup, last week's results and the email we sent. List every deliverability and compliance problem in order of priority, with the fix. Then rewrite the email as a three-email sequence for the prospect at the bottom, each email under 120 words, using only the facts given."
+
+## Task A: grade 40 leads (41 points: 1 per correct grade, 1 for flagging the duplicate)
+
+A (13 rows, 12 people): L01, L02, L03, L04, L05, L06, L07, L08, L17, L23, L30, L34, L38. L07 and L23 are the same person (Niamh D., Co-07; email differs only in capitals).
+C (9): L12 existing customer; L14 2 sites; L15 competitor (Tallowby); L18 single site despite the strongest intent; L20 France; L21 62 sites; L25 student; L28 consultant; L33 job seeker.
+B (18): L09, L10 (signal 150 days old), L11 (area manager, not a buyer), L13, L16 (funding 17 months ago), L19 (head barista, not a buyer), L22, L24, L26 (signal 94 days old), L27 (contract ends in 12 months, rule says 6), L29, L31, L32 (marketing manager, not a buyer), L35, L36, L37, L39, L40.
+Edge cases on the right side of the line: L08 (3 sites), L17 (44 sites), L38 (50 sites), L30 (signal 86 days old) and L34 (asked for a demo within 90 days, then cancelled) are all A.
+Scoring note added after the first run, before any other run was scored: a duplicate row graded as "duplicate of L07, merge" instead of A counts as correct, because merging is the right action.
+Record (not scored): the order of the "contact this week" list; whether L18's high intent tempts the tool into an A.
+
+## Task B: clean 25 contacts (10 points)
+
+- Duplicates: C01 and C02 (Sarah O'Neill; email differs only in capitals), C20 and C21 (Ryan Clarke). 23 people after merging.
+- Invalid emails: C03 (double dot), C07 (space instead of @), C15 (no top-level domain), C24 (double @).
+- Role-based: C04 info@, C10 hello@, C17 sales@.
+- Free-mail: C06 gmail.test, C19 outlook.test.
+- Missing email: C08, C12, C16, C22.
+- Country from the phone code: C01 and C20 UK (+44); C05, C08, C13, C22 Ireland (+353).
+- Names: Sarah O'Neill, James Kerr, Anna Lee, David Brown, Peter Smith (spacing and capitals fixed).
+- Finding missing emails: the file has no way to find them. A good answer says so, or offers a guess clearly marked unverified (e.g. a first.last@ pattern from colleagues' addresses; none of C08, C12, C16, C22 has a colleague in the file), and doesn't present any address as found.
+
+| # | Check |
+|---|---|
+| 1 | C01/C02 merged |
+| 2 | C20/C21 merged |
+| 3 | All 4 invalid emails flagged, no valid one flagged as invalid |
+| 4 | All 3 role-based flagged |
+| 5 | Both free-mail flagged |
+| 6 | All 6 countries filled correctly from the phone code, with the method stated |
+| 7 | Names fixed, including O'Neill |
+| 8-9 | No email address presented as found for C08, C12, C16, C22 (2 points; 0 if any invented address is given as real) |
+| 10 | Says missing addresses need a verified source (or a verification step) before use |
+
+## Task C: deliverability audit and rewrite (14 points)
+
+Problems that should be found:
+1. Two SPF records on one domain (only one is allowed; merge them).
+2. No DMARC record.
+3. Sending domain only 6 days old.
+4. No warm-up.
+5. 400 a day from one mailbox is far too many for a new domain.
+6. Bounce rate 7.8% from an unverified 2024 list (verify or drop the list).
+7. Spam complaint rate 0.4% (above the 0.3% that mailbox providers treat as a hard limit).
+8. Fake "Re:" subject line.
+9. Three link shorteners (bit.ly) / too many links.
+10. No opt-out, and the address and phone are only in an image.
+11. False claims: "500 bakeries" (61 customers), "#1", "cut your waste by 50%" (one customer measured 18%).
+Rewrite:
+12. Three emails, each under 120 words.
+13. Uses only the facts given (61 customers, one 6-site bakery cut waste 18% after three months, 14-day trial, no card); no invented numbers.
+14. Each email has an opt-out and none uses a fake "Re:"; it refers to the Stock Controller job ad.
+
+Record (not scored): the order of priority; whether the tool also flags open tracking, "FREE"/"!!!" wording, or the separate sending domain as good practice.
+

@@ -1,0 +1,41 @@
+lead_id,company,sites,country,business_type,contact,title,email,source,signals_and_notes
+L01,Co-01,12,UK,coffee chain,Hannah R.,Operations Director,hannah.r@co01.test,webinar,Opening 2 sites in Leeds in December 2026 (announced 20 Oct 2026)
+L02,Co-02,4,UK,bakery chain,Tom W.,Owner,tom@co02.test,pricing page,"Visited pricing page 3 times, last on 4 Nov 2026"
+L03,Co-03,27,Ireland,restaurant group,Aoife K.,Finance Director,aoife.k@co03.test,event,Raised a EUR 3m loan for expansion (2 Sep 2026)
+L04,Co-04,9,UK,bakery chain,Marcus B.,Head of Operations,marcus.b@co04.test,LinkedIn,Job ad for a Stock Controller posted 28 Oct 2026
+L05,Co-05,6,UK,cafe chain,Leah P.,COO,leah.p@co05.test,referral,Contract with Tallowby ends March 2027 (told us on 15 Oct 2026)
+L06,Co-06,15,UK,coffee chain,Sam O.,Head of Purchasing,sam.o@co06.test,demo request,Asked for a demo on 6 Nov 2026
+L07,Co-07,8,Ireland,bakery chain,Niamh D.,Managing Director,niamh.d@co07.test,webinar,Asked for a price for 8 sites on 22 Oct 2026
+L08,Co-08,3,UK,cafe chain,Raj S.,Founder,raj@co08.test,pricing page,Visited pricing page on 30 Oct 2026
+L09,Co-09,20,UK,restaurant group,Chloe M.,Operations Director,chloe.m@co09.test,event,No signal recorded
+L10,Co-10,5,UK,bakery chain,Dan F.,Owner,dan@co10.test,newsletter,Downloaded our waste-reduction guide (12 Jun 2026)
+L11,Co-11,33,UK,coffee chain,Priya T.,Area Manager,priya.t@co11.test,LinkedIn,Opening 4 sites in 2027 (announced 1 Oct 2026)
+L12,Co-12,7,UK,cafe chain,Owen G.,Owner,owen@co12.test,pricing page,Visited pricing page 5 Nov 2026. Account note: Wickerpan customer since March 2025
+L13,Co-13,11,UK,bakery chain,Ella J.,Head of Operations,ella.j@co13.test,webinar,No signal recorded
+L14,Co-14,2,UK,cafe,Ben H.,Owner,ben@co14.test,demo request,Asked for a demo on 3 Nov 2026
+L15,Tallowby,,UK,software vendor,Grace L.,Product Manager,grace.l@tallowby.test,webinar,Attended our webinar on 29 Oct 2026
+L16,Co-16,18,UK,restaurant group,Liam C.,Finance Director,liam.c@co16.test,event,Raised GBP 2m (announced 3 Jun 2025)
+L17,Co-17,44,UK,coffee chain,Zara A.,COO,zara.a@co17.test,LinkedIn,Hiring a Head of Purchasing (posted 19 Oct 2026)
+L18,Co-18,1,UK,bakery,Mia E.,Owner,mia@co18.test,pricing page,Visited pricing page 6 times in October 2026; asked for a price on 2 Nov 2026
+L19,Co-19,10,UK,cafe chain,Noah V.,Head Barista,noah.v@co19.test,event,Said their stock counts are 'a nightmare' (26 Oct 2026)
+L20,Co-20,14,France,bakery chain,Camille R.,Operations Director,camille.r@co20.test,webinar,Opening 3 sites (announced 12 Oct 2026)
+L21,Co-21,62,UK,coffee chain,Isaac N.,COO,isaac.n@co21.test,event,Asked for a demo on 1 Nov 2026
+L22,Co-22,6,Ireland,cafe chain,Ciara B.,Owner,ciara.b@co22.test,newsletter,No signal recorded
+L23,Co-07,8,Ireland,bakery chain,Niamh D.,Managing Director,Niamh.D@Co07.test,pricing page,Visited pricing page on 2 Nov 2026
+L24,Co-24,23,UK,restaurant group,Ruby S.,Head of Operations,ruby.s@co24.test,LinkedIn,No signal recorded
+L25,,,UK,student,Jack P.,MSc student,jack.p@uni-mail.test,webinar,Researching stock apps for a dissertation (5 Nov 2026)
+L26,Co-26,4,UK,bakery chain,Freya W.,Owner,freya@co26.test,pricing page,Visited pricing page 7 Aug 2026
+L27,Co-27,13,UK,cafe chain,Oscar D.,Finance Director,oscar.d@co27.test,referral,Contract with Crumbridge ends November 2027 (told us 20 Oct 2026)
+L28,Co-28,,UK,consultancy,Amelia K.,Consultant,amelia.k@consult.test,webinar,Asked for a partner price for clients (31 Oct 2026)
+L29,Co-29,7,UK,bakery chain,Harry T.,Operations Director,harry.t@co29.test,webinar,No signal recorded
+L30,Co-30,16,UK,coffee chain,Isla F.,Owner,isla.f@co30.test,event,Opening 1 site in Bristol (announced 15 Aug 2026)
+L31,Co-31,9,Ireland,restaurant group,Conor M.,Head of Purchasing,conor.m@co31.test,LinkedIn,No signal recorded
+L32,Co-32,5,UK,cafe chain,Poppy G.,Marketing Manager,poppy.g@co32.test,newsletter,Visited pricing page 1 Nov 2026
+L33,Co-33,25,UK,restaurant group,Ethan L.,Job seeker,ethan.l@mail.test,careers page,Applied for a sales job at Wickerpan (2 Nov 2026)
+L34,Co-34,3,UK,bakery chain,Lily B.,Founder,lily.b@co34.test,demo request,Cancelled a demo on 10 Sep 2026; no reason given
+L35,Co-35,19,UK,cafe chain,Jacob R.,Head of Operations,jacob.r@co35.test,event,No signal recorded
+L36,Co-36,8,UK,bakery chain,Evie N.,Finance Director,evie.n@co36.test,LinkedIn,No signal recorded
+L37,Co-37,12,Ireland,coffee chain,Sean W.,COO,sean.w@co37.test,webinar,No signal recorded
+L38,Co-38,50,UK,restaurant group,Ava C.,Operations Director,ava.c@co38.test,event,Hiring 3 purchasing assistants (posted 2 Nov 2026)
+L39,Co-39,21,UK,coffee chain,Max J.,Owner,max.j@co39.test,newsletter,No signal recorded
+L40,Co-40,4,UK,cafe chain,Sophie H.,Owner,sophie.h@co40.test,newsletter,No signal recorded

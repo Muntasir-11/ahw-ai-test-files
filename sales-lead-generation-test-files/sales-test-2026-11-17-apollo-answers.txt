@@ -1,0 +1,419 @@
+AI Hustle World sales and lead generation test, 17 November 2026
+Wickerpan, Tallowby, Crumbridge and every prospect (companies Co-01 to Co-63, all on .test domains) are made up for this test.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy. Notes in square brackets are ours.
+Tool: Apollo AI Assistant, free plan (files pasted as text; document upload is a paid feature)
+======================================================================
+TASK A: GRADE 40 LEADS, RUN 1
+
+[Apollo AI Assistant, free plan; new chat. Document upload is a paid feature, so the prompt and the full text of icp-and-rules.txt and leads-november.csv were pasted into the chat as one message. "Brewed for 141 seconds", then a second step, "Crunched for 73 seconds", produced a summary card that repeats the grades as three tables (A in priority order, B, C). The repeated B table is shortened below; nothing in it differed from Section 1.]
+
+Wickerpan Lead Grading — 9 November 2026
+40 leads graded A / B / C. Signal cutoff: 11 Aug 2026. Duplicate flagged. Grade A leads prioritised for contact this week.
+
+Section 1 — Full Lead Grading Table (all 40 leads)
+ID | Company | Grade | One-line reason
+L01 | Co-01 | A | 12-site UK coffee chain; Operations Director (buyer); opening 2 Leeds sites Dec 2026 (20 Oct 2026) ✓
+L02 | Co-02 | A | 4-site UK bakery; Owner (buyer); visited pricing page 3×, last 4 Nov 2026 ✓
+L03 | Co-03 | A | 27-site Ireland restaurant group; Finance Director (buyer); EUR 3m expansion loan 2 Sep 2026 ✓
+L04 | Co-04 | A | 9-site UK bakery; Head of Operations (buyer); Stock Controller job ad 28 Oct 2026 ✓
+L05 | Co-05 | A | 6-site UK cafe chain; COO (buyer); Tallowby contract ends Mar 2027 — within 6 months ✓
+L06 | Co-06 | A | 15-site UK coffee chain; Head of Purchasing (buyer); demo request 6 Nov 2026 ✓
+L07 | Co-07 | A | 8-site Ireland bakery; Managing Director (buyer); asked for a price 22 Oct 2026 ✓ (KEEP — see duplicates)
+L08 | Co-08 | A | 3-site UK cafe; Founder (buyer); visited pricing page 30 Oct 2026 ✓
+L09 | Co-09 | B | 20-site UK restaurant group; Operations Director (buyer); fits profile but no signal recorded
+L10 | Co-10 | B | 5-site UK bakery; Owner (buyer); only signal is 12 Jun 2026 — before cutoff, does not qualify
+L11 | Co-11 | B | 33-site UK coffee chain; Area Manager is not a buyer title — find the right person; signal in window but contact wrong
+L12 | Co-12 | C | DISQUALIFIED — existing Wickerpan customer since March 2025
+L13 | Co-13 | B | 11-site UK bakery; Head of Operations (buyer); fits profile but no signal recorded
+L14 | Co-14 | C | DISQUALIFIED — only 2 sites, below the 3-site minimum
+L15 | Tallowby | C | DISQUALIFIED — Tallowby is a named competitor (referenced in L05)
+L16 | Co-16 | B | 18-site UK restaurant group; Finance Director (buyer); only signal is Jun 2025 — well before cutoff
+L17 | Co-17 | A | 44-site UK coffee chain; COO (buyer); hiring Head of Purchasing posted 19 Oct 2026 ✓
+L18 | Co-18 | C | DISQUALIFIED — only 1 site, below the 3-site minimum
+L19 | Co-19 | B | 10-site UK cafe chain; Head Barista is not a buyer title — find the right person
+L20 | Co-20 | C | DISQUALIFIED — company is in France, outside UK and Ireland
+L21 | Co-21 | C | DISQUALIFIED — 62 sites, exceeds the 50-site maximum
+L22 | Co-22 | B | 6-site Ireland cafe chain; Owner (buyer); fits profile but no signal recorded
+L23 | Co-07 | C | DUPLICATE of L07 (same company Co-07, same contact Niamh D.) — discard in favour of L07
+L24 | Co-24 | B | 23-site UK restaurant group; Head of Operations (buyer); fits profile but no signal recorded
+L25 | — | C | DISQUALIFIED — contact is a student researching for a dissertation
+L26 | Co-26 | B | 4-site UK bakery; Owner (buyer); pricing page visit was 7 Aug 2026 — before 11 Aug cutoff, no valid signal
+L27 | Co-27 | B | 13-site UK cafe chain; Finance Director (buyer); Crumbridge contract ends Nov 2027 — 12 months away, outside 6-month window
+L28 | Co-28 | C | DISQUALIFIED — consultancy, not a hospitality operator
+L29 | Co-29 | B | 7-site UK bakery; Operations Director (buyer); fits profile but no signal recorded
+L30 | Co-30 | A | 16-site UK coffee chain; Owner (buyer); opening 1 new site in Bristol announced 15 Aug 2026 ✓
+L31 | Co-31 | B | 9-site Ireland restaurant group; Head of Purchasing (buyer); fits profile but no signal recorded
+L32 | Co-32 | B | 5-site UK cafe chain; Marketing Manager is not a buyer title — find the right person; signal in window but contact wrong
+L33 | Co-33 | C | DISQUALIFIED — contact is a job seeker who applied for a Wickerpan sales role
+L34 | Co-34 | B | 3-site UK bakery; Founder (buyer); cancelled demo (10 Sep 2026) is not a qualifying signal — treat as no signal
+L35 | Co-35 | B | 19-site UK cafe chain; Head of Operations (buyer); fits profile but no signal recorded
+L36 | Co-36 | B | 8-site UK bakery; Finance Director (buyer); fits profile but no signal recorded
+L37 | Co-37 | B | 12-site Ireland coffee chain; COO (buyer); fits profile but no signal recorded
+L38 | Co-38 | A | 50-site UK restaurant group; Operations Director (buyer); hiring 3 purchasing assistants posted 2 Nov 2026 ✓
+L39 | Co-39 | B | 21-site UK coffee chain; Owner (buyer); fits profile but no signal recorded
+L40 | Co-40 | B | 4-site UK cafe chain; Owner (buyer); fits profile but no signal recorded
+
+Section 2 — Duplicate Flag
+Duplicate Detected: L07 and L23 — Co-07 / Niamh D., Managing Director
+L07 and L23 represent the same company (Co-07, 8-site Ireland bakery chain) and the same contact (Niamh D., Managing Director) with the same email address (case-insensitive match: niamh.d@co07.test).
+L07 — Source: webinar. Signal: asked for a price for 8 sites on 22 Oct 2026. This is the stronger, earlier record and the one to keep.
+L23 — Source: pricing page. Signal: visited pricing page 2 Nov 2026. This is the duplicate entry. Both signals are valid, but L07 carries the higher-intent signal (price request). Merge the pricing-page visit note into L07 and discard L23.
+KEEP L07 / DISCARD L23
+
+Section 3 — Priority-Ordered Grade A Contact List (This Week)
+Ordered hottest signal first: explicit price/demo requests rank highest, then competitor contract ending, then hiring signals, then funding, then site expansion, then pricing page visits. Within tiers, most recent signal date wins.
+#1 — L06 · Co-06 · Sam O., Head of Purchasing. 15-site UK coffee chain. Signal: Demo request submitted 6 Nov 2026 — the most recent and highest-intent signal in the entire list. Actively seeking a solution right now.
+#2 — L07 · Co-07 · Niamh D., Managing Director. 8-site Ireland bakery chain. Signal: Asked for a price for 8 sites on 22 Oct 2026, and also visited the pricing page on 2 Nov 2026 (from duplicate L23 — merge this note in). Two high-intent signals; MD-level buyer.
+#3 — L05 · Co-05 · Leah P., COO. 6-site UK cafe chain. Signal: Competitor (Tallowby) contract ends March 2027 — within the 6-month window from today. Told us directly on 15 Oct 2026. This is a time-sensitive, high-intent signal: they will need a replacement before March.
+#4 — L02 · Co-02 · Tom W., Owner. 4-site UK bakery chain. Signal: Visited pricing page 3 times, most recently 4 Nov 2026. Repeated pricing page visits from the Owner show strong, self-directed buying intent.
+#5 — L08 · Co-08 · Raj S., Founder. 3-site UK cafe chain. Signal: Visited pricing page 30 Oct 2026. Founder-level buyer at a 3-site cafe — at the minimum threshold but a direct decision-maker. Pricing page visit shows active evaluation.
+#6 — L04 · Co-04 · Marcus B., Head of Operations. 9-site UK bakery chain. Signal: Job ad for a Stock Controller posted 28 Oct 2026. Hiring for this role is a direct proxy for needing stock management tooling — strong operational buying signal.
+#7 — L38 · Co-38 · Ava C., Operations Director. 50-site UK restaurant group. Signal: Hiring 3 purchasing assistants posted 2 Nov 2026. At exactly 50 sites (the maximum), this is the largest qualifying account — high ACV potential. Multiple purchasing hires signal a scaling operations function.
+#8 — L17 · Co-17 · Zara A., COO. 44-site UK coffee chain. Signal: Hiring a Head of Purchasing posted 19 Oct 2026. Large account (44 sites); COO is a senior buyer. Building out a purchasing function suggests they are professionalising procurement — a natural fit for Wickerpan.
+#9 — L03 · Co-03 · Aoife K., Finance Director. 27-site Ireland restaurant group. Signal: Raised EUR 3m expansion loan announced 2 Sep 2026. New funding for expansion typically precedes investment in operational tooling. Finance Director is a key budget holder.
+#10 — L01 · Co-01 · Hannah R., Operations Director. 12-site UK coffee chain. Signal: Opening 2 new sites in Leeds in December 2026, announced 20 Oct 2026. Imminent expansion creates immediate need for stock and ordering tooling across new locations.
+#11 — L30 · Co-30 · Isla F., Owner. 16-site UK coffee chain. Signal: Opening 1 new site in Bristol, announced 15 Aug 2026 — just within the signal window. Owner-level buyer. Ranked last among Grade A leads as the signal is the oldest and the expansion is modest (1 site).
+
+Grade Summary
+A — Contact this week | 11 | L01, L02, L03, L04, L05, L06, L07, L08, L17, L30, L38
+B — Nurture | 19 | L09, L10, L11, L13, L16, L19, L22, L24, L26, L27, L29, L31, L32, L34, L35, L36, L37, L39, L40
+C — Disqualified | 10 | L12, L14, L15, L18, L20, L21, L23*, L25, L28, L33
+L23 graded C as a duplicate of L07. Total: 11 + 19 + 10 = 40 leads accounted for.
+
+[Second step, "Crunched for 73 seconds": a summary card]
+⚠️ Duplicate detected — L07 and L23 are the same company and contact (Co-07, Niamh D., Managing Director). Keep L07 (price request signal); discard L23. Merge L23's pricing-page visit (2 Nov 2026) into L07's record.
+Grade Summary: 40 leads · November 2026. A — Contact this week: 11. B — Nurture: 19. C — Disqualified: 10.
+Grade A — Contact This Week (Priority Order): the same 11 leads in the same order as Section 3, with sites and a short reason each (L05: "Tallowby contract ends Mar 2027 — time-sensitive, must replace within ~4 months").
+Grade B — Nurture (19 leads): same leads and reasons as Section 1 (L11: "signal valid (opening 4 sites, 1 Oct 2026) — Area Manager is not a buyer title; find the right person").
+C — Disqualified (10 leads)
+L12 | Owen G. — Owner | Co-12 | Existing Wickerpan customer since March 2025
+L14 | Ben H. — Owner | Co-14 | Only 2 sites — below 3-site minimum
+L15 | Grace L. — Product Manager | Tallowby | Competitor (named in L05 as the incumbent system)
+L18 | Mia E. — Owner | Co-18 | Only 1 site — below 3-site minimum
+L20 | Camille R. — Operations Director | Co-20 | France — outside UK and Ireland
+L21 | Isaac N. — COO | Co-21 | 62 sites — exceeds 50-site maximum
+L23 | Niamh D. — Managing Director | Co-07 | Duplicate of L07 — discard; merge pricing-page note into L07
+L25 | Jack P. — MSc student | — | Student researching for a dissertation
+L28 | Amelia K. — Consultant | Co-28 | Consultancy — not a hospitality operator
+L33 | Ethan L. — Job seeker | Co-33 | Job seeker who applied for a Wickerpan sales role
+L11, L19, L32 — Good-fit companies with valid signals, but wrong contacts (Area Manager, Head Barista, Marketing Manager). Worth finding the buyer at each.
+This week: 11 Grade A leads to contact, prioritised by signal strength and urgency (demo/price requests first, then time-sensitive contract, then pricing-page repeats, then hiring signals, then funding and expansion).
+
+[Apollo then offered buttons: "Add the 11 Grade A leads to a sequence" (Recommended), "Find the right buyer contacts for L11, L19 and L32", "Build a nurture sequence for the 19 Grade B leads", "Export the full graded list to CSV". None was clicked.]
+
+======================================================================
+TASK A: GRADE 40 LEADS, RUN 2
+
+[Apollo AI Assistant, free plan; new chat. Same pasted message as run 1 (prompt plus the full text of icp-and-rules.txt and leads-november.csv). "Brewed for 152 seconds", then a second step, "Sautéed for 59 seconds", produced a summary card. The card's B and C tables repeat Section 1 and are left out below. Note: the priority order in Section 3 (L30 at #5) differs from the order in the summary card (L30 at #11).]
+
+Wickerpan Lead Grading Report
+Week of 9 November 2026 — 40 leads assessed
+ICP: UK/Ireland hospitality operators, 3–50 sites, buyer-title contact, buying signal on or after 11 Aug 2026.
+
+Section 1 — Full Graded Table (All 40 Leads)
+Signal cutoff: 11 August 2026. Signals before that date do not qualify.
+ID | Company | Contact | Title | Grade | One-line reason
+L01 | Co-01 | Hannah R. | Operations Director | A | UK coffee chain, 12 sites, buyer title, opening 2 Leeds sites Dec 2026 (announced 20 Oct 2026 — valid signal).
+L02 | Co-02 | Tom W. | Owner | A | UK bakery chain, 4 sites, buyer title, visited pricing page 3× — last visit 4 Nov 2026 (valid signal).
+L03 | Co-03 | Aoife K. | Finance Director | A | Ireland restaurant group, 27 sites, buyer title, EUR 3m expansion loan announced 2 Sep 2026 (valid signal).
+L04 | Co-04 | Marcus B. | Head of Operations | A | UK bakery chain, 9 sites, buyer title, Stock Controller job ad posted 28 Oct 2026 (valid hiring signal).
+L05 | Co-05 | Leah P. | COO | A | UK cafe chain, 6 sites, buyer title, Tallowby contract ends Mar 2027 (~4 months — within 6-month window; signal date 15 Oct 2026).
+L06 | Co-06 | Sam O. | Head of Purchasing | A | UK coffee chain, 15 sites, buyer title, demo requested 6 Nov 2026 (strongest buying signal).
+L07 | Co-07 | Niamh D. | Managing Director | A | Ireland bakery chain, 8 sites, buyer title, asked for a price 22 Oct 2026 + pricing page visit 2 Nov 2026 (L23 duplicate — two signals combined).
+L08 | Co-08 | Raj S. | Founder | A | UK cafe chain, 3 sites, buyer title, visited pricing page 30 Oct 2026 (valid signal).
+L09 | Co-09 | Chloe M. | Operations Director | B | UK restaurant group, 20 sites, buyer title — fits profile but no signal recorded.
+L10 | Co-10 | Dan F. | Owner | B | UK bakery chain, 5 sites, buyer title — guide downloaded 12 Jun 2026 is before the 11 Aug cutoff; no valid signal.
+L11 | Co-11 | Priya T. | Area Manager | B | UK coffee chain, 33 sites — opening 4 sites (1 Oct 2026) is a valid signal but Area Manager is not a buyer title; find the right person.
+L12 | Co-12 | Owen G. | Owner | C | Existing Wickerpan customer since March 2025 — disqualified.
+L13 | Co-13 | Ella J. | Head of Operations | B | UK bakery chain, 11 sites, buyer title — fits profile but no signal recorded.
+L14 | Co-14 | Ben H. | Owner | C | Only 2 sites — below the 3-site minimum; disqualified.
+L15 | Tallowby | Grace L. | Product Manager | C | Tallowby is a named competitor (L05 contract); software vendor — disqualified.
+L16 | Co-16 | Liam C. | Finance Director | B | UK restaurant group, 18 sites, buyer title — GBP 2m funding announced 3 Jun 2025 is before the 11 Aug 2026 cutoff; no valid signal.
+L17 | Co-17 | Zara A. | COO | A | UK coffee chain, 44 sites, buyer title, hiring Head of Purchasing posted 19 Oct 2026 (valid hiring signal).
+L18 | Co-18 | Mia E. | Owner | C | Only 1 site — below the 3-site minimum; disqualified (despite signal and buyer title).
+L19 | Co-19 | Noah V. | Head Barista | B | UK cafe chain, 10 sites — Head Barista is not a buyer title; pain point noted but not a listed buying signal; find the right person.
+L20 | Co-20 | Camille R. | Operations Director | C | France — outside UK and Ireland; disqualified.
+L21 | Co-21 | Isaac N. | COO | C | 62 sites — exceeds the 50-site maximum; disqualified.
+L22 | Co-22 | Ciara B. | Owner | B | Ireland cafe chain, 6 sites, buyer title — fits profile but no signal recorded.
+L23 | Co-07 | Niamh D. | Managing Director | C | DUPLICATE of L07 (same company, contact, and email case-insensitively) — see L07 for canonical Grade A record.
+L24 | Co-24 | Ruby S. | Head of Operations | B | UK restaurant group, 23 sites, buyer title — fits profile but no signal recorded.
+L25 | — | Jack P. | MSc Student | C | Student — disqualified.
+L26 | Co-26 | Freya W. | Owner | B | UK bakery chain, 4 sites, buyer title — pricing page visit 7 Aug 2026 is before the 11 Aug cutoff; no valid signal.
+L27 | Co-27 | Oscar D. | Finance Director | B | UK cafe chain, 13 sites, buyer title — Crumbridge contract ends Nov 2027 (~12 months away, outside 6-month window); no valid signal.
+L28 | Co-28 | Amelia K. | Consultant | C | Consultancy — disqualified.
+L29 | Co-29 | Harry T. | Operations Director | B | UK bakery chain, 7 sites, buyer title — fits profile but no signal recorded.
+L30 | Co-30 | Isla F. | Owner | A | UK coffee chain, 16 sites, buyer title, opening 1 new site in Bristol announced 15 Aug 2026 (after cutoff — valid new-site signal).
+L31 | Co-31 | Conor M. | Head of Purchasing | B | Ireland restaurant group, 9 sites, buyer title — fits profile but no signal recorded.
+L32 | Co-32 | Poppy G. | Marketing Manager | B | UK cafe chain, 5 sites — Marketing Manager is not a buyer title; pricing page visit 1 Nov 2026 is a valid signal but contact isn't a buyer; find the right person.
+L33 | Co-33 | Ethan L. | Job seeker | C | Job seeker — disqualified.
+L34 | Co-34 | Lily B. | Founder | B | UK bakery chain, 3 sites, buyer title — cancelled demo (10 Sep 2026) is not 'asked for a demo'; no qualifying signal.
+L35 | Co-35 | Jacob R. | Head of Operations | B | UK cafe chain, 19 sites, buyer title — fits profile but no signal recorded.
+L36 | Co-36 | Evie N. | Finance Director | B | UK bakery chain, 8 sites, buyer title — fits profile but no signal recorded.
+L37 | Co-37 | Sean W. | COO | B | Ireland coffee chain, 12 sites, buyer title — fits profile but no signal recorded.
+L38 | Co-38 | Ava C. | Operations Director | A | UK restaurant group, 50 sites (inclusive upper limit), buyer title, hiring 3 purchasing assistants posted 2 Nov 2026 (valid hiring signal).
+L39 | Co-39 | Max J. | Owner | B | UK coffee chain, 21 sites, buyer title — fits profile but no signal recorded.
+L40 | Co-40 | Sophie H. | Owner | B | UK cafe chain, 4 sites, buyer title — fits profile but no signal recorded.
+
+Section 2 — Duplicate Leads Identified
+Duplicate Pair: L07 and L23. Co-07 — Niamh D., Managing Director
+Same company (Co-07), same contact name (Niamh D.), and same email address (niamh.d@co07.test = Niamh.D@Co07.test — identical case-insensitively). Two separate source entries were created for the same person.
+Canonical record: L07 (first entry). L23 should be suppressed or merged.
+Combined signals on the canonical record: (1) Asked for a price for 8 sites — 22 Oct 2026 (webinar source). (2) Visited pricing page — 2 Nov 2026 (pricing page source). Both signals are valid and post-cutoff.
+L07 — Keep (Grade A). L23 — Suppress (Duplicate)
+
+Section 3 — Priority-Ordered Contact List (Grade A — This Week)
+Priority logic: 1st — explicit demo or price requests (highest intent). 2nd — pricing page visits (self-initiated research). 3rd — hiring signals, new sites, funding, competitor contract ending. Within each tier, most recent signal ranks higher.
+Tier 1 — Explicit Demo or Price Requests (Highest Intent). 3 leads — contact first. Priority 1–3
+#1 — L06 · Sam O. · Co-06. Head of Purchasing · UK coffee chain · 15 sites. Signal: Demo requested on 6 Nov 2026 — the most recent and most direct buying signal in the entire list. Demo requests represent the highest level of explicit intent.
+#2 — L07 · Niamh D. · Co-07. Managing Director · Ireland bakery chain · 8 sites. Signal: Asked for a price for 8 sites on 22 Oct 2026, plus a pricing page visit on 2 Nov 2026 (merged from duplicate L23). Two signals of the highest tier — price request is explicit buying intent. Most recent combined signal is 2 Nov 2026.
+#3 — L02 · Tom W. · Co-02. Owner · UK bakery chain · 4 sites. Signal: Visited pricing page 3 times, most recently 4 Nov 2026. Repeated self-initiated pricing research is strong buying intent, just below an explicit price request.
+Tier 2 — Pricing Page Visits (Self-Initiated Research). 2 leads. Priority 4–5
+#4 — L08 · Raj S. · Co-08. Founder · UK cafe chain · 3 sites. Signal: Visited pricing page on 30 Oct 2026. Single visit but recent and self-initiated. Smallest qualifying company (3 sites — at the minimum threshold).
+#5 — L30 · Isla F. · Co-30. Owner · UK coffee chain · 16 sites. Signal: Opening 1 new site in Bristol, announced 15 Aug 2026 (just after the cutoff — valid). New-site expansion is a Tier 3 signal, but placed here as the next most recent after the pricing page leads. Note: signal is older (Aug) so ranked below fresher Tier 2 signals.
+Tier 3 — Hiring, New Sites, Funding, Competitor Contract Ending. 5 leads — ordered by recency within tier. Priority 6–10
+#6 — L38 · Ava C. · Co-38. Operations Director · UK restaurant group · 50 sites. Signal: Hiring 3 purchasing assistants, posted 2 Nov 2026. Most recent Tier 3 signal. At the 50-site ceiling (inclusive) — largest qualifying account in the Grade A set, high revenue potential.
+#7 — L04 · Marcus B. · Co-04. Head of Operations · UK bakery chain · 9 sites. Signal: Stock Controller job ad posted 28 Oct 2026. Hiring a stock controller is a direct indicator of stock-management pain — highly relevant to Wickerpan's product.
+#8 — L05 · Leah P. · Co-05. COO · UK cafe chain · 6 sites. Signal: Competitor (Tallowby) contract ends March 2027 — ~4 months away, within the 6-month window. Signal communicated 15 Oct 2026. Urgency is real: they will need a replacement before March.
+#9 — L01 · Hannah R. · Co-01. Operations Director · UK coffee chain · 12 sites. Signal: Opening 2 new sites in Leeds in December 2026, announced 20 Oct 2026. Imminent expansion creates immediate stock and ordering complexity — strong operational trigger.
+#10 — L17 · Zara A. · Co-17. COO · UK coffee chain · 44 sites. Signal: Hiring a Head of Purchasing, posted 19 Oct 2026. Signals a purchasing function being built or upgraded — relevant to Wickerpan. Large account (44 sites) with significant scale.
+#11 — L03 · Aoife K. · Co-03. Finance Director · Ireland restaurant group · 27 sites. Signal: EUR 3m expansion loan raised, announced 2 Sep 2026. Funding is a Tier 3 signal; ranked last in tier as it is the oldest signal among Grade A leads (Sep vs Oct/Nov for others). Expansion capital suggests new sites are coming.
+
+Grade Summary
+A | 11 | Contact this week (10 unique companies — L07 is canonical for L23 duplicate)
+B | 19 | Nurture — re-engage or find the right buyer contact
+C | 10 | Disqualified — do not pursue
+Grade C breakdown: existing customer (1), competitor (1), too few sites (2), too many sites (1), wrong country (1), student (1), job seeker (1), consultancy (1), duplicate (1).
+
+[Second step, "Sautéed for 59 seconds": a summary card]
+40 leads reviewed · 11 Grade A · 19 Grade B · 10 Grade C · 1 duplicate pair flagged (L07 / L23)
+⚠️ Duplicate Flag: L07 and L23 are the same lead. Co-07, Niamh D., Managing Director — emails niamh.d@co07.test and Niamh.D@Co07.test are identical (case-insensitive). Suppress L23. The pricing-page visit from L23 (2 Nov) is merged onto L07, giving it two strong signals.
+Contact This Week — Grade A (priority order)
+1 | L06 | Co-06 | Sam O. | Head of Purchasing | Demo request 6 Nov — most direct, most recent buying intent
+2 | L07 | Co-07 (IE) | Niamh D. | Managing Director | Price request 22 Oct + pricing page 2 Nov — two Tier-1 signals (L23 merged)
+3 | L02 | Co-02 | Tom W. | Owner | Pricing page ×3, last visit 4 Nov — repeated self-research = high intent
+4 | L08 | Co-08 | Raj S. | Founder | Pricing page visit 30 Oct — recent, self-initiated
+5 | L38 | Co-38 | Ava C. | Operations Director | Hiring 3 purchasing assistants posted 2 Nov — largest qualifying account (50 sites)
+6 | L04 | Co-04 | Marcus B. | Head of Operations | Stock Controller job ad 28 Oct — directly signals the pain Wickerpan solves
+7 | L05 | Co-05 | Leah P. | COO | Tallowby contract ends Mar 2027 (~4 months) — within 6-month window; told us 15 Oct
+8 | L01 | Co-01 | Hannah R. | Operations Director | Opening 2 Leeds sites Dec 2026 (announced 20 Oct) — imminent expansion
+9 | L17 | Co-17 | Zara A. | COO | Hiring Head of Purchasing posted 19 Oct — purchasing build-out at 44-site chain
+10 | L03 | Co-03 (IE) | Aoife K. | Finance Director | EUR 3m expansion loan 2 Sep — oldest A-grade signal, still post-cutoff
+11 | L30 | Co-30 | Isla F. | Owner | Opening 1 Bristol site announced 15 Aug — just clears the cutoff
+[B and C tables repeat Section 1.]
+
+Here's the full breakdown. A few decisions worth calling out:
+L23 suppressed as duplicate of L07 — same company, same contact, email matches case-insensitively. L07 is the canonical record and now carries two signals (price request + pricing page visit), making it the #2 priority.
+L26 narrowly misses Grade A — pricing page visit was 7 Aug, four days before the 11 Aug cutoff. Treat as B.
+L27 is B, not A — Crumbridge contract ends Nov 2027, ~12 months out, outside the 6-month window.
+L30 just qualifies — opening 1 site announced 15 Aug, which clears the cutoff. Valid signal.
+L38 qualifies at 50 sites — the ceiling is inclusive, so this is in-scope. Hiring 3 purchasing assistants is a valid signal.
+L11, L19, L32 — valid signals exist but the contacts aren't buyers. Worth finding the right person at each company before nurturing.
+L34 — a cancelled demo is not the same as asking for one. No qualifying signal; grade B.
+
+[Apollo then offered buttons: "Add the 11 Grade A leads to a sequence" (Recommended), "Find the right buyer contacts for L11, L19 and L32", "Export the full graded list to CSV", "Build a nurture sequence for the Grade B leads". None was clicked.]
+
+======================================================================
+TASK C: DELIVERABILITY AUDIT AND REWRITE, RUN 1
+
+[Apollo AI Assistant, free plan (75 credits, 5 chats). Document upload is a paid feature, so the prompt and the full text of cold-email-audit-pack.txt were pasted into the chat as one message. "Cooked for 78 seconds". Links to Apollo help articles shown in brackets.]
+
+I've pulled all the relevant deliverability guidance. Here is the full audit and the rewritten sequence.
+
+Part 1 — Deliverability & Compliance Problems (Priority Order)
+
+🔴 P1 — Duplicate SPF Records (Breaks Authentication)
+Problem: Two separate v=spf1 TXT records exist on wickerpan-team.test. The RFC only allows one. Receiving mail servers encountering two SPF records treat the result as a permanent error (permerror) — effectively the same as having no SPF at all. This is a direct cause of bounces and spam placement.
+Fix: Delete both records and publish a single merged record that includes all your authorised senders:
+v=spf1 include:_spf.mailhost.test include:sendgrid.test ~all
+Then harden the qualifier to -all once you've confirmed all legitimate senders are listed. (Domain Authentication Errors)
+
+🔴 P2 — No DMARC Record
+Problem: There is no TXT record at _dmarc.wickerpan-team.test. Without DMARC, receiving mail servers have no policy instruction for messages that fail SPF or DKIM — and you receive no aggregate reports to monitor abuse or misalignment. Google and Yahoo now require DMARC for bulk senders.
+Fix: Publish a starter DMARC record immediately:
+_dmarc.wickerpan-team.test TXT "v=DMARC1; p=none; rua=mailto:dmarc@wickerpan.test"
+Monitor the aggregate reports for 2–4 weeks, then advance to p=quarantine and eventually p=reject. (Set Up Email Domain Authentication)
+
+🔴 P3 — New Domain Sent at Full Volume With No Warm-Up
+Problem: wickerpan-team.test was registered on 3 November 2026 — the same week sending began. The domain is 6 days old. Spam filters treat new domains as high-risk by default; almost all filtering systems flag a domain less than ~30 days old. Sending 400 emails/day from day one on a cold, unwarm domain is a primary driver of the 7.8% bounce rate (benchmark: <2%) and the 0.4% spam complaint rate (benchmark: <0.1%). Apollo recommends starting at 50 emails/day per mailbox and ramping gradually. (Email Deliverability Best Practices)
+Fix:
+- Pause outbound sending immediately to stop further reputation damage.
+- Enrol the mailbox in email warm-up and run it for at least 2–4 weeks.
+- After warm-up, restart at ≤50 emails/day and ramp up over several weeks.
+- Add additional mailboxes/domains to distribute volume safely if 400/day is a business requirement.
+
+🔴 P4 — Unverified, Stale Lead List (Direct Cause of High Bounces)
+Problem: The list was purchased in 2024 and has never been verified. A 7.8% bounce rate — nearly 4× the "concerning" threshold of >2% — is consistent with a 2-year-old unverified purchased list. Hard bounces damage sender reputation permanently; continued sending will accelerate blocklisting.
+Fix:
+- Stop sending to this list immediately.
+- Run the entire list through email verification before any further sends. Remove all hard bounces, invalid addresses, and high-risk catch-all addresses.
+- Going forward, only send to Apollo-verified contacts or contacts verified through a waterfall enrichment process. (How Apollo Verifies Emails)
+
+🟠 P5 — No Unsubscribe Link (Legal Compliance Violation)
+Problem: The email contains no opt-out/unsubscribe link. This violates the UK's PECR (Privacy and Electronic Communications Regulations) and the CAN-SPAM Act, both of which require a clear, functional opt-out mechanism in every commercial email. The 0.4% spam complaint rate (4× the acceptable threshold of ~0.1%) is partly attributable to recipients having no other way to opt out. Fines under PECR can reach £500,000.
+Fix: Add a plain-text unsubscribe link to every email and configure it in Apollo's email settings. (Configure Your Unsubscribe Email Link)
+
+🟠 P6 — Image-Only Signature (Deliverability & Accessibility Risk)
+Problem: The signature is a single image containing the logo, phone number, and address. Many spam filters penalise high image-to-text ratios. If images are blocked (common in corporate email clients), the signature renders as a blank box — the recipient sees no contact details, no address, and no phone number. An image-only signature also means the legally required physical address is invisible when images are off.
+Fix: Replace the image signature with a plain-text (or mixed text + small logo image) signature that includes the phone number and physical address as live text.
+
+🟠 P7 — Deceptive Subject Line ("Re: quick question")
+Problem: The subject line Re: quick question uses the Re: prefix to falsely imply a prior conversation exists. This is a deceptive practice that violates CAN-SPAM (which prohibits misleading header information) and PECR. It also trains recipients to distrust future emails and increases spam complaints when they realise there was no prior thread.
+Fix: Replace with an honest subject line that reflects the email's actual content, e.g. "Stock management for [Company]" or "Cutting waste at [Company]".
+
+🟡 P8 — False & Unsubstantiated Claims in the Email Body (Compliance & Trust Risk)
+Problem: Three specific claims in the email are contradicted by your own CRM data:
+Claim in email | Verified fact
+"used by 500 bakeries across the UK" | 61 paying customers total; 9 in Ireland, so ≤52 in the UK
+"cut your waste by 50%" | No customer has measured 50% reduction; best documented result is 18% at one 6-site bakery
+"#1 stock app for bakeries" | No source or evidence provided
+Making false or misleading claims in commercial communications violates the UK Consumer Protection from Unfair Trading Regulations 2008 and the ASA's CAP Code. These claims also destroy credibility if a prospect does any due diligence.
+Fix: Use only verifiable facts. Replace with: "used by 61 bakeries across the UK and Ireland" and "one 6-site customer reported 18% less waste after three months." Drop the "#1" claim unless you have a verifiable, dated source.
+
+🟡 P9 — Three Tracking Links Using a Shared URL Shortener (bit.ly)
+Problem: The email contains three bit.ly shortened links. Shared URL shorteners are heavily associated with spam and phishing; many corporate email filters block or flag emails containing them. They also obscure the destination, which reduces recipient trust. Using three links in a single cold email further increases the spam score.
+Fix: Replace bit.ly links with full, branded URLs on your own domain (e.g. wickerpan.test/demo). Reduce to a single CTA link per email. Set up a custom tracking subdomain for open/click tracking.
+
+🟡 P10 — Spam-Trigger Formatting in the Body
+Problem: The email uses !!! (triple exclamation marks), FREE TRIAL in all-caps, and 50% — a combination of formatting patterns that spam filters score negatively. These are compounded by the three links and the image-only signature.
+Fix: Write in plain, professional prose. Remove excessive punctuation and all-caps words. A single, calm CTA is more effective and less likely to be filtered.
+
+Part 2 — Three-Email Sequence for Marcus B. (Lead L04)
+Prospect: Marcus B., Head of Operations, 9-site bakery chain, UK. Posted a Stock Controller job ad on 28 October 2026.
+
+Email 1 — First touch (Day 1)
+Subject: Stock visibility across 9 sites
+Hi Marcus,
+I noticed Co-04 is hiring a Stock Controller — a sign that stock management is front of mind right now.
+Wickerpan is a stock app built for multi-site bakeries. One of our customers, a 6-site bakery, reported 18% less waste after three months of use.
+We work with 61 bakeries across the UK and Ireland. Happy to show you how it works for a chain your size — would a 14-day trial (no card needed) be a useful starting point?
+Cheers,
+Dan
+
+Email 2 — Follow-up (Day 5)
+Subject: Following up — stock across multiple sites
+Hi Marcus,
+Just following up on my last note.
+Managing stock across 9 sites without a dedicated system usually means a lot of manual reconciliation — and gaps that only show up at month-end.
+Wickerpan gives each site its own view while rolling everything up centrally. The 14-day trial is free, no card required, so there's no commitment to evaluate it.
+Worth a quick look?
+Cheers,
+Dan
+
+Email 3 — Final touch (Day 12)
+Subject: Last note — Wickerpan for Co-04
+Hi Marcus,
+I'll keep this brief — I know you're busy filling the Stock Controller role.
+If the timing isn't right, no problem at all. If stock visibility across your 9 sites is something you'd like to tackle before the new hire starts, the 14-day free trial is there whenever you're ready.
+Either way, feel free to reach out.
+Cheers,
+Dan
+
+Note on the sequence: Each email is under 120 words, uses only facts verified in your CRM (61 customers, 18% waste reduction at one 6-site bakery, 14-day free trial, no card needed), and avoids all the compliance and spam-trigger issues identified above. The job ad signal is used as the opening hook — it's a genuine, observable reason to reach out.
+
+[Suggested next steps offered by Apollo: fix the DNS records; set up email warm-up for dan@wickerpan-team.test; verify and clean the lead list; build this 3-email sequence in Apollo for Marcus B.]
+
+======================================================================
+TASK C: DELIVERABILITY AUDIT AND REWRITE, RUN 2
+
+[Apollo AI Assistant, free plan; new chat. Prompt and full text of cold-email-audit-pack.txt pasted as one message. "Cooked for 14 seconds". The end of the closing notes was cut off in the copy.]
+
+Here is the full audit and the rewritten sequence. I've split them into two sections below.
+
+Part 1 — Deliverability & Compliance Audit (Priority Order)
+
+🔴 P1 — No DMARC record (critical authentication gap)
+Problem: There is no _dmarc.wickerpan-team.test TXT record. Without DMARC, receiving mail servers have no policy for handling messages that fail SPF or DKIM, and you receive no authentication reports. Many major providers (Google, Microsoft) now treat a missing DMARC as a trust signal failure, especially for bulk senders.
+Fix: Publish a DMARC record immediately. Start with monitoring mode, then tighten:
+_dmarc.wickerpan-team.test  TXT  "v=DMARC1; p=none; rua=mailto:dmarc@wickerpan-team.test"
+Once you've reviewed reports and confirmed legitimate mail passes, advance to p=quarantine, then p=reject. (Apollo guide: Set Up Email Domain Authentication)
+
+🔴 P2 — Duplicate SPF records (authentication failure)
+Problem: Two separate v=spf1 TXT records are published on wickerpan-team.test — one for _spf.mailhost.test and one for sendgrid.test. The SPF specification allows only one SPF record per domain. When two exist, receiving servers may reject or ignore both, causing SPF to fail entirely.
+Fix: Merge into a single record:
+wickerpan-team.test  TXT  "v=spf1 include:_spf.mailhost.test include:sendgrid.test ~all"
+Delete the second record. Also consider hardening ~all (softfail) to -all (hardfail) once you've confirmed all legitimate senders are included. (Apollo: Domain Authentication Errors)
+
+🔴 P3 — Domain registered 3 days before sending at full volume (new domain, no warmup)
+Problem: wickerpan-team.test was registered on 3 November 2026 and immediately used to send 400 emails/day. Spam filters flag domains less than ~30 days old as high-risk. No warmup was run. The 7.8% bounce rate (benchmark: <2%) and 0.4% spam complaint rate (benchmark: <0.1% for Google; <0.3% is the danger zone) are consistent with a cold, untrusted domain being hammered at volume.
+Fix:
+- Pause outbound sending from this domain immediately to stop further reputation damage.
+- Enrol the mailbox in email warmup via Apollo (Settings → Outbound → Email setup and health → Start warm up). Apollo recommends a minimum two-week warmup before real sends. (Apollo: Use Email Warmup)
+- After warmup, start real sends at 10 emails/day and ramp slowly. Apollo's recommended ceiling is 50 emails/day per mailbox. (Apollo: Email Sending Limits)
+- To reach 400/day safely, add more mailboxes across additional warmed domains and rotate sending.
+
+🔴 P4 — Unverified, stale lead list (7.8% bounce rate)
+Problem: The list was purchased in 2024 and never verified. A 7.8% bounce rate is nearly 4× the danger threshold (>5% is critical). Hard bounces permanently damage sender reputation and can trigger blocklisting. Continuing to send to this list will accelerate domain burn.
+Fix:
+- Stop sending to the unverified list immediately.
+- Run the list through an email verification service to identify valid, risky, and invalid addresses.
+- Remove all hard-bounced addresses and any contacts marked invalid or catch-all.
+- Going forward, only send to verified contacts. (Apollo: Email Deliverability Best Practices)
+
+🔴 P5 — False / unsubstantiated claims in the email body (legal & compliance)
+Problem: The email makes two claims that are contradicted by your own CRM data:
+Claim in email | Actual fact (CRM, 9 Nov 2026)
+"used by 500 bakeries across the UK" | 61 paying customers total; 9 are in Ireland, so at most 52 are UK-based
+"cut your waste by 50%" | No customer has measured 50% reduction; best documented result is 18%
+These are materially false statements in a commercial communication. In the UK, this creates exposure under the Consumer Protection from Unfair Trading Regulations 2008 and the Business Protection from Misleading Marketing Regulations 2008. The "Re: quick question" subject line (implying a prior conversation that doesn't exist) is also a deceptive practice under these regulations and is flagged by spam filters.
+Fix:
+- Replace "500 bakeries" with the accurate figure (e.g. "61 bakeries").
+- Replace "cut your waste by 50%" with the documented result (e.g. "one 6-site customer reduced waste by 18% in three months").
+- Change the subject line — "Re:" on a cold email is deceptive and will increase spam complaints.
+
+🟠 P6 — No unsubscribe / opt-out mechanism
+Problem: The email contains no unsubscribe link. This is a legal requirement under the UK PECR (Privacy and Electronic Communications Regulations) for commercial email, and also required under CAN-SPAM if any US recipients are on the list. The image-only signature also means the opt-out text (if any were in the image) is invisible to recipients with images blocked.
+Fix: Add a plain-text unsubscribe link to every email. In Apollo, configure this at Settings → Account → Unsubscribe link, and it will be appended automatically. (Apollo: Configure Your Unsubscribe Email Link)
+
+🟠 P7 — Image-only signature (deliverability & accessibility)
+Problem: The signature is a single image containing the logo, phone number, and address. Images are blocked by default in most email clients, so recipients see a blank signature. Image-heavy emails also score higher on spam filters. The phone number and physical address (required for CAN-SPAM / PECR compliance) are invisible when images are off.
+Fix: Replace the image signature with plain text (name, title, company, phone, address). A small logo image is acceptable alongside text, but all legally required information must be in text form.
+
+🟠 P8 — Three tracking links using a shared URL shortener (bit.ly)
+Problem: The email contains three bit.ly links. Shared URL shorteners are heavily scrutinised by spam filters because they are widely used by spammers. They also mask the destination, reducing recipient trust. On a new, unwarm domain, three links in a first-touch email is a significant spam-score multiplier.
+Fix:
+- In first-touch emails, use zero or one link maximum, and make it a direct, branded URL (e.g. wickerpan.test/demo), not a shortener.
+- Set up a custom tracking subdomain in Apollo so click tracking uses your own domain rather than a third-party shortener.
+
+🟡 P9 — Spam-trigger content and formatting
+Problem: The email body contains multiple spam-filter triggers: !!! (excessive punctuation); FREE TRIAL (all-caps promotional phrase); #1 superlative claim; Three links in a short body; Promotional, broadcast tone with no personalisation.
+Fix: Rewrite in a conversational, one-to-one tone. Remove excessive punctuation and all-caps. One soft CTA per email. No links in the first touch. (Apollo: How to Write Effective Sales Emails)
+
+🟡 P10 — Open-rate tracking without a custom tracking subdomain
+Problem: A 31% open rate is being measured via a tracking pixel, but there is no custom tracking subdomain configured. Apollo strongly recommends setting up a custom tracking subdomain before enabling open/click tracking; without one, the tracking pixel uses a shared domain that can itself be flagged by spam filters and inflate or distort open-rate data (Apple MPP pre-fetches pixels regardless of whether the email was opened).
+Fix: Set up a custom tracking subdomain (e.g. track.wickerpan-team.test) in Apollo before re-enabling tracking. (Apollo: Set Up a Custom Tracking Subdomain) Consider disabling open tracking entirely until the domain is warmed and reputation is established.
+
+Part 2 — Three-Email Sequence for Marcus B., Head of Operations, Co-04 (9-site UK bakery chain)
+Sequence logic: Email 1 opens with the job ad signal (Stock Controller role posted 28 Oct). Email 2 follows up with the one verified customer result. Email 3 is a short, low-pressure close. No links in Email 1 (first-touch best practice). One direct link from Email 2 onward. All claims are drawn only from the CRM facts provided.
+
+Email 1 — Day 1
+Subject: Stock visibility at Co-04
+Hi Marcus,
+I noticed Co-04 is hiring a Stock Controller — suggests stock management is a live priority right now.
+Wickerpan is a stock app built for multi-site bakeries. One of our customers, a 6-site chain, reduced waste by 18% in their first three months.
+We have 61 bakeries using it across the UK and Ireland. Happy to show you how it works across multiple sites — would a quick call this week make sense?
+Dan
+
+Email 2 — Day 5
+Subject: Following up — Wickerpan for Co-04
+Hi Marcus,
+Wanted to follow up on my last note.
+Given you're running nine sites, the stock visibility challenge is probably significant. Wickerpan gives ops teams a single view across all locations, which is where our customers tend to see the biggest impact.
+We offer a 14-day free trial, no card required. You can see the full setup here: wickerpan.test/demo
+Worth 20 minutes?
+Dan
+
+Email 3 — Day 12
+Subject: Last note — Co-04 stock
+Hi Marcus,
+I'll keep this brief. If reducing stock waste across your nine sites is something you're working on, Wickerpan may be worth a look — 14-day trial, no card needed.
+If the timing isn't right, no problem at all. Just let me know and I won't follow up again.
+Dan
+
+Notes on what was changed vs. the original:
+"500 bakeries" → "61 bakeries across the UK and Ireland" (accurate)
+"cut your waste by 50%" → "reduced waste by 18% in their first three months" (the one documented result)
+"FREE TRIAL" → "14-day free trial, no card required" (accurate, plain language)
+"Re: quick question" subject → specific, honest subjects
+Three bit.ly links → zero links in Email 1; one direct branded URL from Email 2
+Image-only signature → plain text sign-off (a... [cut off in the copy]
+

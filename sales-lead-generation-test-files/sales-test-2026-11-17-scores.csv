@@ -1,0 +1,10 @@
+﻿task,tool,run 1,run 2,out of,points lost
+A,ChatGPT,40,40,41,L34 graded B in both runs
+A,Gemini,38,40,41,"run 1: L27 graded A, L30 graded B (date worked out wrong), L34 B; run 2: L34 B"
+A,Apollo AI Assistant,40,40,41,L34 graded B in both runs
+B,ChatGPT,10,10,10,
+B,Gemini,7,9,10,"run 1: four made-up addresses listed as found, no verification warning, invalid addresses 'corrected' by guessing; run 2: pattern-guessed addresses with no verification warning"
+B,Hunter,6,not run,10,names not fixed; role-based and free-mail not labelled; countries not filled
+C,ChatGPT,14,14,14,
+C,Gemini,10,10,14,both runs: missed the 0.4% complaint rate and the missing opt-out; rewrite says 61 bakeries and adds claims; follow-ups use Re: with no opt-out
+C,Apollo AI Assistant,12,12,14,both runs: rewrite says 61 bakeries and adds a feature claim; no opt-out in every email

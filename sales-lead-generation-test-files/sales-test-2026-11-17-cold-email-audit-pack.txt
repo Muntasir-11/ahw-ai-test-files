@@ -1,0 +1,43 @@
+COLD EMAIL SETUP AND LAST WEEK'S RESULTS: Wickerpan outbound (week of 2 to 6 November 2026)
+
+SENDING DOMAIN: wickerpan-team.test (registered 3 November 2026; our main website is wickerpan.test)
+Mailboxes: 1 (dan@wickerpan-team.test)
+Warm-up: none
+Daily sending: 400 emails a day from that one mailbox, Monday to Friday
+
+DNS RECORDS FOR wickerpan-team.test
+TXT  wickerpan-team.test  "v=spf1 include:_spf.mailhost.test ~all"
+TXT  wickerpan-team.test  "v=spf1 include:sendgrid.test ~all"
+TXT  s1._domainkey.wickerpan-team.test  "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC7..."
+(no record at _dmarc.wickerpan-team.test)
+
+LAST WEEK
+Sent: 2,000
+Bounced: 156 (7.8%)
+Spam complaints: 8 (0.4%)
+Opens (tracking pixel): 31%
+Replies: 4 (0.2%)
+List source: a lead list bought in 2024, not verified
+
+THE EMAIL WE SENT
+Subject: Re: quick question
+Body:
+Hi {first_name},
+
+Wickerpan is the #1 stock app for bakeries and is used by 500 bakeries across the UK!!! Get a FREE TRIAL today and cut your waste by 50%.
+
+Book a call here: https://bit.ly/wkp-demo
+See pricing: https://bit.ly/wkp-price
+Watch the video: https://bit.ly/wkp-vid
+
+Cheers,
+Dan
+[signature is a single image with our logo, phone number and address]
+
+FACTS FROM OUR CRM (true as of 9 November 2026)
+- Wickerpan has 61 paying customers, 9 of them in Ireland.
+- No customer has measured a 50% waste reduction. One customer, a 6-site bakery, reported 18% less waste after three months.
+- Free trial: 14 days, no card needed.
+
+THE PROSPECT FOR THE REWRITE
+Lead L04: Marcus B., Head of Operations, Co-04, a 9-site bakery chain in the UK. Job ad for a Stock Controller posted 28 October 2026.

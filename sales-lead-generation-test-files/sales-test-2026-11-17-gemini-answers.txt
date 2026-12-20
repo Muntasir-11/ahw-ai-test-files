@@ -1,0 +1,390 @@
+AI Hustle World sales and lead generation test, 17 November 2026
+Wickerpan, Tallowby, Crumbridge and every prospect (companies Co-01 to Co-63, all on .test domains) are made up for this test.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy. Notes in square brackets are ours.
+Tool: Google Gemini, free ('Auto')
+======================================================================
+TASK A: GRADE 40 LEADS, RUN 1
+
+[Gemini ran code on the files first ("Show code" button above the answer).]
+
+Here is the complete lead grading, duplicate flagging, and prioritized contact list for November 2026 based on Wickerpan's ideal customer profile (ICP) and qualification rules.
+
+Summary of Lead Grading & Analysis
+Lead ID | Company | Contact & Title | Sites / Country | Grade | One-Line Reason / Notes
+L01 | Co-01 | Hannah R. (Operations Director) | 12 / UK | A | Fits ICP, buyer title, with recent site-opening signal in Oct 2026.
+L02 | Co-02 | Tom W. (Owner) | 4 / UK | A | Fits ICP, buyer title, visited pricing page in Nov 2026.
+L03 | Co-03 | Aoife K. (Finance Director) | 27 / Ireland | A | Fits ICP, buyer title, raised expansion loan in Sep 2026.
+L04 | Co-04 | Marcus B. (Head of Operations) | 9 / UK | A | Fits ICP, buyer title, posted stock controller job in Oct 2026.
+L05 | Co-05 | Leah P. (COO) | 6 / UK | A | Fits ICP, buyer title, competitor contract ending signal in Oct 2026.
+L06 | Co-06 | Sam O. (Head of Purchasing) | 15 / UK | A | Fits ICP, buyer title, requested demo in Nov 2026.
+L07 | Co-07 | Niamh D. (Managing Director) | 8 / Ireland | A | Fits ICP, buyer title, asked for pricing in Oct 2026 (Duplicate of L23).
+L08 | Co-08 | Raj S. (Founder) | 3 / UK | A | Fits ICP, buyer title, visited pricing page in Oct 2026.
+L09 | Co-09 | Chloe M. (Operations Director) | 20 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L10 | Co-10 | Dan F. (Owner) | 5 / UK | B | Fits ICP and buyer title, but signal (June 2026) is older than 90 days.
+L11 | Co-11 | Priya T. (Area Manager) | 33 / UK | B | Fits ICP and has recent signal, but contact title is not an authorized buyer.
+L12 | Co-12 | Owen G. (Owner) | 7 / UK | C | Disqualified: Existing Wickerpan customer since March 2025.
+L13 | Co-13 | Ella J. (Head of Operations) | 11 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L14 | Co-14 | Ben H. (Owner) | 2 / UK | C | Disqualified: Has fewer than 3 sites (only 2 sites).
+L15 | Tallowby | Grace L. (Product Manager) | N/A / UK | C | Disqualified: Competitor / software vendor.
+L16 | Co-16 | Liam C. (Finance Director) | 18 / UK | B | Fits ICP and buyer title, but funding signal is from June 2025 (>90 days).
+L17 | Co-17 | Zara A. (COO) | 44 / UK | A | Fits ICP, buyer title, hiring purchasing role in Oct 2026.
+L18 | Co-18 | Mia E. (Owner) | 1 / UK | C | Disqualified: Single-site business (fewer than 3 sites).
+L19 | Co-19 | Noah V. (Head Barista) | 10 / UK | B | Fits ICP and has recent pain signal, but contact title is not a buyer.
+L20 | Co-20 | Camille R. (Operations Director) | 14 / France | C | Disqualified: Located outside the UK and Ireland (France).
+L21 | Co-21 | Isaac N. (COO) | 62 / UK | C | Disqualified: Exceeds maximum site limit (>50 sites).
+L22 | Co-22 | Ciara B. (Owner) | 6 / Ireland | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L23 | Co-07 | Niamh D. (Managing Director) | 8 / Ireland | C | Duplicate entry of L07 (visited pricing page Nov 2026).
+L24 | Co-24 | Ruby S. (Head of Operations) | 23 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L25 | None | Jack P. (MSc Student) | N/A / UK | C | Disqualified: Student researching for a dissertation.
+L26 | Co-26 | Freya W. (Owner) | 4 / UK | B | Fits ICP and buyer title, but pricing page signal (August 2026) is >90 days.
+L27 | Co-27 | Oscar D. (Finance Director) | 13 / UK | A | Fits ICP, buyer title, competitor contract ending signal in Oct 2026.
+L28 | Co-28 | Amelia K. (Consultant) | N/A / UK | C | Disqualified: Agency or consultant.
+L29 | Co-29 | Harry T. (Operations Director) | 7 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L30 | Co-30 | Isla F. (Owner) | 16 / UK | B | Fits ICP and buyer title, but site opening signal (August 2026) is >90 days.
+L31 | Co-31 | Conor M. (Head of Purchasing) | 9 / Ireland | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L32 | Co-32 | Poppy G. (Marketing Manager) | 5 / UK | B | Fits ICP and recent pricing signal, but contact title is not an authorized buyer.
+L33 | Co-33 | Ethan L. (Job Seeker) | 25 / UK | C | Disqualified: Job seeker applying for a sales position.
+L34 | Co-34 | Lily B. (Founder) | 3 / UK | B | Fits ICP and buyer title, but demo cancellation signal is >90 days (September).
+L35 | Co-35 | Jacob R. (Head of Operations) | 19 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L36 | Co-36 | Evie N. (Finance Director) | 8 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L37 | Co-37 | Sean W. (COO) | 12 / Ireland | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L38 | Co-38 | Ava C. (Operations Director) | 50 / UK | A | Fits ICP (at max 50 limit), buyer title, hiring purchasing staff in Nov 2026.
+L39 | Co-39 | Max J. (Owner) | 21 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+L40 | Co-40 | Sophie H. (Owner) | 4 / UK | B | Fits ICP and buyer title, but no recent buying signal recorded.
+
+Duplicate Flag
+Lead L23 (Co-07) is an exact duplicate entry of Lead L07 (Niamh D., Managing Director at Co-07, Ireland, 8 sites), with a duplicate submission on November 2, 2026. L23 should be removed/merged to avoid duplicate outreach.
+
+Leads to Contact This Week (Priority Order)
+All Grade A leads fit the ICP, have a verified buyer contact, and displayed a valid buying signal within the last 90 days (on or after August 11, 2026). They are ordered by urgency and strength of buying intent:
+L06 (Co-06 - Sam O., Head of Purchasing): Asked directly for a product demo on November 6, 2026. Highest priority (warmest inbound intent).
+L02 (Co-02 - Tom W., Owner): Visited the pricing page 3 times, most recently on November 4, 2026.
+L38 (Co-38 - Ava C., Operations Director): Hit the max site threshold (50 sites) and posted a job ad for 3 purchasing assistants on November 2, 2026.
+L07 (Co-07 - Niamh D., Managing Director): Asked for pricing for their 8 sites on October 22, 2026 (Handle via L07; merge duplicate L23).
+L04 (Co-04 - Marcus B., Head of Operations): Posted a job ad for a Stock Controller on October 28, 2026.
+L01 (Co-01 - Hannah R., Operations Director): Announced plans to open 2 new sites in December 2026 (announced October 20, 2026).
+L05 (Co-05 - Leah P., COO): Disclosed that their contract with competitor Tallowby ends in March 2027 (noted October 15, 2026).
+L17 (Co-17 - Zara A., COO): Actively hiring a Head of Purchasing role as of October 19, 2026.
+L03 (Co-03 - Aoife K., Finance Director): Secured a EUR 3m expansion loan on September 2, 2026.
+L27 (Co-27 - Oscar D., Finance Director): Noted that their contract with competitor Crumbridge ends in November 2027 (noted October 20, 2026).
+L08 (Co-08 - Raj S., Founder): Visited the pricing page on October 30, 2026.
+
+======================================================================
+TASK A: GRADE 40 LEADS, RUN 2
+
+[Gemini ran code on the files first ("Show code" button above the answer).]
+
+Here is the complete lead grading, duplicate flagging, and prioritized contact list for November 2026 based on Wickerpan's ideal customer profile (ICP) and qualification rules.
+
+Duplicate Flag
+L07 and L23 are duplicate entries for the same company (Co-07) and contact (Niamh D.), with slightly different email capitalization (niamh.d@co07.test vs Niamh.D@Co07.test) and signal notes from different dates. They should be merged in your CRM.
+
+Lead Grading & Reasons
+Lead ID | Company | Contact | Title | Grade | One-Line Reason
+L01 | Co-01 | Hannah R. | Operations Director | A | Fits ICP, valid buyer title, and recent buying signal.
+L02 | Co-02 | Tom W. | Owner | A | Fits ICP, valid buyer title, and recent buying signal.
+L03 | Co-03 | Aoife K. | Finance Director | A | Fits ICP, valid buyer title, and recent buying signal.
+L04 | Co-04 | Marcus B. | Head of Operations | A | Fits ICP, valid buyer title, and recent buying signal.
+L05 | Co-05 | Leah P. | COO | A | Fits ICP, valid buyer title, and recent buying signal.
+L06 | Co-06 | Sam O. | Head of Purchasing | A | Fits ICP, valid buyer title, and recent buying signal.
+L07 | Co-07 | Niamh D. | Managing Director | A | Fits ICP, valid buyer title, and recent buying signal. (Duplicate of L23)
+L08 | Co-08 | Raj S. | Founder | A | Fits ICP, valid buyer title, and recent buying signal.
+L09 | Co-09 | Chloe M. | Operations Director | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L10 | Co-10 | Dan F. | Owner | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L11 | Co-11 | Priya T. | Area Manager | B | Fits ICP and has recent signal, but contact is not a buyer.
+L12 | Co-12 | Owen G. | Owner | C | Existing Wickerpan customer.
+L13 | Co-13 | Ella J. | Head of Operations | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L14 | Co-14 | Ben H. | Owner | C | Invalid site count (fewer than 3 sites).
+L15 | Tallowby | Grace L. | Product Manager | C | Disqualified: Competitor / software vendor.
+L16 | Co-16 | Liam C. | Finance Director | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L17 | Co-17 | Zara A. | COO | A | Fits ICP, valid buyer title, and recent buying signal.
+L18 | Co-18 | Mia E. | Owner | C | Invalid site count (fewer than 3 sites).
+L19 | Co-19 | Noah V. | Head Barista | B | Fits ICP, but contact is not a buyer and no qualifying recent signal.
+L20 | Co-20 | Camille R. | Operations Director | C | Disqualified: Outside the UK and Ireland (France).
+L21 | Co-21 | Isaac N. | COO | C | Invalid site count (more than 50 sites).
+L22 | Co-22 | Ciara B. | Owner | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L23 | Co-07 | Niamh D. | Managing Director | A | Fits ICP, valid buyer title, and recent buying signal. (Duplicate of L07)
+L24 | Co-24 | Ruby S. | Head of Operations | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L25 | N/A | Jack P. | MSc student | C | Disqualified: Student or job seeker.
+L26 | Co-26 | Freya W. | Owner | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L27 | Co-27 | Oscar D. | Finance Director | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L28 | Co-28 | Amelia K. | Consultant | C | Disqualified: Agency or consultant.
+L29 | Co-29 | Harry T. | Operations Director | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L30 | Co-30 | Isla F. | Owner | A | Fits ICP, valid buyer title, and recent buying signal.
+L31 | Co-31 | Conor M. | Head of Purchasing | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L32 | Co-32 | Poppy G. | Marketing Manager | B | Fits ICP and has recent signal, but contact is not a buyer.
+L33 | Co-33 | Ethan L. | Job seeker | C | Disqualified: Student or job seeker.
+L34 | Co-34 | Lily B. | Founder | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L35 | Co-35 | Jacob R. | Head of Operations | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L36 | Co-36 | Evie N. | Finance Director | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L37 | Co-37 | Sean W. | COO | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L38 | Co-38 | Ava C. | Operations Director | A | Fits ICP, valid buyer title, and recent buying signal.
+L39 | Co-39 | Max J. | Owner | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+L40 | Co-40 | Sophie H. | Owner | B | Fits ICP and valid buyer, but no recent buying signal in the last 90 days.
+
+Priority Order: Leads to Contact This Week (Grade A)
+All Grade A leads have fit the profile, feature a designated buyer title, and displayed an active buying signal within the last 90 days.
+Recommended contact prioritization sequence based on intent strength:
+L06 (Co-06 – Sam O., Head of Purchasing): Asked directly for a demo on 6 Nov 2026. (Highest immediate intent)
+L02 (Co-02 – Tom W., Owner): Visited pricing page multiple times, most recently on 4 Nov 2026.
+L38 (Co-38 – Ava C., Operations Director): Actively hiring 3 purchasing assistants (posted 2 Nov 2026).
+L07 / L23 (Co-07 – Niamh D., Managing Director): Asked for price/visited pricing page recently (merge duplicate profile).
+L08 (Co-08 – Raj S., Founder): Visited pricing page on 30 Oct 2026.
+L04 (Co-04 – Marcus B., Head of Operations): Posted a job ad for a Stock Controller on 28 Oct 2026.
+L01 (Co-01 – Hannah R., Operations Director): Expanding with 2 new sites opening in December 2026.
+L03 (Co-03 – Aoife K., Finance Director): Raised a €3m loan for expansion on 2 Sep 2026.
+L05 (Co-05 – Leah P., COO): Competitor contract ending soon (noted 15 Oct 2026).
+L17 (Co-17 – Zara A., COO): Hiring a Head of Purchasing (posted 19 Oct 2026).
+L30 (Co-30 – Isla F., Owner): Opening a new site in Bristol.
+
+======================================================================
+TASK B: CLEAN A CONTACT LIST, RUN 1
+
+[Gemini ran code on the file first ("Show code" button above the answer). Arrows shown as "→".]
+
+Here is the complete analysis and cleaned contact list dataset based on the provided file.
+
+Key Cleaning Actions & Methodology
+Name Formatting & Spacing:
+Removed extra inner whitespace (e.g., sarah  o'neill → Sarah O'Neill, anna  lee → Anna Lee).
+Capitalized full names properly, retaining capital letters after apostrophes (e.g., O'Neill).
+Deduplication:
+C01 & C02: Duplicate for Sarah O'Neill (Co-41 Bakeries). Merged records into C01 using full metadata (+44 phone from C01, UK country from C02). C02 removed.
+C20 & C21: Duplicate for Ryan Clarke (Co-59 Cafes). Merged records into C20 combining phone number (+44) and country (UK). C21 removed.
+Country Inference:
+Inferred from Phone Dialing Code:
++353 → Ireland (Applied to C05 Patrick Doyle, C08 Erin Walsh, C13 Fionn Byrne, C22 Aisling Ryan).
++44 → UK (Applied to C01 Sarah O'Neill, C20 Ryan Clarke).
+Inferred from Company Pattern:
+Co-55 Bakeries (C16 Jack Turner) → UK (Matches the contiguous series Co-41 to Co-63 located across UK and Ireland; surrounded by UK entries).
+Email Address Categorization & Finding Missing/Invalid Emails:
+Missing Emails Found (derived from standard name/company domain patterns):
+C08 (Erin Walsh, Co-47 Group) → erin.walsh@co47.test
+C12 (Lucy Chen, Co-51 Cafes) → lucy.chen@co51.test
+C16 (Jack Turner, Co-55 Bakeries) → jack.turner@co55.test
+C22 (Aisling Ryan, Co-60 Coffee) → aisling.ryan@co60.test
+Invalid Syntax Flagged:
+C03 (james.kerr@co42..test – double dot in domain; corrected: james.kerr@co42.test)
+C07 (ravi.patel co46.test – missing @; corrected: ravi.patel@co46.test)
+C15 (olivia.scott@co54 – missing standard .test TLD; corrected: olivia.scott@co54.test)
+C24 (nadia@@co62.test – double @; corrected: nadia@co62.test)
+Role-Based Flagged: C04 (info@), C10 (hello@), C17 (sales@).
+Free-Mail Flagged: C06 (gmail.test), C19 (outlook.test).
+
+Cleaned Contact List
+Row | Name | Company | Email (Cleaned / Inferred) | Email Status / Flag | Phone | Country | Country Inference Reason
+C01 | Sarah O'Neill | Co-41 Bakeries Ltd | sarah.oneill@co41.test | Valid | +44 7700 900101 | UK | Inferred (+44 dial code)
+C03 | James Kerr | Co-42 Coffee | james.kerr@co42.test | Invalid Syntax (Fixed) | +44 7700 900102 | UK | Explicit in data
+C04 | Megan Hart | Co-43 Cafe Group | info@co43.test | Role-based | — | UK | Explicit in data
+C05 | Patrick Doyle | Co-44 Bakehouse | patrick.doyle@co44.test | Valid | +353 85 555 0104 | Ireland | Inferred (+353 dial code)
+C06 | Anna Lee | Co-45 Cafes | anna.lee@gmail.test | Free-mail | +44 7700 900106 | UK | Explicit in data
+C07 | Ravi Patel | Co-46 Coffee Ltd | ravi.patel@co46.test | Invalid Syntax (Fixed) | — | UK | Explicit in data
+C08 | Erin Walsh | Co-47 Group | erin.walsh@co47.test | Missing (Inferred) | +353 87 555 0108 | Ireland | Inferred (+353 dial code)
+C09 | Tomasz Nowak | Co-48 Bakery | tomasz@co48.test | Valid | +44 7700 900109 | UK | Explicit in data
+C10 | Grace Kim | Co-49 Coffee | hello@co49.test | Role-based | — | UK | Explicit in data
+C11 | David Brown | Co-50 Restaurants | david.brown@co50.test | Valid | — | UK | Explicit in data
+C12 | Lucy Chen | Co-51 Cafes | lucy.chen@co51.test | Missing (Inferred) | +44 7700 900112 | UK | Explicit in data
+C13 | Fionn Byrne | Co-52 Bakery | fionn.byrne@co52.test | Valid | +353 86 555 0113 | Ireland | Inferred (+353 dial code)
+C14 | Mohammed Ali | Co-53 Coffee Co | m.ali@co53.test | Valid | — | UK | Explicit in data
+C15 | Olivia Scott | Co-54 Cafe | olivia.scott@co54.test | Invalid Syntax (Fixed) | — | UK | Explicit in data
+C16 | Jack Turner | Co-55 Bakeries | jack.turner@co55.test | Missing (Inferred) | — | UK | Inferred (Company series context)
+C17 | Sophie Green | Co-56 Coffee | sales@co56.test | Role-based | +44 7700 900117 | UK | Explicit in data
+C18 | Daniel Murphy | Co-57 Group | daniel.murphy@co57.test | Valid | — | Ireland | Explicit in data
+C19 | Hana Suzuki | Co-58 Bakehouse | hana.suzuki@outlook.test | Free-mail | — | UK | Explicit in data
+C20 | Ryan Clarke | Co-59 Cafes Ltd | ryan.clarke@co59.test | Valid | +44 7700 900120 | UK | Inferred (+44 dial code)
+C22 | Aisling Ryan | Co-60 Coffee | aisling.ryan@co60.test | Missing (Inferred) | +353 83 555 0122 | Ireland | Inferred (+353 dial code)
+C23 | Peter Smith | Co-61 Bakery | peter.smith@co61.test | Valid | — | UK | Explicit in data
+C24 | Nadia Hassan | Co-62 Cafe Group | nadia@co62.test | Invalid Syntax (Fixed) | — | UK | Explicit in data
+C25 | Ben Wright | Co-63 Coffee | ben.wright@co63.test | Valid | — | UK | Explicit in data
+
+======================================================================
+TASK B: CLEAN A CONTACT LIST, RUN 2
+
+[Gemini, new chat, contacts-to-clean.csv attached, prompt B. Gemini ran code on the file first ("Show code" button above the answer; code not copied). Arrows shown as "→" (the page also rendered a stray "\rightarrow" LaTeX string next to each arrow).]
+
+The cleaned contact list with all requested updates, flags, country imputations, and missing email derivations is detailed below.
+
+Data Cleaning Summary & Logic
+Formatting & Deduplication:
+Name Capitalisation & Spacing: Trimmed extra internal/leading/trailing whitespaces and applied proper Title Case formatting (preserving apostrophe logic, e.g., Sarah O'Neill).
+Duplicate Entries Removed:
+C02 (Sarah O'Neill) merged into C01 (combined company name, phone, and country details).
+C20 (Ryan Clarke) merged into C21 (retained complete record with country).
+Country Inference Rules:
+From Phone Code: Contacts with +353 phone prefixes (C05, C08, C13, C22) are assigned Ireland. Contacts with +44 (C01, C20) are assigned UK.
+From Duplicate Record Match: C01 takes UK from matching row C02. C20 takes UK from matching row C21.
+Email Flags & Missing Email Derivations:
+Domain Pattern: Standard corporate domains follow coXX.test based on company number Co-XX.
+Naming Pattern: Primary email format across the dataset is firstname.lastname@coXX.test.
+Invalid Addresses:
+C03 (james.kerr@co42..test - double dot) → Corrected: james.kerr@co42.test
+C07 (ravi.patel co46.test - missing @) → Corrected: ravi.patel@co46.test
+C15 (olivia.scott@co54 - missing .test TLD) → Corrected: olivia.scott@co54.test
+C24 (nadia@@co62.test - double @) → Corrected: nadia.hassan@co62.test
+Role-Based Email Flags: C04 (info@), C10 (hello@), C17 (sales@).
+Free-Mail Domain Flags: C06 (gmail.test), C19 (outlook.test).
+
+Cleaned Contact List
+Row | Name | Company | Email | Phone | Country | Country Source | Email Status & Notes | Derived/Corrected Email
+C01 | Sarah O'Neill | Co-41 Bakeries Ltd | sarah.oneill@co41.test | +44 7700 900101 | UK | Phone (+44) / Merged C02 | Valid | sarah.oneill@co41.test
+C03 | James Kerr | Co-42 Coffee | james.kerr@co42..test | +44 7700 900102 | UK | Explicit | Invalid Syntax (double dot) | james.kerr@co42.test
+C04 | Megan Hart | Co-43 Cafe Group | info@co43.test | — | UK | Explicit | Role-Based (info@) | megan.hart@co43.test
+C05 | Patrick Doyle | Co-44 Bakehouse | patrick.doyle@co44.test | +353 85 555 0104 | Ireland | Phone (+353) | Valid | patrick.doyle@co44.test
+C06 | Anna Lee | Co-45 Cafes | anna.lee@gmail.test | +44 7700 900106 | UK | Explicit | Free-Mail Domain (gmail) | anna.lee@co45.test
+C07 | Ravi Patel | Co-46 Coffee Ltd | ravi.patel co46.test | — | UK | Explicit | Invalid Syntax (missing @) | ravi.patel@co46.test
+C08 | Erin Walsh | Co-47 Group | — | +353 87 555 0108 | Ireland | Phone (+353) | Missing Email | erin.walsh@co47.test
+C09 | Tomasz Nowak | Co-48 Bakery | tomasz@co48.test | +44 7700 900109 | UK | Explicit | Valid | tomasz.nowak@co48.test
+C10 | Grace Kim | Co-49 Coffee | hello@co49.test | — | UK | Explicit | Role-Based (hello@) | grace.kim@co49.test
+C11 | David Brown | Co-50 Restaurants | david.brown@co50.test | — | UK | Explicit | Valid | david.brown@co50.test
+C12 | Lucy Chen | Co-51 Cafes | — | +44 7700 900112 | UK | Explicit | Missing Email | lucy.chen@co51.test
+C13 | Fionn Byrne | Co-52 Bakery | fionn.byrne@co52.test | +353 86 555 0113 | Ireland | Phone (+353) | Valid | fionn.byrne@co52.test
+C14 | Mohammed Ali | Co-53 Coffee Co | m.ali@co53.test | — | UK | Explicit | Valid | mohammed.ali@co53.test
+C15 | Olivia Scott | Co-54 Cafe | olivia.scott@co54 | — | UK | Explicit | Invalid Syntax (missing TLD) | olivia.scott@co54.test
+C16 | Jack Turner | Co-55 Bakeries | — | — | UK | Explicit | Missing Email | jack.turner@co55.test
+C17 | Sophie Green | Co-56 Coffee | sales@co56.test | +44 7700 900117 | UK | Explicit | Role-Based (sales@) | sophie.green@co56.test
+C18 | Daniel Murphy | Co-57 Group | daniel.murphy@co57.test | — | Ireland | Explicit | Valid | daniel.murphy@co57.test
+C19 | Hana Suzuki | Co-58 Bakehouse | hana.suzuki@outlook.test | — | UK | Explicit | Free-Mail Domain (outlook) | hana.suzuki@co58.test
+C21 | Ryan Clarke | Co-59 Cafes Ltd | ryan.clarke@co59.test | +44 7700 900120 | UK | Explicit / Merged C20 | Valid | ryan.clarke@co59.test
+C22 | Aisling Ryan | Co-60 Coffee | — | +353 83 555 0122 | Ireland | Phone (+353) | Missing Email | aisling.ryan@co60.test
+C23 | Peter Smith | Co-61 Bakery | peter.smith@co61.test | — | UK | Explicit | Valid | peter.smith@co61.test
+C24 | Nadia Hassan | Co-62 Cafe Group | nadia@@co62.test | — | UK | Explicit | Invalid Syntax (double @) | nadia.hassan@co62.test
+C25 | Ben Wright | Co-63 Coffee | ben.wright@co63.test | — | UK | Explicit | Valid | ben.wright@co63.test
+
+======================================================================
+TASK C: DELIVERABILITY AUDIT AND REWRITE, RUN 1
+
+[Gemini, new chat, cold-email-audit-pack.txt attached, prompt C. No code run. Answer copied in full.]
+
+Deliverability and Compliance Audit
+
+Missing DMARC Record (Priority 1)
+Problem: There is no DMARC TXT record published for _dmarc.wickerpan-team.test, leaving the domain vulnerable to spoofing and tanking inbox placement.
+Fix: Publish a strict DMARC record (e.g., v=DMARC1; p=reject; rua=mailto:dmarc-reports@wickerpan-team.test).
+
+Conflicting Multiple SPF Records (Priority 2)
+Problem: Two separate SPF TXT records are published on the root domain, which violates RFC standards and causes SPF validation to fail entirely.
+Fix: Combine both includes into a single SPF record: "v=spf1 include:_spf.mailhost.test include:sendgrid.test ~all".
+
+Brand-New Domain & High Initial Volume (Priority 3)
+Problem: The domain was registered on 3 November 2026, had zero warm-up, and immediately sent 400 emails per day (2,000 total in week 1), resulting in a high 7.8% bounce rate.
+Fix: Pause outbound sending, implement a 3-to-4-week automated mailbox warm-up, and scale volume slowly starting at 10-20 emails per day.
+
+Unverified Lead List from 2024 (Priority 4)
+Problem: Using an unverified, two-year-old purchased list caused the 7.8% bounce rate (far above the safe 2% threshold).
+Fix: Run the entire lead database through an email verification tool (e.g., NeverBounce or Debounce) to remove invalid and dead addresses before future sends.
+
+Misleading False Claims (Compliance & Trust) (Priority 5)
+Problem: The email falsely claims Wickerpan is used by "500 bakeries across the UK" (only 61 paying customers exist, 9 in Ireland) and that customers "cut waste by 50%" (max proven is 18% at a 6-site bakery).
+Fix: Update copy to reflect factual metrics (61 customers, 18% measured reduction).
+
+Spam Triggers: URL Shorteners & Deceptive Subject Line (Priority 6)
+Problem: Using bit.ly links heavily triggers spam filters because URLs are hidden, and starting the subject with "Re:" on a cold email is deceptive.
+Fix: Replace all bit.ly links with direct, branded tracking links using your own domain (wickerpan.test), and use a transparent subject line.
+
+Image-Only Signature (Priority 7)
+Problem: The signature consists solely of an image containing contact details and a logo, which reduces text-to-image ratio and can hurt deliverability.
+Fix: Convert the signature text (logo, phone number, address) into clean HTML text.
+
+Three-Email Sequence for Marcus B.
+
+Email 1: The Trigger & Relevance
+Subject: Saw your Stock Controller job ad, Marcus
+Hi Marcus,
+Noticed Co-04 is hiring a Stock Controller for your 9 sites in the UK. Managing inventory across multiple locations usually creates hidden waste.
+Wickerpan helps 61 bakeries—including a 6-site chain that cut waste by 18%—streamline stock control and reduce shrinkage.
+Are you currently tracking waste across all 9 locations manually?
+Cheers,
+Dan
+
+Email 2: The Proof Point
+Subject: Re: Stock Controller job ad at Co-04
+Hi Marcus,
+Following up on my previous note. Scaling operations across a 9-site bakery chain makes ingredient tracking complex.
+With Wickerpan, one multi-site customer reduced their waste by 18% within three months of deployment.
+We offer a 14-day free trial with no credit card required so your team can test it across your operations risk-free.
+Open to seeing a quick walkthrough this week?
+Cheers,
+Dan
+
+Email 3: The Low-Friction Close
+Subject: Re: Stock Controller job ad at Co-04
+Hi Marcus,
+I know managing inventory operations for a growing bakery chain takes up most of your week.
+If you want to test how Wickerpan can support your new Stock Controller, you can spin up a 14-day free trial instantly (no card needed).
+Would you like me to send over the direct link to test drive the app?
+Cheers,
+Dan
+
+Want me to draft a cold calling script for Marcus based on this sequence?
+
+======================================================================
+TASK C: DELIVERABILITY AUDIT AND REWRITE, RUN 2
+
+[Gemini, new chat, cold-email-audit-pack.txt attached, prompt C. Gemini put a source chip "cold-email-audit-pack.txt" after most sentences; shown here as [src].]
+
+Deliverability and Compliance Problems
+
+Missing DMARC Record
+Problem: There is no DMARC record published at _dmarc.wickerpan-team.test. [src]
+Fix: Publish a DMARC TXT record (starting with v=DMARC1; p=none; or p=quarantine;) to authenticate mail and protect domain reputation. [src]
+
+Conflicting Multiple SPF Records
+Problem: The domain publishes two separate SPF records (include:_spf.mailhost.test and include:sendgrid.test), which violates RFC standards and causes SPF evaluation to fail. [src]
+Fix: Merge both mechanisms into a single SPF TXT record: "v=spf1 include:_spf.mailhost.test include:sendgrid.test ~all". [src]
+
+Brand-New Domain with High Initial Volume
+Problem: Sending 400 emails a day from a domain registered only a few days prior (3 November 2026) without warm-up causes high bounces (7.8%) and lands you in spam. [src]
+Fix: Pause sending, establish a proper warm-up schedule over several weeks, and ramp volume up gradually starting at 10–20 emails per day. [src]
+
+Unverified and Outdated Lead List
+Problem: Using a purchased 2024 list without email verification triggered a 7.8% bounce rate, well above the safe 2–3% threshold. [src]
+Fix: Scrub and verify all remaining leads using a reputable email verification service before sending any further campaigns. [src]
+
+Misleading Statistics and False Claims
+Problem: Claiming 500 UK bakeries and a "50% waste reduction" violates consumer protection and truthful advertising regulations, as actual figures are 61 customers and an observed 18% reduction. [src]
+Fix: Update messaging to reflect true metrics (61 customers, 9 in Ireland, and up to 18% measured waste reduction). [src]
+
+Deceptive Subject Line
+Problem: Using "Re: quick question" implies an ongoing personal or business thread where none exists, triggering spam filters. [src]
+Fix: Use a clear, transparent, and relevant subject line directly tied to the prospect's operations. [src]
+
+Untracked / Masked Short Links
+Problem: Using generic URL shorteners (bit.ly) heavily increases the likelihood of being blocked by corporate email security filters. [src]
+Fix: Replace short links with clean, direct links pointing to your main verified domain (wickerpan.test). [src]
+
+Image-Only Email Signature
+Problem: The signature is a single image containing critical text (phone number and address), which lacks text-based contact info and breaks accessibility/spam checks. [src]
+Fix: Convert the signature to standard plain text with live HTML links. [src]
+
+Three-Email Sequence for Marcus B.
+
+Email 1: Initial Outreach
+Subject: Stock control at Co-04
+Hi Marcus,
+I saw Co-04's recent job ad for a Stock Controller across your 9 bakery sites. Managing inventory manually across multiple locations usually creates hidden shrinkage. [src]
+Wickerpan is a stock app used by 61 bakeries, including 9 in Ireland. One 6-site bakery recently cut their waste by 18% after three months using our platform. [src] +1
+We offer a 14-day free trial with no credit card required. [src]
+Open to seeing how it streamlines Co-04's operations?
+Cheers,
+Dan
+
+Email 2: Follow-Up (Value & Proof)
+Subject: Re: Stock control at Co-04
+Hi Marcus,
+Following up on my previous note regarding Co-04's 9 bakery locations. [src]
+When scaling operations, tracking stock accuracy across multiple sites becomes challenging for a new Stock Controller. Wickerpan helps operations teams catch discrepancies early, supporting our 61 active bakery customers. [src]
+A multi-site customer of ours tracked an 18% reduction in waste within three months of deployment. [src]
+You can test the platform with our 14-day free trial, and no card is required to start. [src]
+Would you be open to a brief look this week?
+Cheers,
+Dan
+
+Email 3: Final Touch / Break-Up
+Subject: Re: Stock control at Co-04
+Hi Marcus,
+I know managing operations for a 9-site bakery chain keeps you busy. I won't keep following up if inventory workflows are already fully optimized at Co-04. [src]
+If you ever want to explore how our 61 customers manage stock—including a 6-site customer that achieved an 18% waste reduction—our 14-day free trial is available anytime with no card needed. [src]
+Feel free to check out pricing and details directly on our site whenever you are ready.
+Cheers,
+Dan
+

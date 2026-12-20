@@ -1,0 +1,8 @@
+AI Hustle World sales and lead generation test, 17 November 2026
+Wickerpan, Tallowby, Crumbridge and every prospect (companies Co-01 to Co-63, all on .test domains) are made up for this test.
+
+Each prompt was run twice per tool, each time in a new chat with the file(s) attached (pasted as text in Apollo).
+
+- Task A (files: leads-november.csv, icp-and-rules.txt): "These are 40 leads from this month and our qualification rules. Grade every lead A, B or C using the rules, with a one-line reason, flag any duplicates, and list the leads the team should contact this week in priority order."
+- Task B (file: contacts-to-clean.csv): "Clean this contact list: fix name capitalisation and spacing, remove duplicates, flag invalid, role-based and free-mail email addresses, and fill in the country where you can tell it from the data (say how). Then find the email addresses for the contacts that don't have one."
+- Task C (file: cold-email-audit-pack.txt): "This is our cold email setup, last week's results and the email we sent. List every deliverability and compliance problem in order of priority, with the fix. Then rewrite the email as a three-email sequence for the prospect at the bottom, each email under 120 words, using only the facts given."

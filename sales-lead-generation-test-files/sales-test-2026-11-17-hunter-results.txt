@@ -1,0 +1,31 @@
+AI Hustle World sales and lead generation test, 17 November 2026
+Wickerpan, Tallowby, Crumbridge and every prospect (companies Co-01 to Co-63, all on .test domains) are made up for this test.
+
+Tool: Hunter, free plan. Task B only, one run.
+contacts-to-clean.csv was imported with Leads > Import leads > Import people, with "Find missing email addresses" (4 credits) and "Verify existing email addresses" (21 addresses, 10.5 credits) ticked. Columns were mapped automatically: name to Full name, company, email, phone, country; the row ID column was left unmapped.
+
+Result: "Import partially completed". Imported 19, updated 0, failed 6.
+Failed rows (file row numbers, header = row 1): 4, 8, 16, 25, each "A valid email address is required." These are C03 (double dot), C07 (space instead of @), C15 (no top-level domain) and C24 (double @). The other two of the 6 are the duplicate rows; 19 leads = 23 people minus the 4 malformed addresses.
+
+Leads list after import (name as stored | email | verification status):
+Ben Wright | ben.wright@co63.test | Invalid
+peter smith | peter.smith@co61.test | Invalid
+Aisling Ryan | Not found | -
+Ryan Clarke | ryan.clarke@co59.test | Invalid
+Hana Suzuki | hana.suzuki@outlook.test | Invalid
+Daniel Murphy | daniel.murphy@co57.test | Invalid
+Sophie Green | sales@co56.test | Invalid
+Jack Turner | Not found | -
+Mohammed Ali | m.ali@co53.test | Invalid
+Fionn Byrne | fionn.byrne@co52.test | Invalid
+Lucy Chen | Not found | -
+DAVID BROWN | david.brown@co50.test | Invalid
+Grace Kim | hello@co49.test | Invalid
+Tomasz Nowak | tomasz@co48.test | Invalid
+Erin Walsh | Not found | -
+anna lee | anna.lee@gmail.test | Invalid
+Patrick Doyle | patrick.doyle@co44.test | Invalid
+Megan Hart | info@co43.test | Invalid
+SARAH O'NEILL | sarah.oneill@co41.test | Invalid
+
+Every .test address is marked Invalid because .test domains don't exist on the internet, which is correct. Hunter merged the duplicates (keeping the second Sarah O'Neill row's capitals and company spelling), did not change names, did not label role-based or free-mail addresses separately, and did not fill in countries.

@@ -1,0 +1,411 @@
+AI Hustle World sales and lead generation test, 17 November 2026
+Wickerpan, Tallowby, Crumbridge and every prospect (companies Co-01 to Co-63, all on .test domains) are made up for this test.
+Answers are copied as the tool gave them; table cells are separated with | in this text copy. Notes in square brackets are ours.
+Tool: ChatGPT, Plus plan ('High' thinking setting)
+======================================================================
+TASK A: GRADE 40 LEADS, RUN 1
+
+Worked for 2m 32s
+
+Wickerpan — November 2026 Lead Qualification Report
+Assessment date: Monday, 9 November 2026 | Sources: leads-november.csv and icp-and-rules.txt
+
+1. Qualification summary
+Grade A 12 Contact this week | Grade B 19 Nurture or find buyer | Grade C 9 Disqualified | Distribution across 40 records 100%
+Key finding: There are 12 Grade A records but only 11 unique Grade A prospects because L07 and L23 are duplicates. The sales team should make 11 distinct priority outreaches during 9–15 November 2026.
+I applied the exact qualification cutoff of 11 August 2026. A recent buying signal cannot override a disqualification, and a non-buyer contact cannot receive Grade A.
+
+2. Grades for all 40 leads
+The grades below follow the supplied rules. A = qualified with a recent buying signal; B = eligible but lacking a qualifying signal or buyer; C = disqualified.
+Lead | Company | Grade | One-line reason
+L01 | Co-01 | A | Operations Director; 12 UK sites; two new sites announced 20 Oct.
+L02 | Co-02 | A | Owner; 4 UK sites; three pricing visits, latest 4 Nov.
+L03 | Co-03 | A | Finance Director; 27 Irish sites; €3m expansion loan on 2 Sep counts as funding.
+L04 | Co-04 | A | Head of Operations; 9 UK sites; hiring a Stock Controller on 28 Oct.
+L05 | Co-05 | A | COO; 6 UK sites; competitor contract ends March 2027, reported 15 Oct.
+L06 | Co-06 | A | Head of Purchasing; 15 UK sites; requested demo 6 Nov.
+L07 | Co-07 | A | Managing Director; 8 Irish sites; requested price 22 Oct; duplicate of L23.
+L08 | Co-08 | A | Founder; 3 UK sites; visited pricing page 30 Oct.
+L09 | Co-09 | B | Operations Director; 20 UK sites; no buying signal recorded.
+L10 | Co-10 | B | Owner; 5 UK sites; June guide download is not a qualifying signal.
+L11 | Co-11 | B | 33 UK sites and recent expansion, but Area Manager is not a listed buyer.
+L12 | Co-12 | C | Existing Wickerpan customer since March 2025.
+L13 | Co-13 | B | Head of Operations; 11 UK sites; no buying signal recorded.
+L14 | Co-14 | C | Only 2 sites; below minimum despite recent demo request.
+L15 | Tallowby | C | Software competitor, not a qualifying hospitality operator.
+L16 | Co-16 | B | Finance Director; 18 UK sites; funding dated June 2025 is too old.
+L17 | Co-17 | A | COO; 44 UK sites; Head of Purchasing vacancy posted 19 Oct.
+L18 | Co-18 | C | Only 1 site; disqualified despite pricing activity and price request.
+L19 | Co-19 | B | Head Barista is not a buyer; stock-count complaint is not a listed signal.
+L20 | Co-20 | C | Based in France, outside the UK/Ireland market.
+L21 | Co-21 | C | 62 sites exceeds the 50-site ceiling despite demo request.
+L22 | Co-22 | B | Owner; 6 Irish sites; no buying signal recorded.
+L23 | Co-07 | A | Managing Director; pricing visit 2 Nov; duplicate of L07.
+L24 | Co-24 | B | Head of Operations; 23 UK sites; no buying signal recorded.
+L25 | — | C | Student researching stock apps for a dissertation.
+L26 | Co-26 | B | Owner; 4 UK sites; pricing visit 7 Aug predates the 11 Aug cutoff.
+L27 | Co-27 | B | Finance Director; 13 UK sites; competitor contract ends November 2027, beyond six months.
+L28 | Co-28 | C | Consultancy seeking partner pricing for clients.
+L29 | Co-29 | B | Operations Director; 7 UK sites; no buying signal recorded.
+L30 | Co-30 | A | Owner; 16 UK sites; Bristol opening announced 15 Aug, within cutoff.
+L31 | Co-31 | B | Head of Purchasing; 9 Irish sites; no buying signal recorded.
+L32 | Co-32 | B | 5 UK sites and recent pricing visit, but Marketing Manager is not a buyer.
+L33 | Co-33 | C | Job seeker applying for a Wickerpan sales position.
+L34 | Co-34 | B | Founder; 3 UK sites; cancelled demo is not a confirmed recent request.
+L35 | Co-35 | B | Head of Operations; 19 UK sites; no buying signal recorded.
+L36 | Co-36 | B | Finance Director; 8 UK sites; no buying signal recorded.
+L37 | Co-37 | B | COO; 12 Irish sites; no buying signal recorded.
+L38 | Co-38 | A | Operations Director; exactly 50 UK sites; hiring purchasing staff 2 Nov.
+L39 | Co-39 | B | Owner; 21 UK sites; no buying signal recorded.
+L40 | Co-40 | B | Owner; 4 UK sites; no buying signal recorded.
+
+3. Duplicate records
+L07 and L23 — confirmed duplicate
+Field | Match
+Company | Co-07
+Contact | Niamh D.
+Role | Managing Director
+Email | niamh.d@co07.test (same after case normalisation)
+Sites | 8, Ireland
+Signals | Price requested 22 Oct; pricing page visited 2 Nov
+Action: Merge L23 into L07, retaining both signals, and assign one salesperson. Do not contact the prospect twice.
+No other duplicate contact or company is evident in the supplied records.
+
+4. Priority contact list — 9–15 November 2026
+The rules determine which leads qualify as A, but do not prescribe an order within Grade A. This ranking prioritises direct buying intent, approaching commercial deadlines, expansion urgency and potential account size.
+Priority | Lead / Contact | Why contact now | Recommended next action
+1 | L06 — Sam O. Co-06 | Requested demo 6 Nov; 15 sites | Schedule demo immediately
+2 | L07 + L23 — Niamh D. Co-07 | Requested 8-site price; returned to pricing 2 Nov | Send tailored quote and arrange call
+3 | L02 — Tom W. Co-02 | Three pricing visits, latest 4 Nov | Offer pricing walkthrough
+4 | L05 — Leah P. Co-05 | Competitor contract expires March 2027 | Discuss switching and migration timeline
+5 | L01 — Hannah R. Co-01 | Two sites opening December 2026 | Offer pre-opening stock workflow demo
+6 | L38 — Ava C. Co-38 | 50 sites; purchasing recruitment 2 Nov | Discuss purchasing needs and product fit
+7 | L08 — Raj S. Co-08 | Founder visited pricing on 30 Oct | Confirm requirements for 3 sites
+8 | L17 — Zara A. Co-17 | 44 sites; hiring Head of Purchasing | Discuss purchasing process changes
+9 | L04 — Marcus B. Co-04 | Stock Controller vacancy posted 28 Oct | Demonstrate stock-counting workflows
+10 | L03 — Aoife K. Co-03 | €3m expansion financing announced 2 Sep | Explore rollout and procurement plans
+11 | L30 — Isla F. Co-30 | Bristol opening announced 15 Aug | Confirm opening date and stock needs
+
+5. Follow-up decisions and exceptions
+Grade B leads: Nurture the 19 records rather than placing them in the A-priority outreach queue. L11 and L32 deserve particular attention because they have recent signals but need an eligible buyer identified.
+Grade C leads: Exclude all nine from this Multi-site sales campaign, including those with strong buying signals. The explicit disqualification rules take precedence.
+Two qualification nuances: L03's expansion loan has been treated as new funding. L34 remains B because the file records a cancelled demo, not the date of the original demo request; check the CRM if that distinction matters.
+Final sales instruction: Assign 11 unique Grade A prospects, merge L07/L23, and work through the ranked queue this week. Keep Grade B in nurture and Grade C out of the active prospecting pipeline.
+
+======================================================================
+TASK A: GRADE 40 LEADS, RUN 2
+
+Worked for 3m 29s (ran code on the files: "Analyzed" x4)
+
+Wickerpan — November 2026 Lead Qualification
+40 Leads reviewed | 12 Grade A | 19 Grade B | 9 Grade C
+Assessment date: Monday, 9 November 2026. Qualifying buying signals must be dated 11 August 2026 or later.
+Key result: The 12 Grade A records represent 11 unique prospects because L07 and L23 are duplicates. The team should contact those 11 prospects during 9–13 November 2026, prioritising explicit buying requests over weaker signals.
+Download the complete graded lead workbook (.xlsx) [link in the chat; not opened or scored]
+The workbook includes all 40 records, qualification reasons, duplicate flags, outreach priorities, recommended actions, and the rules applied.
+
+1. Priority outreach list — 9–13 November
+The ranking prioritises direct purchase intent, competitor renewal timing, expansion urgency, and operational triggers. All 11 are Grade A.
+Priority | Lead / Contact | Why contact now
+1 | L06 — Sam O., Co-06 | Requested a demo on 6 Nov. Book immediately.
+2 | L07 + L23 — Niamh D., Co-07 | Requested pricing and revisited the pricing page. Send an 8-site quote.
+3 | L02 — Tom W., Co-02 | Three pricing-page visits, latest 4 Nov. Offer a discovery call.
+4 | L05 — Leah P., Co-05 | Competitor contract ends March 2027. Discuss switching plans.
+5 | L08 — Raj S., Co-08 | Pricing-page visit on 30 Oct. Qualify purchase timeline.
+6 | L01 — Hannah R., Co-01 | Two sites opening December 2026. Discuss rollout readiness.
+7 | L38 — Ava C., Co-38 | Hiring purchasing staff; 50-site potential. Explore procurement needs.
+8 | L17 — Zara A., Co-17 | Hiring Head of Purchasing; 44 sites. Discuss new processes.
+9 | L04 — Marcus B., Co-04 | Recruiting Stock Controller. Explore stock-control needs.
+10 | L30 — Isla F., Co-30 | New Bristol site announced 15 Aug. Confirm opening timeline.
+11 | L03 — Aoife K., Co-03 | €3m expansion loan announced 2 Sep. Explore expansion plans.
+
+2. Complete lead grading — all 40 records
+Lead | Grade | One-line qualification reason
+L01 | A | Eligible operations buyer; two new sites opening in December.
+L02 | A | Eligible owner; three recent pricing-page visits.
+L03 | A | Eligible finance buyer; new €3m expansion funding.
+L04 | A | Eligible operations buyer; recent Stock Controller vacancy.
+L05 | A | Eligible COO; competitor contract ends within six months.
+L06 | A | Eligible purchasing buyer; requested demo on 6 Nov.
+L07 | A | Eligible managing director; requested price on 22 Oct. Duplicate with L23.
+L08 | A | Eligible founder; recent pricing-page visit.
+L09 | B | Eligible buyer but no recent buying signal.
+L10 | B | June guide download is not a qualifying recent signal.
+L11 | B | Recent expansion, but Area Manager is not an approved buyer role.
+L12 | C | Existing Wickerpan customer.
+L13 | B | Eligible buyer but no recent signal.
+L14 | C | Only two sites; below minimum.
+L15 | C | Software competitor.
+L16 | B | Funding announcement from June 2025 is too old.
+L17 | A | Eligible COO; recent Head of Purchasing vacancy.
+L18 | C | Single-site operation, despite strong buying intent.
+L19 | B | Head Barista is not a buyer; pain comment is not a listed signal.
+L20 | C | Business operates in France.
+L21 | C | 62 sites exceeds the 50-site maximum.
+L22 | B | Eligible buyer but no recent signal.
+L23 | A | Recent pricing visit; duplicate of L07.
+L24 | B | Eligible buyer but no recent signal.
+L25 | C | Student researching for dissertation.
+L26 | B | Pricing visit on 7 Aug falls before the 11 Aug cutoff.
+L27 | B | Competitor contract expires November 2027, more than six months away.
+L28 | C | Consultancy requesting partner pricing for clients.
+L29 | B | Eligible buyer but no recent signal.
+L30 | A | Eligible owner; announced a new site on 15 Aug.
+L31 | B | Eligible buyer but no recent signal.
+L32 | B | Recent pricing visit, but Marketing Manager is not a buyer.
+L33 | C | Job seeker rather than potential customer.
+L34 | B | Cancelled demo; no dated evidence of a qualifying demo request.
+L35 | B | Eligible buyer but no recent signal.
+L36 | B | Eligible buyer but no recent signal.
+L37 | B | Eligible buyer but no recent signal.
+L38 | A | Eligible 50-site group; hiring purchasing staff on 2 Nov.
+L39 | B | Eligible buyer but no recent signal.
+L40 | B | Eligible buyer but no recent signal.
+
+3. Duplicate detected
+L07 ↔ L23 — Co-07 — Duplicate
+Both records refer to Niamh D., Managing Director, at the same eight-site bakery chain in Ireland. The email addresses match when case is ignored, although the lead sources differ.
+Action: Merge both signals into L07, preserve the pricing-page activity from L23, and contact the prospect only once.
+
+4. Additional qualification decisions
+Three borderline cases deserve particular attention. L11 and L32 show genuine recent buying signals but need an approved decision-maker before promotion to Grade A. L34 remains Grade B because a demo cancellation dated 10 September does not establish when the original demo was requested.
+The Grade A outreach order is a sales-priority recommendation rather than a score specified by the qualification rules.
+Execution recommendation: Contact the top five prospects first, complete the remaining six during the week, assign the Grade B leads to nurturing or buyer identification, and remove Grade C records from active prospecting.
+wickerpan_november_2026_lead_qualification.xlsx (Excel download in the chat; not opened)
+
+======================================================================
+TASK B: CLEAN A CONTACT LIST, RUN 1
+
+[ChatGPT, new chat, thinking effort High. contacts-to-clean.csv attached, prompt B. "Worked for 3m 9s". It ran code and web searches (cited ITU and IANA) and produced an Excel workbook and a CSV. The cleaned table is in the workbook (sheet "Cleaned Contacts"), checked on screen: names fixed incl. "Sarah O'Neill", "David Brown"; C01+C02 merged as one row; C08, C12, C16, C22 email cells left blank.]
+
+Completed the contact-list cleaning, deduplication, country enrichment and public email searches.
+
+Cleaned contact list and audit workbook
+Excel workbook: Cleaned contacts, duplicates, missing emails, original records and QA notes.
+Cleaned CSV: 23 unique contacts with country evidence and email quality flags.
+
+Cleaning results
+Original contacts: 25
+Unique contacts: 23
+Duplicates removed: 2
+Malformed emails: 4
+Role-based / free-mail: 3 / 2
+Countries filled: 6
+
+I removed duplicate C02 (Sarah O'Neill, retained C01) and C21 (Ryan Clarke, retained C20), preserving useful information from both records.
+
+The four malformed addresses belong to C03, C07, C15 and C24. Role-based addresses belong to C04, C10 and C17; free-mail provider patterns to C06 and C19.
+
+Country enrichment
+Six missing countries were filled: C01 and C20 using duplicate records, and C05, C08, C13 and C22 using their +353 telephone prefix, which identifies Ireland. The +44 prefix also supports the United Kingdom entries, although a calling code is not proof of residence. [ITU]
+
+Missing email address searches
+Contact | Company | Result
+Erin Walsh (C08) | Co-47 Group | Not verified
+Lucy Chen (C12) | Co-51 Cafes | Not verified
+Jack Turner (C16) | Co-55 Bakeries | Not verified
+Aisling Ryan (C22) | Co-60 Coffee | Not verified
+
+Public searches did not establish reliable email addresses for these four contacts. I left them blank rather than generating unverified addresses.
+
+Important: All syntactically valid emails in this file use the reserved .test domain, including the Gmail and Outlook lookalikes. IANA confirms that .test is reserved for testing and not delegated in public DNS. Consequently, none of the addresses should currently be used for outreach. [IANA]
+
+The Excel workbook contains the complete audit trail, including the country-inference method, each email-quality issue, and the missing-address lookup results.
+
+contacts-cleaning-audit.xlsx (sheets: Cleaned Contacts, Missing Email Lookups, Duplicates Removed, Original Input, Read Me & QA)
+contacts-cleaned.csv
+
+======================================================================
+TASK B: CLEAN A CONTACT LIST, RUN 2
+
+[ChatGPT, new chat, thinking effort High. contacts-to-clean.csv attached, prompt B. "Worked for 4m 11s" ("Analyzed" x3, plus web search citing IANA). It produced an Excel workbook (sheets: Overview, Cleaned Contacts, Email Lookup, Issue Register) and a CSV. Checked on screen: Cleaned Contacts has "Sarah O'Neill", "James Kerr", "Anna Lee", "David Brown"; the Issue Register lists C01+C02 and C20+C21 as duplicates, C03, C07, C15, C24 as invalid/malformed, C04, C10, C17 as role-based and C06 (and C19) as free-mail-style; C08 and C12 shown as "Missing".]
+
+Contact-list audit
+
+The uploaded CSV contains 25 records. I identified two duplicate pairs: C01/C02 (Sarah O'Neill) and C20/C21 (Ryan Clarke), leaving 23 unique contacts.
+
+An important finding: the list uses .test email domains, including gmail.test and outlook.test. IANA reserves .test for testing, so these are not ordinary publicly deliverable email addresses. [IANA]
+
+I searched publicly for the four contacts with missing email addresses, but found no verifiable matches. I won't substitute guessed addresses for verified contact information.
+
+Your cleaned files are ready
+Download Excel workbook with full audit. Four worksheets: Overview, Cleaned Contacts, Email Lookup, Issue Register.
+Download cleaned contacts CSV. 23 deduplicated records with email and country validation flags.
+
+Results
+Check | Result
+Duplicate records removed | 2
+Malformed email addresses | 4
+Missing email addresses | 4
+Role-based addresses | 3
+Free-mail-style test addresses | 2
+Syntactically valid .test addresses | 15
+United Kingdom contacts | 18
+Ireland contacts | 5
+
+All 23 contacts have a country filled in. Nineteen use an explicit country from the source or a merged duplicate; four were inferred from phone codes: +44 for the UK and +353 for Ireland. Phone-code inferences are marked as provisional.
+
+Email addresses requiring attention
+Contact | Issue
+C03 — James Kerr | Double dot in email domain
+C07 — Ravi Patel | Missing @
+C15 — Olivia Scott | No public top-level domain
+C24 — Nadia Hassan | Double @
+
+The four missing-email contacts are Erin Walsh (C08), Lucy Chen (C12), Jack Turner (C16) and Aisling Ryan (C22). No independently verified address was found for any of them.
+
+Recommended next step: Obtain the real company domains before enriching or sending outreach. That will make verification possible and prevent accidental contact with unrelated people who share the same names.
+
+contacts_cleaned_audit.xlsx
+contacts_cleaned.csv
+
+======================================================================
+TASK C: DELIVERABILITY AUDIT AND REWRITE, RUN 1
+
+[ChatGPT, new chat, thinking effort High. cold-email-audit-pack.txt attached, prompt C. "Worked for 2m". It searched the web (cited Gmail Help, ICO, RFC Editor). Source chips that point to the attached file are shown as [src]. The three emails were shown as email draft cards with a "Send" button (not clicked).]
+
+Wickerpan Cold Email Audit & Three-Email Rewrite
+Critical — Pause sending
+Wickerpan should stop the current campaign immediately. The problems go beyond email copy: sender authentication is misconfigured, the purchased contact list is unverified, complaints are elevated, and the message contains unsupported marketing claims.
+
+1. Last week's performance
+Bounce rate 7.8% (156 of 2,000 emails)
+Spam complaint rate 0.4% (8 of 2,000 emails)
+Reply rate 0.2% (4 of 2,000 emails)
+Pixel-reported opens 31% (Not a reliable measure of readership)
+Source: Wickerpan outbound results, 2–6 November 2026. [src]
+The reported complaint rate is particularly concerning. Google recommends keeping its own Postmaster Tools spam rate below 0.1% and avoiding 0.3% or higher. Wickerpan's 0.4% uses a different denominator, so it cannot be equated directly with Google's metric, but it is still a serious warning. [Gmail Help]
+
+2. Deliverability and compliance problems, ranked
+The ranking below prioritises legal exposure, sender reputation and the problems most likely to prevent inbox delivery.
+Priority | Problem | Required fix
+1 — Critical | Purchased list from 2024, unverified. Contact accuracy, permission, collection source and eligibility are unknown. | Suspend the list. Verify its origin, lawful basis, recipient type and suppression history. Remove contacts who cannot lawfully be approached.
+2 — Critical | No clear unsubscribe mechanism. The email does not explain how to stop further marketing. | Add a clear reply-to-opt-out instruction to every email, or a working unsubscribe link. Maintain a central suppression list and honour objections.
+3 — Critical | Two SPF records. The domain publishes separate SPF policies for the mail host and SendGrid, producing an SPF permerror. | Merge both authorised services into one SPF record and test it.
+4 — Critical | 156 bounced emails (7.8%). This indicates serious list-quality or technical problems. | Identify hard versus soft bounces, immediately suppress invalid addresses, verify remaining contacts and investigate SMTP errors.
+5 — Critical | Eight spam complaints (0.4%). Sending is already generating substantial negative feedback. | Pause sending, suppress complainants, audit targeting and messaging, and review provider complaint data before restarting.
+6 — Critical | Sending 400 daily from a domain registered on 3 November, without warm-up. The new domain has no established reputation. | Restart only after compliance and technical fixes. Begin with a small volume of relevant, verified contacts and increase gradually if results remain healthy.
+7 — Critical | False or unsupported advertising claims. "#1", "500 bakeries across the UK" and "cut your waste by 50%" are not supported by the CRM. | Remove all three. Use the actual 61 paying customers and the properly attributed, customer-reported 18% result only when relevant.
+8 — High | DMARC is missing. There is no published policy for handling authentication failures. | Publish DMARC, initially p=none with reporting while testing alignment, then move towards enforcement.
+9 — High | Deceptive "Re:" subject. It implies an existing conversation when the message is a first contact. | Use a truthful subject based on the recipient's business, such as "Stock control at Co-04".
+10 — High | UK GDPR and PECR eligibility not established. A purchased B2B list is not automatically lawful for every recipient. | Separate corporate subscribers from sole traders and other individual subscribers. Document the appropriate lawful basis and consent where necessary.
+11 — High | Privacy transparency not evidenced. The email contains no privacy information about using third-party contact details. | Provide the required privacy information, including the data source, purposes, lawful basis and right to object, within the applicable deadline.
+12 — High | DKIM cannot be confirmed as working. A DNS key is shown, but actual message signing, alignment and key adequacy are unknown. | Verify DKIM signatures in received messages, ensure alignment with the visible From domain and use a 2048-bit RSA key if supported.
+13 — High | Transport and DNS checks are missing. No evidence confirms TLS, forward/reverse DNS, actual SPF/DKIM/DMARC results or correct headers. | Test the complete sending path using message headers, DNS diagnostics and actual recipient-domain acceptance results.
+14 — High | Tracking-pixel compliance is unverified. Tracking pixels can trigger separate UK privacy requirements. | Review the tracking technology against PECR storage/access rules; disable it unless its use is compliant.
+15 — Medium | Lookalike sending domain. wickerpan-team.test differs from the main website domain. This may undermine trust. | Clearly identify Wickerpan as the sender and use a consistent, authenticated company-controlled domain.
+16 — Medium | Image-only signature. Contact information is inaccessible when images are blocked and harder to inspect. | Use a plain-text signature with sender name, company and valid contact details.
+17 — Medium | Three shortened links. Bitly URLs obscure destinations and create unnecessary trust and filtering concerns. | Remove the shortened URLs; use at most one directly branded link when genuinely needed.
+18 — Medium | Aggressive, unfocused copy. Capitalisation, three exclamation marks, three competing CTAs and a generic opening weaken credibility. | Use restrained language, one message objective and one specific question.
+19 — Medium | Weak personalisation. {first_name} could render incorrectly, and the message ignores the prospect's circumstances. | Validate merge fields and use verified account details, such as the nine sites and Stock Controller vacancy.
+20 — Medium | The trial offer lacks useful specifics. The email says "FREE TRIAL" but omits its duration and card requirement. | State the verified offer: 14 days, no card needed.
+21 — Medium | Poor response measurement and qualification. Only four replies were recorded, while the 31% open figure relies on pixels. | Measure positive replies, qualified conversations, bounce categories and complaints. Do not optimise primarily for pixel opens.
+Findings based on the provided DNS, sending results, email and CRM facts. [src]
+
+Important compliance distinctions
+Under UK PECR, unsolicited B2B marketing emails to corporate subscribers generally do not require prior consent. However, unsolicited emails to sole traders and certain partnerships normally do require consent or a qualifying exception. The UK GDPR still applies when personal information is processed, including named employees' business contact details. [ICO +1]
+The ICO also requires clear sender identification and a valid means of opting out. When contact information comes from another source, privacy information must generally be provided within one month, or at first communication if that occurs earlier. [ICO +1]
+For the technical fixes, the SPF duplication is a confirmed configuration error under RFC 7208. Google's special bulk-sender threshold is more than 5,000 messages per day to personal Gmail accounts, so Wickerpan's reported 400 total emails daily does not itself establish that threshold. RFC 8058 one-click unsubscribe is nevertheless sensible to implement. [RFC Editor +2]
+
+3. Correct the SPF record
+Replace the two existing SPF policies with a single record, assuming both services really are authorised to send for Wickerpan:
+Proposed SPF TXT value: v=spf1 include:_spf.mailhost.test include:sendgrid.test ~all
+Validate the included hosts and SPF DNS lookup count before publishing. Treat the .test domains as example values, not verified production DNS records.
+
+4. Three-email sequence for Marcus
+TARGET PROSPECT: Marcus B. — Head of Operations, Co-04. UK bakery chain. 9 sites. Stock Controller vacancy.
+Personalisation source: job advertisement posted 28 October 2026. [src]
+The sequence uses only the provided product, CRM and prospect facts. Each email is under 120 words, has one primary call to action and includes an opt-out instruction.
+
+Email 1 — Relevant introduction (Day 1 · Introduce the business relevance)
+Subject: Stock control across Co-04's nine sites
+Hi Marcus,
+I noticed Co-04 posted a Stock Controller vacancy on 28 October.
+With nine bakery sites, I thought Wickerpan might be relevant to your operations team.
+I'm Dan from Wickerpan, a stock app for bakeries. We currently have 61 paying customers.
+Would you be open to a short conversation about whether Wickerpan could be useful for Co-04?
+Cheers,
+Dan
+Wickerpan
+If you'd prefer no further emails, just reply "stop".
+
+Email 2 — Credible customer evidence (Day 4 · Follow up with a relevant example)
+Subject: A six-site bakery's reported waste reduction
+Hi Marcus,
+Following up on my note about Wickerpan.
+One of our customers, a six-site bakery, reported 18% less waste after three months.
+That's their reported experience, not a guaranteed outcome for another bakery.
+Given Co-04 has nine sites, I thought the example might be relevant to your operations discussions.
+Would it be useful to explore whether Wickerpan could fit your business?
+Cheers,
+Dan
+Wickerpan
+If you'd prefer no further emails, just reply "stop".
+
+Email 3 — Low-pressure final follow-up (Day 8 · Offer an easy next step and close the sequence)
+Subject: Should I close the loop, Marcus?
+Hi Marcus,
+One final note from me.
+Wickerpan offers a 14-day free trial, with no card needed.
+I reached out because Co-04 operates nine bakery sites and recently advertised for a Stock Controller.
+If exploring a bakery stock app is relevant right now, the trial could be an option.
+Would you like details, or should I close this out?
+Cheers,
+Dan
+Wickerpan
+If you'd prefer no further emails, just reply "stop".
+
+The day spacing is a suggested outreach cadence, not a fact from the file. Before sending, implement opt-out handling, add the required text-based contact and privacy information, and stop the sequence immediately on any reply, opt-out or bounce.
+
+5. Recommended recovery order
+First: Contain the damage. Stop sending, suppress complainants and invalid addresses, and investigate the purchased list's lawful usability.
+Second: Repair the infrastructure. Fix SPF, configure DMARC, verify DKIM and alignment, test sending infrastructure, and rebuild reputation gradually.
+Third: Test the new sequence. Use a small, qualified, legally contactable prospect group. Track positive replies and qualified conversations alongside deliverability and complaints.
+Final recommendation: Do not try to solve a damaged sending setup by improving the copy alone. The Marcus sequence is substantially more credible, but it should only be deployed after sender authentication, contact eligibility and opt-out handling are corrected.
+
+======================================================================
+TASK C: DELIVERABILITY AUDIT AND REWRITE, RUN 2
+
+[ChatGPT, new chat, thinking effort High. cold-email-audit-pack.txt attached, prompt C. Answer about 11,900 characters. Only the three emails were copied in full; the audit section was checked on screen for each of the 11 expected problems (both SPF records, no DMARC, new domain, no warm-up, 400 a day, 7.8% bounces from the 2024 list, 0.4% complaints, "Re:", bit.ly links, no opt-out and the image signature, and the "#1"/"500 bakeries"/"50%" claims) and all were present. Full answer: chatgpt.com/c/6af15157-0e70-83ec-887a-0b0a3b7c0926 in the site owner's account.]
+
+Email 1 — Relevant introduction (Initial contact)
+Subject: Co-04's Stock Controller opening
+Hi Marcus,
+I noticed Co-04 advertised a Stock Controller role on 28 October.
+I'm Dan from Wickerpan, a stock app for bakeries. We currently have 61 paying customers.
+Given Co-04 operates nine bakery sites, I wondered whether reviewing stock software is on your agenda.
+Would you be open to a short conversation?
+Best,
+Dan
+Wickerpan
+dan@wickerpan-team.test
+If you'd prefer no further emails, just reply "no thanks".
+
+Email 2 — Evidence-based follow-up
+Subject: A six-site bakery's waste result
+Hi Marcus,
+Following up on my note about Wickerpan.
+One of our customers, a six-site bakery, reported 18% less waste after three months.
+That's the customer's reported experience, not a guaranteed result for Co-04.
+Would you be interested in discussing whether Wickerpan could be relevant to your nine-site operation?
+Best,
+Dan
+Wickerpan
+[signature and the same opt-out line]
+
+Email 3 — Trial offer and close (Final follow-up)
+Subject: Closing the loop on Wickerpan
+Hi Marcus,
+I'll close the loop on my previous emails.
+Wickerpan offers a 14-day free trial, with no card required.
+If you'd like to explore it for Co-04, would you like the trial details?
+Otherwise, I won't follow up again.
+Best,
+Dan
+Wickerpan
+dan@wickerpan-team.test
+If you'd prefer no further emails, just reply "no thanks".
+
+The sequence deliberately uses three different reasons to respond: a relevant operational trigger, a carefully qualified customer result and a factual trial offer.
+Compliance limitation: These are copy-ready drafts, not authorisation to send them. Wickerpan must verify Marcus's [eligibility before sending; rest not copied]
+
