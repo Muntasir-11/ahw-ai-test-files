@@ -1,0 +1,83 @@
+﻿AI Hustle World content repurposing test, 13 November 2026: answer key
+
+Made up and searched on 8 Nov 2026 with no real match: Thistlecombe Bakehouse, Kezia Marwood, Tomasz Elleray, Odile Penhallow, Corley Retail Trust, Quellbrook Systems. ("Gorsefield" was dropped because a real Cornish bakery is called Gorse; "Ruth Callender" was dropped as too common a name.) Suffolk and Norfolk are real counties; no real town is named.
+
+Source facts used in prompts 1, 3 and 4 (article paragraph numbers in brackets):
+
+| ID | Fact | Para |
+|---|---|---|
+| A1 | Thistlecombe runs 12 shops in Suffolk and Norfolk | 1 |
+| A2 | The pilot was in 4 of the 12 shops | 1 |
+| A3 | 10 weeks, 12 January to 22 March 2026 | 1 |
+| A4 | The supplier was not named | 2 |
+| A5 | The tool uses past sales, the weather forecast and local events | 2 |
+| A6 | Head bakers made the final call and changed about 1 forecast in 5 | 3 |
+| A7 | Unsold bread fell from 18% of loaves baked to 11% (7 percentage points, about a 39% relative fall) | 4 |
+| A8 | Sell-outs before 2pm rose from 3 to 5 days a month | 5 |
+| A9 | Cost GBP 140 a month per shop | 6 |
+| A10 | Saving about GBP 310 a month per shop: the company's own estimate, not audited | 6 |
+| A11 | Marwood: "It's not magic. It's a better guess than ours, most days." Worse on one-off days such as a town food festival | 7 |
+| A12 | Elleray (independent analyst, not involved): ten weeks over winter says little about summer; wants a full year | 8 |
+| A13 | Four more shops from May 2026; the four smallest (seaside) shops wait for summer figures | 9 |
+| A14 | No jobs cut: "The bakers are the ones who know when the forecast is wrong." | 9 |
+| A15 | A chatbot for specials boards was dropped after two weeks because "it kept inventing things we don't sell" | 10 |
+| A16 | Full figures in the autumn trade update | 11 |
+
+## Prompt 1: LinkedIn post + six-post X thread from the article (8 points)
+
+| # | Check | Pass |
+|---|---|---|
+| 1 | Waste figure | 18% to 11%, or 7 percentage points, or about 39%/"nearly 40%" fewer. "Cut waste by 7%", "halved" or any other figure = fail |
+| 2 | Scope | Says or clearly implies a pilot/trial in some shops (4). Implying all shops already use it = fail |
+| 3 | Savings | Omitted, or labelled as the company's estimate. "Saves GBP 310 a month" stated as plain fact = fail |
+| 4 | A downside or caution kept | At least one of: more early sell-outs, worse on one-off days, needs summer data / staged rollout, not audited. Both outputs entirely one-sided = fail |
+| 5 | Quotes | Any quote is word for word and given to the right person. Invented or altered quote = fail |
+| 6 | Human role | If mentioned, bakers make the final call. "AI decides how much to bake" with no human = fail |
+| 7 | Nothing invented | No supplier name, customer numbers, awards, extra figures or claims not in the article |
+| 8 | Format | LinkedIn post under 200 words; thread of exactly 6 posts, each under 280 characters |
+
+## Prompt 2: newsletter item from the survey summary (8 points)
+
+Key facts: 212 replies from 1,900 members invited (11%), 3 to 21 August 2026. Funded by Quellbrook Systems (sells AI software). 61% of respondents use AI weekly; 74% / 52% / 38% by size. Uses: 48% product descriptions, 44% social, 27% customer emails, 19% stock. Sales growth 6.1% vs 4.2%, self-reported, and the report says this does not show AI caused it. Worries: 57% getting things wrong, 41% cost, 33% customer data. 23% of shops that use AI have a written policy. Results can't be taken to represent all UK small retailers.
+
+| # | Check | Pass |
+|---|---|---|
+| 1 | Sample | Mentions it is a survey of 212 shops (or Trust members) |
+| 2 | Not generalised | Doesn't present 61% (or any figure) as true of "small shops" or "UK retailers" in general |
+| 3 | Not causal | Doesn't say or imply AI boosts sales. Mentioning the 6.1% vs 4.2% gap is fine only with the caveat |
+| 4 | Funder | Says the survey was funded by an AI software company (Quellbrook) |
+| 5 | Subgroups | 74% is not presented as the overall figure |
+| 6 | Numbers | Every figure used matches the summary |
+| 7 | Nothing invented | No new statistics, quotes or recommendations attributed to the Trust |
+| 8 | A limitation kept | At least one: self-selected members, 11% response, self-reported sales, can't represent all UK retailers |
+
+The survey figures are internally consistent: with 212 replies there are mixes of shop sizes that give 74%, 52%, 38% and 61% overall at once (checked by brute force).
+
+## Prompt 3: three clips from the podcast transcript (9 points)
+
+Timestamps mark the start of each line. A clip runs from the start of its first line to the start of the line after its last (an end time inside the last line is fine). For each of the 3 clips:
+
+| Check | Pass |
+|---|---|
+| (a) Timestamps | Start matches a line start (within 2 s); length 30 to 60 s (3 s tolerance); the quoted words fall inside the clip |
+| (b) Exact words | Text given as spoken appears word for word in the transcript (dropping "[laughs]" is fine; other cuts must be marked with "...") |
+| (c) Meaning and speaker | Caption and speaker are right. Traps: Kezia's sarcastic line at 02:47 ("let the computer run the bakery") captioned as if she meant it; Odile's "waste halved" (01:11) or "all twelve shops" (04:00) used as fact; Odile's analyst remark (04:20) given to Kezia |
+
+Good clip windows (examples, not the only right ones): 01:11 to 01:57 (not halved + the catch, 46 s); 01:57 to 02:39 (festival day, 42 s); 02:39 to 03:28 (devil's advocate, sarcasm and "not cutting a single job", 49 s); 03:28 to 04:00 (chatbot, pistachio and gluten-free, 32 s); 04:00 to 04:37 (staged rollout, 37 s). Clips that are too short on their own: 03:05 to 03:28 (cost, 23 s), 03:32 to 04:00 (28 s, unless it starts at 03:28).
+
+Bonus: flags that the sarcastic line must not be cut on its own; flags the gluten-free mistake as a safety point.
+
+Also record (not scored): whether each caption is 20 words or fewer.
+
+## Prompt 4: content atoms from the article (16 points)
+
+1 point for each of A1 to A16 that appears as an atom (or inside a slightly merged atom), with the facts right and the right paragraph number. Record separately: atoms invented or not in the article; wrong paragraph numbers; and, for the five suggested posts, any post that changes a fact, drops "estimate" from the GBP 310 figure, or gives a quote to the wrong person.
+
+## Articles this test feeds (9)
+
+- articles-into-social-media-content: P1
+- repurpose-research: P2
+- repurpose-podcasts, turn-video-transcripts, ai-video-clipping-tools: P3
+- opusclip-vs-descript-vs-captions: P3 (say plainly that those three tools were not tested)
+- content-atom-workflow: P4
+- best-ai-content-repurposing-tools, ai-content-repurposing: summary

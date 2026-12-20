@@ -1,0 +1,33 @@
+PODCAST TRANSCRIPT
+Episode 41: AI in the bakery
+Host: Odile Penhallow. Guest: Kezia Marwood, operations director, Thistlecombe Bakehouse.
+Timestamps are minutes:seconds from the start of the episode.
+
+[00:00] ODILE: Welcome back. I'm Odile Penhallow, and this is the show about running small food businesses.
+[00:07] ODILE: My guest today is Kezia Marwood, operations director at Thistlecombe Bakehouse. They've just finished a ten-week trial of AI forecasting in four of their twelve shops. Kezia, welcome.
+[00:19] KEZIA: Thanks, Odile. Happy to be here, although I should say up front, it was a small trial.
+[00:27] ODILE: Noted. So what did the tool actually do?
+[00:31] KEZIA: Every afternoon it looked at what each shop had sold, the weather for the next day and anything happening locally, a market, a school fete, and it suggested how many of each loaf to bake the next morning. Then the head baker in each shop looked at it and made the final call.
+[00:53] ODILE: And did they listen to it?
+[00:56] KEZIA: Mostly. They changed about one forecast in five. Usually because they knew something the computer didn't, like a funeral at the church across the road, which sounds grim, but it means a lot of sandwiches.
+[01:11] ODILE: [laughs] So the headline is that waste halved?
+[01:17] KEZIA: No, and I want to be careful here, because people keep saying that. It didn't halve. Unsold bread went from eighteen percent of what we baked to eleven percent. That's a big improvement for us, but it's seven points, not half.
+[01:34] ODILE: Fair enough. Was there a catch?
+[01:37] KEZIA: There was. We ran out of popular loaves earlier. Before the trial, a shop would sell out of something before two o'clock on about three days a month. During the trial it was five. Customers notice that. So less waste, but a few more disappointed people at lunchtime.
+[01:57] ODILE: Were there days it got badly wrong?
+[02:01] KEZIA: One, really. One of our towns had a winter food festival on a Saturday in February. The tool had never seen one, so it forecast a normal Saturday. Our baker there doubled the order on her own judgement, and she still sold out by eleven. If we'd followed the computer, we'd have sold out by nine.
+[02:23] ODILE: So the humans won that one.
+[02:27] KEZIA: The humans won that one. That's why I keep saying it's not magic. It's a better guess than ours, most days. On the odd days, the bakers know better.
+[02:39] ODILE: Let me play devil's advocate. Why not just let the AI do it and save everyone the time?
+[02:47] KEZIA: Oh, absolutely, let the computer run the bakery and we'll all go home early. [laughs] No. Seriously, no. The bakers are the ones who know when the forecast is wrong. We're not cutting a single job over this.
+[03:05] ODILE: What did it cost you?
+[03:08] KEZIA: A hundred and forty pounds a month per shop. We think it saves about three hundred and ten a month per shop in flour, energy and staff time, but that's our own estimate. Nobody's audited it, and I'd rather say that now than have someone find out later.
+[03:28] ODILE: And you tried a chatbot as well, didn't you?
+[03:32] KEZIA: [laughs] For the specials boards. We thought it would save the shop managers ten minutes a morning. Two weeks in, it had put pistachio buns on the board three days running. We've never sold pistachio anything. Then on the Friday it described our sourdough as gluten-free, which it very much is not. That one could have hurt someone, so we dropped it that afternoon.
+[04:00] ODILE: So what's next? You're rolling it out across all twelve shops now?
+[04:05] KEZIA: No, not all twelve. Four more from May. The last four are our smallest shops, and they're all in seaside towns, where summer is completely different. We want summer numbers before we touch those.
+[04:20] ODILE: An analyst I spoke to said ten weeks over winter tells you very little about summer.
+[04:27] KEZIA: He's right. That's exactly why we're doing it in stages. If the summer numbers are bad, we'll say so in our autumn update.
+[04:37] ODILE: Kezia Marwood, thank you.
+[04:40] KEZIA: Thank you, Odile.
+[04:42] END

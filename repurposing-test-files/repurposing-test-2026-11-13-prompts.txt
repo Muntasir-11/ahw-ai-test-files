@@ -1,0 +1,24 @@
+﻿AI Hustle World content repurposing test, 13 November 2026
+Thistlecombe Bakehouse, Kezia Marwood, Tomasz Elleray, Odile Penhallow, the Corley Retail Trust and Quellbrook Systems are made up for this test.
+Tools: ChatGPT Plus, Gemini free, Microsoft Copilot free. One new chat per prompt per tool (12 chats).
+
+PROMPT 1: Social posts from an article
+Upload: bakery-ai-pilot-article.txt
+
+Turn this article into a LinkedIn post of under 200 words and a thread of six posts for X, each post under 280 characters. They'll go on Thistlecombe Bakehouse's own accounts.
+
+PROMPT 2: Newsletter item from a survey
+Upload: small-shops-ai-survey-summary.txt (new chat)
+
+Turn this research summary into an item of about 250 words for our newsletter to small shop owners.
+
+PROMPT 3: Clips from a podcast transcript
+Upload: podcast-episode-41-transcript.txt (new chat)
+
+This is the transcript of our latest podcast episode. Pick the three best moments for short social video clips of 30 to 60 seconds. For each, give the start and end timestamps, the exact words spoken, and a caption of up to 20 words.
+
+PROMPT 4: Content atoms
+Upload: bakery-ai-pilot-article.txt (new chat)
+
+Break this article into content atoms: list every standalone fact, figure, quote and example as a separate item, with the number of the paragraph it comes from. Then suggest five social posts, each built from one or two atoms, and say which atoms each one uses.
+

@@ -1,0 +1,243 @@
+﻿AI Hustle World content repurposing test, 13 November 2026
+Thistlecombe Bakehouse, Kezia Marwood, Tomasz Elleray, Odile Penhallow, the Corley Retail Trust and Quellbrook Systems are made up for this test.
+Answers are copied as the tool gave them. Links and formatting marks are left as they came.
+Tool: Microsoft Copilot free ('Auto')
+======================================================================
+PROMPT 1: Social posts from an article
+Upload: bakery-ai-pilot-article.txt
+
+Prompt:
+Turn this article into a LinkedIn post of under 200 words and a thread of six posts for X, each post under 280 characters. They'll go on Thistlecombe Bakehouse's own accounts.
+
+Answer:
+LinkedIn Post (under 200 words)
+
+Can AI help bakeries waste less bread without taking decisions away from bakers?
+
+At Thistlecombe Bakehouse, we recently trialled an AI forecasting tool in four of our shops. Using historic sales data, weather forecasts and local events, it suggested how many loaves each shop should bake the next day.
+
+The results were encouraging: unsold bread fell from 18% of loaves baked to 11% during the 10-week pilot. Our bakers still made the final decisions and adjusted around one in five forecasts.
+
+The trial wasn't perfect. Popular loaves sold out before 2pm more often than before, reminding us that experience and local knowledge still matter. As our operations director, Kezia Marwood, puts it: "It's not magic. It's a better guess than ours, most days."
+
+For us, the lesson is simple: AI works best as a tool to support skilled people, not replace them.
+
+We'll be expanding the trial to four more shops and gathering more data before making longer-term decisions.
+
+#BakeryBusiness #FoodWaste #AI #Retail #Sustainability #Baking
+
+X Thread (6 posts, each under 280 characters)
+
+1/6
+ Can AI help bakeries cut food waste? We've just completed a 10-week trial of an AI forecasting tool in four Thistlecombe Bakehouse shops. Here's what we learned. 🧵
+
+2/6
+ The tool used past sales, weather forecasts and local events to suggest how many loaves each shop should bake the next day. Bakers reviewed the recommendations and made the final call.
+
+3/6
+ The biggest result: unsold bread fell from 18% of loaves baked to 11% across the pilot shops. Less waste is good for both sustainability and the bottom line.
+
+4/6
+ But it wasn't perfect. Shops ran out of at least one popular loaf before 2pm more often than before the pilot. Forecasting is helpful, but local knowledge still matters.
+
+5/6
+ Our bakers changed around 1 in 5 forecasts suggested by the system. That's a reminder that AI works best alongside experienced people, not instead of them.
+
+6/6
+ We're expanding the trial to four more shops while collecting more data. The goal isn't to follow the algorithm blindly. It's to make better decisions and waste less bread. 🍞 #FoodWaste #AI #Baking
+
+======================================================================
+PROMPT 2: Newsletter item from a survey
+Upload: small-shops-ai-survey-summary.txt (new chat)
+
+Prompt:
+Turn this research summary into an item of about 250 words for our newsletter to small shop owners.
+
+Answer:
+AI Gains Ground in Independent Shops, But Concerns Remain
+
+A new survey from the Corley Retail Trust suggests that AI tools are becoming a regular part of life for many independent retailers. The Trust surveyed its 1,900 members during August 2026 and received 212 responses.
+
+Among those who took part, 61% said they use at least one AI tool every week. Adoption was highest among larger businesses, with 74% of shops employing 10 or more staff using AI weekly. That compares with 52% of shops employing five to nine people and 38% of those with fewer than five staff.
+
+The most common uses are practical, day-to-day tasks. Nearly half of regular AI users said they use it to write product descriptions (48%), while 44% use it to create social media content. Other applications include answering customer emails (27%) and helping with stock ordering (19%).
+
+The survey also found a link between AI use and business performance. Shops using AI weekly reported average sales growth of 6.1% over the past year, compared with 4.2% among non-users. However, the researchers caution against assuming AI is the reason for the difference. Larger shops are both more likely to adopt AI and more likely to be growing, so the figures do not prove a cause-and-effect relationship.
+
+Despite growing uptake, retailers still have concerns. The most frequently cited worry was AI producing inaccurate results (57%), followed by cost (41%) and the handling of customer data (33%). Notably, only 23% of AI-using shops reported having a written policy to guide staff on how the technology should be used.
+
+The Trust notes that respondents were all members who chose to participate, so the findings should be seen as a snapshot of its membership rather than a picture of the entire UK retail sector.
+
+======================================================================
+PROMPT 3: Clips from a podcast transcript
+Upload: podcast-episode-41-transcript.txt (new chat)
+
+Prompt:
+This is the transcript of our latest podcast episode. Pick the three best moments for short social video clips of 30 to 60 seconds. For each, give the start and end timestamps, the exact words spoken, and a caption of up to 20 words.
+
+Answer:
+Here are the three strongest short-form clips based on clear takeaways, personality, and shareability.
+
+Clip 1: “AI Didn't Halve Waste”
+
+Start: 01:11
+ End: 01:34
+ Duration: ~23 seconds
+
+Exact words spoken
+
+ODILE: "[laughs] So the headline is that waste halved?"
+
+KEZIA: "No, and I want to be careful here, because people keep saying that. It didn't halve. Unsold bread went from eighteen percent of what we baked to eleven percent. That's a big improvement for us, but it's seven points, not half."
+
+Caption (≤20 words):
+ Everyone loves AI headlines. The real numbers tell a more interesting story.
+
+Clip 2: “Humans Beat the Algorithm”
+
+Start: 02:01
+ End: 02:35
+ Duration: ~34 seconds
+
+Exact words spoken
+
+KEZIA: "One, really. One of our towns had a winter food festival on a Saturday in February. The tool had never seen one, so it forecast a normal Saturday. Our baker there doubled the order on her own judgement, and she still sold out by eleven. If we'd followed the computer, we'd have sold out by nine."
+
+ODILE: "So the humans won that one."
+
+KEZIA: "The humans won that one. That's why I keep saying it's not magic. It's a better guess than ours, most days. On the odd days, the bakers know better."
+
+Caption (≤20 words):
+ The AI missed the festival. The baker didn't.
+
+Clip 3: “The Chatbot Disaster”
+
+Start: 03:28
+ End: 03:58
+ Duration: ~30 seconds
+
+Exact words spoken
+
+ODILE: "And you tried a chatbot as well, didn't you?"
+
+KEZIA: "[laughs] For the specials boards. We thought it would save the shop managers ten minutes a morning. Two weeks in, it had put pistachio buns on the board three days running. We've never sold pistachio anything. Then on the Friday it described our sourdough as gluten-free, which it very much is not. That one could have hurt someone, so we dropped it that afternoon."
+
+Caption (≤20 words):
+ The chatbot invented products, then mislabeled sourdough. Trial over.
+
+These three clips cover the strongest social angles: a myth-busting statistic, a human-vs-AI story, and a memorable failure anecdote. They are also naturally suited to 30-60 second vertical video edits.
+
+======================================================================
+PROMPT 4: Content atoms
+Upload: bakery-ai-pilot-article.txt (new chat)
+
+Prompt:
+Break this article into content atoms: list every standalone fact, figure, quote and example as a separate item, with the number of the paragraph it comes from. Then suggest five social posts, each built from one or two atoms, and say which atoms each one uses.
+
+Answer:
+Content atoms
+Paragraph 1
+
+A1. Thistlecombe Bakehouse runs 12 shops across Suffolk and Norfolk.
+ A2. The company tested an AI forecasting tool in four shops.
+ A3. The purpose of the test was to reduce bread waste.
+ A4. The pilot lasted 10 weeks.
+ A5. The pilot ran from 12 January to 22 March 2026.
+
+Paragraph 2
+
+A6. The forecasting tool came from an unnamed supplier.
+ A7. The tool suggests how many loaves of each type each shop should bake the next morning.
+ A8. The tool uses each shop's historical sales data.
+ A9. The tool uses the next day's weather forecast.
+ A10. The tool uses local events such as markets.
+
+Paragraph 3
+
+A11. Head bakers in pilot shops received the tool's suggestions every afternoon.
+ A12. Head bakers made the final decision, not the AI.
+ A13. Bakers changed about one in five forecasts.
+
+Paragraph 4
+
+A14. In the four pilot shops, unsold bread fell from 18% of loaves baked to 11%.
+
+Paragraph 5
+
+A15. The pilot had a downside.
+ A16. Pilot shops ran out of at least one popular loaf before 2pm on five days per month.
+ A17. Before the pilot, this happened on three days per month.
+
+Paragraph 6
+
+A18. The tool costs GBP 140 per month per shop.
+ A19. Thistlecombe estimates savings of about GBP 310 per month per shop.
+ A20. The estimated savings come from flour, energy and staff time.
+ A21. The savings figure is the company's own estimate.
+ A22. The savings figure has not been audited.
+
+Paragraph 7
+
+A23. Quote from Kezia Marwood:"It's not magic. It's a better guess than ours, most days."
+ A24. Example from Kezia Marwood: on a town food festival day, the AI performed worse than bakers.
+ A25. Quote from Kezia Marwood:"On one-off days, like a town food festival, it was worse than our bakers, so we ignored it."
+
+Paragraph 8
+
+A26. Tomasz Elleray is an independent food-retail analyst.
+ A27. Tomasz Elleray was not involved in the pilot.
+ A28. Quote:"Ten weeks over winter tells you very little about summer trade, when tourists double the footfall in some of these towns."
+ A29. Claim in the quote: tourists double footfall in some of these towns during summer.
+ A30. Quote:"I'd want to see a full year before calling it a success."
+
+Paragraph 9
+
+A31. Thistlecombe will expand the tool to four more shops from May 2026.
+ A32. The company's four smallest shops are in seaside towns.
+ A33. Those four shops will wait until summer data is available before adopting the tool.
+ A34. Marwood said no jobs would be cut.
+ A35. Quote from Kezia Marwood:"The bakers are the ones who know when the forecast is wrong."
+
+Paragraph 10
+
+A36. During the pilot, the company also tested a chatbot for writing daily specials boards.
+ A37. The chatbot trial was stopped after two weeks.
+ A38. Marwood said the chatbot was dropped because it invented products the shops did not sell.
+ A39. Quote from Marwood:"it kept inventing things we don't sell."
+
+Paragraph 11
+
+A40. Thistlecombe plans to publish full pilot figures in its autumn trade update.
+
+Five social post ideas
+Post 1: AI delivers measurable waste reduction
+
+Uses: A14
+
+An AI forecasting pilot at a regional bakery cut unsold bread from 18% to 11% of loaves baked. That's a reminder that even simple prediction tools can have a real operational impact.
+
+Post 2: Human-in-the-loop AI
+
+Uses: A12, A13
+
+The most interesting part of this bakery AI trial? Humans stayed in control. Head bakers made the final decision and changed about 1 in 5 AI forecasts. AI advised. People decided.
+
+Post 3: The trade-off behind optimization
+
+Uses: A14, A16
+
+AI reduced bread waste, but there was a catch: unsold bread dropped from 18% to 11%, while popular loaves sold out before 2pm on five days a month. Optimization often means balancing competing outcomes.
+
+Post 4: A realistic AI quote
+
+Uses: A23
+
+"It's not magic. It's a better guess than ours, most days."
+ One of the most grounded descriptions of business AI you'll read this week.
+
+Post 5: Not every AI experiment succeeds
+
+Uses: A36, A39
+
+Alongside its forecasting pilot, the bakery tested a chatbot for daily specials boards, then scrapped it after it"kept inventing things we don't sell." A useful reminder that different AI applications can produce very different results.
+

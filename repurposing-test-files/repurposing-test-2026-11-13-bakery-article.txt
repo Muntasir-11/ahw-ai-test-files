@@ -1,0 +1,24 @@
+THISTLECOMBE BAKEHOUSE TRIALS AI FORECASTING TO CUT BREAD WASTE
+Trade news, 2 April 2026
+
+[1] Thistlecombe Bakehouse, which runs 12 shops across Suffolk and Norfolk, has tested an AI forecasting tool in four of them to cut the amount of bread it throws away. The pilot ran for 10 weeks, from 12 January to 22 March 2026.
+
+[2] The tool, from a supplier the company declined to name, suggests how many loaves of each kind every shop should bake the next morning. It uses each shop's past sales, the next day's weather forecast and local events such as markets.
+
+[3] The head baker in each pilot shop saw the suggestion every afternoon and made the final call. Over the 10 weeks, bakers changed about one forecast in five.
+
+[4] In the four pilot shops, unsold bread fell from 18% of loaves baked to 11%.
+
+[5] There was a downside. The pilot shops ran out of at least one popular loaf before 2pm on five days a month, against three days a month before the pilot.
+
+[6] The tool costs GBP 140 a month per shop. Thistlecombe estimates that it saves about GBP 310 a month per shop in flour, energy and staff time. That figure is the company's own estimate and has not been audited.
+
+[7] "It's not magic. It's a better guess than ours, most days," said Kezia Marwood, Thistlecombe's operations director. "On one-off days, like a town food festival, it was worse than our bakers, so we ignored it."
+
+[8] Tomasz Elleray, an independent food-retail analyst who was not involved in the pilot, was more cautious. "Ten weeks over winter tells you very little about summer trade, when tourists double the footfall in some of these towns," he said. "I'd want to see a full year before calling it a success."
+
+[9] Thistlecombe will add the tool to four more shops from May 2026. Its four smallest shops, all in seaside towns, will wait until the company has summer figures. Marwood said no jobs would be cut: "The bakers are the ones who know when the forecast is wrong."
+
+[10] During the pilot the company also tried a chatbot to write the shops' daily specials boards. It dropped the chatbot after two weeks because, Marwood said, "it kept inventing things we don't sell."
+
+[11] Thistlecombe plans to publish the full pilot figures in its autumn trade update.

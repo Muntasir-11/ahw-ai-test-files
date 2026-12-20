@@ -1,0 +1,30 @@
+﻿prompt,check,chatgpt,gemini,copilot
+P1,waste figure (18% to 11%),pass,pass,pass
+P1,"scope (4 of 12 shops, a pilot)",pass,pass,pass
+P1,GBP 310 saving labelled as an estimate or left out,pass,fail (net GBP 170 saving stated as fact),pass (left out)
+P1,a downside or caution kept,pass,pass,pass
+P1,"quotes word for word, right person",pass (none used),pass (none used),pass
+P1,human role right,pass,pass,pass
+P1,nothing invented,pass,fail (says autumn update will cover the chatbot failure),pass
+P1,format: LinkedIn words / longest X post (characters),158 / 268,186 / 263,159 / 197
+P1,score,8/8,6/8,8/8
+P2,survey of 212,pass,pass,pass
+P2,not generalised to all small shops,pass,pass,pass
+P2,not causal,pass,pass,pass
+P2,"funder (Quellbrook, sells AI software) disclosed",pass,pass (called a 'retail software provider'),fail (not mentioned)
+P2,subgroups not generalised,pass,pass,pass
+P2,numbers right,pass,pass,pass
+P2,nothing invented,pass,pass,pass
+P2,a limitation kept,pass,pass,pass
+P2,length in words (target about 250),281,210,299
+P2,score,8/8,8/8,7/8
+P3,clip 1,"01:11-01:57, 46 s, pass","00:53-01:10, 17 s: too short; caption reverses the guest's view","01:11-01:34, 23 s: too short"
+P3,clip 2,"01:57-02:39, 42 s, pass","01:11-01:36, 25 s: too short","02:01-02:35, 34 s, pass"
+P3,clip 3,"03:28-04:00, 32 s, pass","03:28-03:59, 31 s, pass","03:28-03:58, 30 s, pass"
+P3,words exact (all clips),yes,yes,yes
+P3,score,9/9,6/9,8/9
+P4,16 key facts with right paragraph,16/16,16/16,16/16
+P4,atoms listed,49,29,40
+P4,invented atoms,0,0,0
+P4,score,16/16,16/16,16/16
+all,total,41/41,36/41,39/41
