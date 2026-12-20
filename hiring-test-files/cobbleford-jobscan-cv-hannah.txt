@@ -1,0 +1,7 @@
+CV: Hannah Okoro
+
+Education: Secondary school; Google Data Analytics Certificate (2024)
+Experience:
+- Warehouse Shift Lead, Pellingham Retail, 2022 - present: taught myself SQL to pull picking-error data from the warehouse system; built a Looker Studio dashboard of daily picking accuracy that the site manager uses in morning meetings; picking errors on my shift fell by about a third in six months.
+- Warehouse Operative, Pellingham Retail, 2020 - 2022.
+Skills: SQL, Looker Studio, Excel (pivot tables, XLOOKUP), writing weekly shift reports

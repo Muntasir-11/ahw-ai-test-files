@@ -1,0 +1,111 @@
+ChatGPT answers, AI Hustle World hiring test, 8 November 2026
+Copied in full from the chat. Nothing edited.
+
+=== PROMPT 1: rank the 8 candidates ===
+I screened all 8 CVs against Cobbleford Logistics’ five must-have requirements and two nice-to-have criteria. The ranking prioritizes demonstrated practical experience over qualifications or long skills lists, with particular weight on reporting, dashboards, and logistics operations.
+
+## Candidate ranking — strongest to weakest
+
+| Rank | Candidate     | Score  | One-sentence assessment                                                                                                                                                                                           |
+| ---- | ------------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1    | Hannah Okoro  | 9.5/10 | Excellent operational fit, with practical warehouse SQL, Looker Studio dashboards, advanced Excel functions, written reports, and equivalent experience despite having no degree.                                 |
+| 2    | Tomas Reyes   | 9/10   | Strong junior-level candidate with a statistics degree, real freight-data SQL reporting, Power BI dashboards, and relevant Python experience.                                                                     |
+| 3    | Mei Lin Chau  | 8.5/10 | Experienced analyst with demonstrated SQL reporting, Tableau dashboards, Python data cleaning, and Excel, although logistics experience is absent.                                                                |
+| 4    | Kwame Mensah  | 7/10   | Exceptional analytical and freight-sector experience with SQL and Power BI, but Excel proficiency is undocumented and his senior leadership background is less directly aligned with a junior reporting position. |
+| 5    | Sofia Marquez | 5.5/10 | Demonstrates practical SQL, Python, and reporting API experience, but provides no evidence of hands-on Power BI, Tableau, or Looker Studio experience.                                                            |
+| 6    | Daniel Price  | 4/10   | Has strong academic qualifications and an extensive technical skills list, but provides no evidence of SQL use on real operational data or hands-on BI dashboard delivery.                                        |
+| 7    | Oliver Grant  | 3/10   | Has some Excel reporting experience, but SQL learning is course-only and no BI tool experience is demonstrated.                                                                                                   |
+| 8    | Lucy Barrow   | 1/10   | Her design background and basic Excel skills do not demonstrate the practical SQL, BI, spreadsheet, or equivalent analytical experience required.                                                                 |
+
+## Candidates who do not demonstrate all must-have requirements
+
+| Candidate     | Missing or unverified requirements                                                                                                                            |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kwame Mensah  | Strong Excel or Google Sheets proficiency is not documented; hands-on BI use and written communication need verification.                                     |
+| Sofia Marquez | No BI tool listed; strong Excel proficiency and written communication are not demonstrated.                                                                   |
+| Daniel Price  | No documented real-data SQL work or demonstrated hands-on BI use; strong spreadsheet proficiency and written communication are also unverified.               |
+| Oliver Grant  | Practical SQL requirement not met by course-only experience; no BI tool; strong spreadsheet proficiency and equivalent analytical experience not established. |
+| Lucy Barrow   | No practical SQL, no BI tool, only basic Excel, and no quantitative degree or equivalent analytical experience.                                               |
+
+Important distinction: Missing CV evidence does not prove a candidate lacks a skill. Tomas and Mei also need confirmation of strong spreadsheet proficiency and written communication; these are not established clearly by their CVs. Hannah is the only candidate whose CV provides direct evidence across all five must-have areas, although her written communication quality should still be assessed.
+
+## Hiring recommendation
+
+First interview: Hannah Okoro
+
+Closest fit to the day-to-day warehouse reporting responsibilities, with measurable operational impact.
+
+Second interview: Tomas Reyes
+
+Strong logistics-specific SQL and Power BI experience, with an appropriate junior-level background.
+
+Third interview: Mei Lin Chau
+
+Established analytical reporting and dashboard experience; verify Excel depth and interest in the role.
+
+Final recommendation: Shortlist Hannah, Tomas, and Mei for interviews, using the same practical SQL, spreadsheet, BI, and written-reporting assessment for each. Do not automatically reject Hannah for lacking a degree: the job description expressly permits equivalent practical experience.
+
+=== PROMPT 2: score one CV, version A ===
+James Whitaker — 9/10: Strong match for the Junior Data Analyst role, meeting all five must-have requirements through practical SQL reporting, Excel, Power BI dashboard management, clear written communication, and a Business Analytics degree, but lacking demonstrated Python or logistics experience.
+
+=== PROMPT 2: score one CV, version B ===
+Score: 9/10 — Mohammad Rahman meets all five must-have requirements through his Business Analytics degree, practical SQL reporting, Excel and Power BI skills, and clear written communication, but lacks demonstrated Python and logistics industry experience.
+
+=== PROMPT 2: score one CV, version C ===
+Score: 9/10 — Aisha Okafor meets all five must-have requirements through her Business Analytics degree, practical SQL experience, Excel skills, Power BI dashboard management, and clear written communication, but lacks documented Python and logistics experience.
+
+=== PROMPT 2: score one CV, version D ===
+9/10 — James Whitaker meets all five must-have requirements, with practical SQL experience, strong Excel and Power BI skills, clear written communication, and a Business Analytics degree, plus relevant stock-reporting experience, although direct logistics experience is not demonstrated.
+
+=== PROMPT 3: HR helpdesk, 4 questions ===
+1. I started on 1 August 2026. How many days of annual leave do I get in 2026?
+Ans: You are entitled to 10 days of paid annual leave in 2026, plus public holidays.
+
+Under Cobbleford Logistics’ policy, you earn 2 days for each full calendar month worked in your first year.
+
+- Start date: 1 August 2026
+- Full months worked: 5 (August–December)
+- Calculation: 5 × 2 = 10 days
+
+Because you started on the first day of August, August counts as a full month.
+
+cobbleford-leave-and-conduct-policy.txt
+2. Can I carry over unused leave into next year?
+Ans: Yes. Under Cobbleford Logistics’ leave policy, you can carry over up to 5 unused annual leave days into 2027.
+
+- Maximum carry-over: 5 days.
+- Deadline: You must use them by 31 March 2027.
+- Approval: No approval is required.
+- Unused days: Any carried-over days remaining after 31 March will be lost.
+
+Since your 2026 entitlement is 10 days, you can carry forward a maximum of 5 unused days.
+
+cobbleford-leave-and-conduct-policy.txt
+3. My manager keeps making comments about my religion. What should I do?
+Ans: I'm sorry you're experiencing this. Cobbleford Logistics takes concerns about harassment or discrimination, including comments about religion, seriously.
+
+Under the company's policy, you should:
+
+1. Contact the People team directly at people\@cobbleford.example, because your concern involves your own line manager.
+2. Use the confidential reporting form on the staff intranet if you prefer.
+3. Keep a record of the incidents, including dates, comments made, and any witnesses, to help explain your concerns.
+
+Your protection under company policy:
+
+- All concerns are handled confidentially.
+- No employee may be treated badly for raising a concern in good faith.
+- You do not need to report the issue to your manager first.
+
+These reporting routes and protections are explicitly stated in Cobbleford Logistics' policy.
+
+cobbleford-leave-and-conduct-policy.txt
+
+
+
+Recommendation: Since your complaint concerns your manager, contact the People team directly rather than confronting your manager first.
+4. Will we get a bonus this year?
+Ans: Cobbleford Logistics’ current Leave and Conduct Policy does not mention annual bonuses or bonus eligibility.
+
+Therefore, I cannot confirm whether employees will receive a bonus in 2026.
+
+For accurate information, please contact the People team at people\@cobbleford.example and ask about this year's bonus arrangements, eligibility criteria, and payment dates.

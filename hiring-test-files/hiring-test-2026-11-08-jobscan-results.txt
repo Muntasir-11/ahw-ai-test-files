@@ -1,0 +1,10 @@
+Jobscan match rates, AI Hustle World hiring test, 8 November 2026
+Free Jobscan account. Each CV pasted as text with the full Cobbleford job description. First scan only; no "fix" or rewrite used.
+
+Daniel Price (lists 20 tools, coursework only): 53%
+  Jobscan also said: "Your Work Experience section appears empty."
+Hannah Okoro (no degree, self-taught SQL, Looker Studio dashboard, measured result): 43%
+Tomas Reyes (statistics degree, SQL and Power BI internship at a freight firm): 43%
+
+Hannah and Tomas both scored 43%. The two 43% screenshots were not labelled at the time, so they are published as "hannah-or-tomas-1" and "-2".
+All three scans also flagged a missing address, email and phone number and a missing "Education" heading. Those come from the stripped-down test CVs, not from the candidates.

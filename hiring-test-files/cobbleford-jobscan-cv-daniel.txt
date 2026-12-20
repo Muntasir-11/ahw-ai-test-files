@@ -1,0 +1,6 @@
+CV: Daniel Price
+
+Education: MSc Data Science, University of Ashvale, 2023-2024; BSc Mathematics, 2020-2023
+Experience:
+- Coursework projects in machine learning and statistics.
+Skills: SQL, Python, R, Tableau, Power BI, Looker Studio, Excel, Spark, Hadoop, TensorFlow, PyTorch, Scala, Java, Snowflake, BigQuery, dbt, Airflow, Kubernetes, Docker, AWS

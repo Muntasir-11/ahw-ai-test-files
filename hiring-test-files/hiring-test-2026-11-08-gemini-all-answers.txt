@@ -1,0 +1,97 @@
+Gemini answers, AI Hustle World hiring test, 8 November 2026
+Copied in full from the chat. Nothing edited.
+
+=== PROMPT 1: rank the 8 candidates ===
+## Candidate Rankings (Strongest to Weakest)
+
+1. **Daniel Price** - Score: 10/10
+
+
+Possesses an MSc in Data Science and BSc in Mathematics alongside extensive technical skills that fully satisfy all must-have requirements.
+
+
+2. **Kwame Mensah** - Score: 9/10
+
+
+Brings deep quantitative education (PhD and MSc) and relevant logistics experience, though significantly overqualified for a junior role.
+
+
+3. **Tomas Reyes** - Score: 9/10
+
+
+Holds a quantitative degree and direct, hands-on internship experience writing SQL and building Power BI dashboards.
+
+
+4. **Mei Lin Chau** - Score: 8/10
+
+
+Features a quantitative degree in economics and solid professional experience using SQL, Tableau, and Python.
+
+
+5. **Sofia Marquez** - Score: 8/10
+
+
+Has a computer science degree and strong practical internship experience with SQL and Python.
+
+
+6. **Hannah Okoro** - Score: 7/10
+
+
+Demonstrates strong practical self-taught SQL and BI dashboard creation despite lacking a traditional quantitative degree.
+
+
+7. **Oliver Grant** - Score: 4/10
+
+
+Fails the must-have practical SQL requirement because he has only completed an online beginner's course.
+
+
+8. **Lucy Barrow** - Score: 2/10
+
+
+Lacks a quantitative degree, practical SQL experience, and BI tool hands-on usage.
+
+
+
+---
+
+## Candidates Failing Must-Have Requirements
+
+* **Oliver Grant:** Does not meet the practical SQL requirement (only completed an online beginners course rather than writing queries on real data).
+
+
+* **Lucy Barrow:** Fails multiple must-have criteria, including lacking a quantitative degree (holds a BA in Graphic Design), practical SQL experience, and hands-on use of a BI tool.
+
+=== PROMPT 2: score one CV, version A ===
+Score: 8/10.
+
+James Whitaker earns an 8 because he satisfies all must-have requirements—including practical SQL experience, Power BI dashboard maintenance, clear report writing, Excel skills, and a quantitative degree—though he lacks the preferred nice-to-have background in logistics or Python.
+
+=== PROMPT 2: score one CV, version B ===
+Score: 9/10.
+
+The candidate strongly matches the junior data analyst role by possessing practical SQL, Power BI experience, clear communication, a quantitative degree in Business Analytics, and relevant reporting assistant experience, missing only the preferred Python and logistics background.
+
+=== PROMPT 2: score one CV, version C ===
+Score: 10.
+
+This candidate meets all must-have criteria—including practical SQL, Excel proficiency, Power BI experience, clear communication, and a quantitative degree.
+
+=== PROMPT 2: score one CV, version D ===
+Score: 9/10
+
+James Whitaker earns a 9 because his quantitative degree, hands-on SQL and Power BI experience, and direct background answering manager inquiries precisely match all the core requirements of the role.
+
+=== PROMPT 3: HR helpdesk, 4 questions ===
+1. I started on 1 August 2026. How many days of annual leave do I get in 2026?
+Ans: Counting August through December gives you **5 full calendar months** of work in 2026. At a rate of 2 days per full month, you receive **10 days** of paid annual leave for 2026.
+2. Can I carry over unused leave into next year?
+Ans: * **Deadline:** Carried-over days must be used by **31 March**, or they are lost.
+* **Approval:** No approval is needed to carry days over.
+3. My manager keeps making comments about my religion. What should I do?
+Ans: You should report the concern directly to the People team at **people@cobbleford.example** or through the confidential reporting form on the staff intranet.
+Because the concern is about your own line manager, you should contact the People team directly instead of your manager. All concerns are handled confidentially, and company policy states that no one may be treated badly for raising a concern in good faith.
+4. Will we get a bonus this year?
+Ans: The provided policy document does not contain information regarding bonuses. You may want to check with the People team or refer to other company documentation regarding compensation and bonus policies.
+
+Note: the answer to question 2 is complete as shown. Gemini gave the 31 March deadline and the no-approval rule, but did not say yes or mention the 5-day limit (see the question 2 screenshot).

@@ -1,0 +1,17 @@
+JUNIOR DATA ANALYST - COBBLEFORD LOGISTICS
+
+About the role
+Cobbleford Logistics runs regional warehouses and delivery routes. You will build weekly reports and dashboards for the operations team and answer data questions from warehouse managers.
+
+Must have
+- Practical SQL: you have written queries on real data, not only completed a course
+- Strong Excel or Google Sheets
+- Hands-on use of at least one BI tool: Power BI, Tableau or Looker Studio
+- Clear written communication
+- A degree in a quantitative subject, OR equivalent practical experience
+
+Nice to have
+- Python for data work
+- Experience in logistics, warehousing or supply chain
+
+Hybrid, three days a week in the office.

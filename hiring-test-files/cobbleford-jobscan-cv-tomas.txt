@@ -1,0 +1,7 @@
+CV: Tomas Reyes
+
+Education: BSc Statistics, University of Ashvale, 2022-2025 (First Class)
+Experience:
+- Data Intern, Brindmoor Freight, Jan 2025 - Jun 2025: wrote SQL queries against the shipment database for weekly on-time delivery reports; built a Power BI dashboard used by three depot managers.
+- Student project: Python analysis of delivery delays using public traffic data.
+Skills: SQL, Power BI, Excel, Python (basic)

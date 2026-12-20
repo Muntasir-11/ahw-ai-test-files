@@ -1,0 +1,7 @@
+CV: Aisha Okafor
+
+Education: BSc Business Analytics, University of Ashvale, 2019-2022
+
+Experience:
+- Reporting Assistant, Wexcombe Analytics, Sep 2022 - present: writes SQL queries for weekly sales and stock reports; maintains three Power BI dashboards; answers data questions from regional managers by email.
+Skills: SQL, Power BI, Excel, clear report writing
