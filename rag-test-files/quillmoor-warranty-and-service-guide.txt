@@ -1,0 +1,83 @@
+QUILLMOOR CYCLES - WARRANTY AND SERVICE GUIDE
+
+Note: Quillmoor Cycles is a fictional company. This document was written by AI Hustle World for a retrieval test.
+
+Version: 2026.2
+
+PART 1. ABOUT THIS GUIDE
+
+This guide explains what the Quillmoor warranty covers, how long each part of a bike is covered, how to look after your bike so the warranty stays valid, and how to book a service. It applies to every new bike sold by Quillmoor Cycles, whether it was bought online, at our Riverside showroom or from an approved dealer. Second-hand bikes bought from private sellers are covered only for the frame, and only for the original owner's remaining frame warranty period.
+
+Keep your proof of purchase. We ask for it with every warranty claim. A digital receipt in your Quillmoor account counts as proof of purchase.
+
+PART 2. FRAME WARRANTY BY MODEL
+
+The frame warranty covers manufacturing defects in the frame and the rigid fork. It does not cover paint chips, scratches or damage from crashes.
+
+Model             | Frame material | Frame warranty
+Quillmoor Trail     | Aluminium      | 5 years
+Quillmoor City      | Aluminium      | 3 years
+Quillmoor Cargo     | Steel          | 7 years
+Quillmoor Heritage  | Steel          | Lifetime, original owner only
+Quillmoor Volt (e-bike) | Aluminium  | 5 years
+
+The frame warranty starts on the date of delivery, not the date of purchase.
+
+PART 3. COMPONENTS, MOTOR AND BATTERY
+
+Components such as brakes, gears, wheels, saddles and handlebars are covered for 2 years against manufacturing defects. Normal wear, such as worn brake pads, stretched chains and worn tyres, is not a defect.
+
+The e-bike motor on the Quillmoor Volt is covered for 2 years or 10,000 km, whichever comes first. The distance is read from the bike's display during the warranty check.
+
+The e-bike battery is covered for 2 years or 500 full charge cycles, whichever comes first. A battery is treated as faulty if it holds less than 70% of its original capacity within that period. Batteries lose some capacity with age, and a battery above 70% is working as designed.
+
+Registration: if you register your bike in your Quillmoor account within 30 days of delivery, the components warranty is extended from 2 years to 3 years. Registration does not change the motor, battery or frame warranty.
+
+PART 4. LOOKING AFTER YOUR BIKE
+
+Check your tyre pressure before each ride, using the range printed on the side of the tyre. Clean and lubricate the chain every 300 km, or more often in wet weather. Keep e-bike batteries between 20% and 80% charge if you will not ride for more than a month, and store them indoors.
+
+Do not use a pressure washer on the bottom bracket, hubs or motor. Water forced into sealed bearings is the most common cause of worn bearings that we see in the workshop, and it is not covered by the warranty.
+
+Tighten bolts to the torque printed next to each bolt. Over-tightened carbon seat posts and handlebars can crack, and this damage is not covered.
+
+PART 5. SERVICING
+
+Regular servicing keeps your bike safe and is the best way to avoid warranty disputes, because the service record shows the bike was looked after.
+
+We recommend a basic service every 6 months or every 1,500 km, whichever comes first. A basic service includes brake and gear adjustment, a safety check of all bolts, chain wear measurement, and a wheel true.
+
+A full service is recommended every 12 months. It includes everything in the basic service plus bearing checks, cable replacement where needed, and, for e-bikes, a motor and battery health report.
+
+New cables stretch slightly in the first weeks of riding, so gears and brakes often need a small adjustment after the first few hundred kilometres. For this reason, every new Quillmoor bike comes with a free first service if it is booked within 60 days of delivery. To claim it, book online and enter the code FIRSTSPIN at checkout. The free first service is a basic service and does not include parts.
+
+Services are carried out at our Riverside showroom or at any approved dealer. Approved dealers are listed in your Quillmoor account. Services carried out elsewhere do not void the warranty, but we may ask for the receipt if a claim is related to adjustment or maintenance.
+
+Typical service times are one working day for a basic service and two working days for a full service. E-bike software updates are installed during any service at no extra cost.
+
+PART 6. WHAT THE WARRANTY DOES NOT COVER
+
+The warranty does not cover:
+- Damage from crashes, falls or impacts.
+- Normal wear and tear, including tyres, brake pads, chains, cassettes and grips.
+- Damage caused by incorrect assembly by someone other than Quillmoor or an approved dealer.
+- Bikes used for hire or rental.
+- Frames used in competitive downhill racing. Using a bike in competitive downhill racing voids the frame warranty. Recreational trail riding is fine.
+- Batteries charged with a charger that was not supplied by Quillmoor.
+
+PART 7. HOW TO MAKE A WARRANTY CLAIM
+
+1. Log in to your Quillmoor account and open "Warranty claims".
+2. Choose the bike and describe the problem. Add photos and, for e-bikes, the distance shown on the display.
+3. Bring or send the bike to the Riverside showroom or an approved dealer for inspection.
+4. We aim to decide every claim within 10 working days of inspection.
+
+If a claim is accepted, we repair or replace the faulty part. If an identical part is no longer made, we use a part of equal or better specification. Labour for accepted warranty repairs is free.
+
+If a claim is declined, we explain why in writing and offer a quote for the repair.
+
+PART 8. CONTACT
+
+Warranty team: warranty@quillmoorcycles.example
+Workshop bookings: book online in your Quillmoor account
+Riverside showroom opening hours: Tuesday to Saturday, 9:00 to 18:00
